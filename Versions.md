@@ -2,9 +2,10 @@
 
 == Текущий
 
-== v2012.04.29
+== v2012.04.29 / 
 
 == v2012.03.07
+   Скачать [Исходный](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1b941b522b6a5edff8b60ce4dc1b3bfe849c91ba/Dollchan_Extension_Tools.user.js) / Сжатый
 
 == v2012.01.26
 
