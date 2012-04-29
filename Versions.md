@@ -1,8 +1,10 @@
 ## Основные релизы
 
-== Текущий
+== Текущая бета-версия
 
-== v2012.04.29 / 
+[Скачать исходный файл](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
+
+== v2012.04.29 / [Исходный](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/ee9a710dab9f7de7409f78b9dc35c7f497e8256a/Dollchan_Extension_Tools.user.js) / Сжатый
 
 == v2012.03.07 / [Исходный](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1b941b522b6a5edff8b60ce4dc1b3bfe849c91ba/Dollchan_Extension_Tools.user.js) / Сжатый
 
