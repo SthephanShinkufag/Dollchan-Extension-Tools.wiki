@@ -1,6 +1,7 @@
 ## Поддерживаемые браузеры
 
-### Mozilla Firefox
+### ![Firefox](http://www.freedollchan.org/_/rsrc/1292779097376/scripts/Firefox_icn.png?height=17&width=17) Mozilla Firefox
+
 **Требования**: версия 3.5 и выше
 
 **Установка**:
@@ -11,7 +12,8 @@
 
 **Удаление настроек**: просто удалить скрипт из Greasemonkey/Scriptish. Либо, опционально, набрать в адресной строке `about:config`, сделать поиск по DESU, и сбросить найденное.
 
-### Opera
+### ![Opera](http://www.freedollchan.org/_/rsrc/1292779097377/scripts/Opera_icn.png?height=17&width=17) Opera
+
 **Требования**: версия 9.6 и выше
 
 **Установка**:
@@ -28,7 +30,7 @@
 
 **Удаление настроек**: для Opera 10.50 и новее – удалить записи для посещаемых борд, введя в адресной строке `opera:webstorage`, для более ранних версий – очистить cookies страниц с посещенными имиджбордами.
 
-### Google Chrome
+### ![Firefox](http://www.freedollchan.org/_/rsrc/1292779097369/scripts/Chrome_icn%20-%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.png?height=17&width=17) Google Chrome
 
 **Требования**: версия 5.0 и выше
 
