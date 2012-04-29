@@ -1,1 +1,0 @@
-Welcome to the Dollchan-Extension-Tools wiki!
