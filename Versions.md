@@ -1,8 +1,12 @@
-## Бета-версия
+## Актуальная бета-версия
 
-Скачать [исходный файл](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
+Скачать [исходный файл](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) из ветки master
 
 ## Основные релизы
+
+Перейти в [краткий список](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/tags) релизов.
+
+Скачать более ранние версии с [freedollchan.org](http://www.freedollchan.org/scripts)
 
 == **v2012.04.29** ==
 
@@ -150,6 +154,3 @@
 * hotfix: исправлен счетчик в названии вкладки, мигание фавикона (на 0chan.ru, и пр.).
 * New: “[+Превью] YouTube*” – добавляет превью-изображение вместо тормозного флеша.
 * По клику на превью – переход на страницу с роликом в новой вкладке.
-
-## Список более ранних версий 
-Cмотрите на [freedollchan.org](http://www.freedollchan.org/scripts)
