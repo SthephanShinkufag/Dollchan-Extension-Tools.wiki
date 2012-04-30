@@ -13,6 +13,7 @@
 Скачать [исходный](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/ee9a710dab9f7de7409f78b9dc35c7f497e8256a/Dollchan_Extension_Tools.user.js) / [сжатый](https://github.com/downloads/SthephanShinkufag/Dollchan-Extension-Tools/Dollchan_Extension_Tools.user.js) файл
 
 >
+* Детектор обновлений скрипта - "Включить авто-проверку на обновления", "Проверять обновления для beta-версии". Задаваемый пользователем интервал проверки, возможность ручной проверки. (Firefox/Chrome)
 * Разделение настроек по отдельным вкладкам - Фильтры, Посты, Ссылки, Форма, Общее, Инфо.
 * Организована j-k-n-m-v навигация по постам и тредам (опция "Навигация с помощью клавиатуры*").
 * Постинг посредством HTML5. (Firefox/Chrome)
