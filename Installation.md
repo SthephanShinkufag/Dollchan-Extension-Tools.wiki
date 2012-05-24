@@ -30,9 +30,9 @@
 
 **Удаление настроек**: для Opera 10.50 и новее – удалить записи для посещаемых борд, введя в адресной строке `opera:webstorage`, для более ранних версий – очистить cookies страниц с посещенными имиджбордами.
 
-### ![Firefox](http://www.freedollchan.org/_/rsrc/1292779097369/scripts/Chrome_icn%20-%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.png?height=17&width=17) Google Chrome
+### ![Chrome](http://www.freedollchan.org/_/rsrc/1292779097369/scripts/Chrome_icn%20-%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.png?height=17&width=17) Google Chrome
 
-**Требования**: версия 5.0 и выше
+**Требования**: версия 5.0 и выше. Для нормальной работы скрипта на системах под управлением Windows требуется включенный `explorer.exe`<sup>[Что это?](http://www.securitylab.ru/processinfo/265682.php)</sup>. См [#188](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/188) и [#186](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/186)
 
 **Установка**: установите скрипт, нажав по ссылке, либо перетяните файл скрипта в браузер и подтвердите.
 
