@@ -8,7 +8,7 @@
 * [Выражения и команды](wiki/Spells)
 * [Общие вопросы](wiki/Faq)
 
-Сообщения об ошибках в работе и прочие пожелания желательно оставлять в [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new)
+Сообщения об ошибках в работе и прочие пожелания желательно оставлять в [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Пожалуйста! Прежде чем сообщать об ошибках, прочитайте [данное руководство](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Bug-writing-guidelines)!
 
 Также доступен тред на имиджборде с [обсуждением](http://iichan.ru/b/res/2209938.html).
 
