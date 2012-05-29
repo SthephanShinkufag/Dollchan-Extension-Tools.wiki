@@ -8,6 +8,23 @@
 
 Скачать более ранние версии с [freedollchan.org](http://www.freedollchan.org/scripts)
 
+== **v2012.05.30** ==
+
+Скачать [исходный](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4896a16be2bc1e326304322f682a69d8f16238b9/Dollchan_Extension_Tools.user.js) / [сжатый](https://github.com/downloads/SthephanShinkufag/Dollchan-Extension-Tools/Dollchan_Extension_Tools_v20120530_compiled.user.js) файл
+
+>
+* Опция "Предварительно загружать изображения*". Возможность просматривать полные изображения при отсутствии интернет-соединения, либо утонувшем треде. (Firefox/Chrome)
+* Опция "Удалять EXIF-данные из JPEG-изображений"
+* Автоподгрузка через API на dobrochan.ru
+* Подержка britfa.gs
+* Ускорение работы в Chrome/Opera
+* Улучшена анимация в скрипте.
+* Новая тема скрипта "Glass Blue"
+* Поддержка нового html на 4chan.org
+* Добавлена задержка появления превью.
+* Множественные исправления текущих проблем.
+
+
 == **v2012.04.29** ==
 
 Скачать [исходный](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/ee9a710dab9f7de7409f78b9dc35c7f497e8256a/Dollchan_Extension_Tools.user.js) / [сжатый](https://github.com/downloads/SthephanShinkufag/Dollchan-Extension-Tools/Dollchan_Extension_Tools.user.js) файл
