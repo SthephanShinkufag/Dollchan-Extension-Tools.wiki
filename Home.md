@@ -10,7 +10,7 @@
 * [Выражения и команды](wiki/Spells)
 * [Описание настроек](wiki/Settings)
 
-Сообщения об ошибках в работе и прочие пожелания желательно оставлять в [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Также доступен текущий тред с [обсуждением](http://iichan.ru/b/res/2209938.html) на имиджборде.
+Сообщения об ошибках в работе и прочие пожелания желательно оставлять в [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Также доступен текущий тред с [обсуждением](http://iichan.ru/b/res/2318140.html) на имиджборде.
 
 Пожалуйста! Прежде чем сообщать об ошибках, прочитайте [данное руководство](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Bug-writing-guidelines)!
 
