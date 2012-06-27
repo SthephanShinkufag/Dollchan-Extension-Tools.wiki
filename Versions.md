@@ -8,6 +8,24 @@
 
 Скачать более ранние версии с [freedollchan.org](http://www.freedollchan.org/scripts)
 
+== **v2012.06.27** ==
+
+>
+* Поддержка Safari. ([Подробнее](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Installation))
+* Возможность интеллектуального распознавания и скрытия схожих изображений. (В меню кнопки скрытия поста. [Подробнее](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Spells))
+* Новый оператор скрытия по тегам ютуба #vtag. ([Подробнее](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Spells))
+* Возможность создавать и отправлять rarjpeg и rarpng файлы. (Firefox/Chrome)
+* Детектор rarjpeg/rarpng файлов на странице. Опция "Распознавать rarJPEG'и в изображениях". (Требует включенной опции "Предварительно загружать изображения") (Firefox/Chrome)
+* Анимирование gif фалов на странице. (Требует включенной опции "Предварительно загружать изображения*") (Firefox/Chrome)
+* Опция "Удалять имя из отправляемых файлов". (Firefox/Chrome)
+* Добавлена кнопка очистки поля "Файл" формы отправки.
+* Desktop-уведомления о новых постах. (Опция "Уведомления на рабочем столе") (Chrome)
+* Добавлен стиль "Glass Black".
+* Новый формат хранения пользовательских даных. (Несовместим с данными прошых версий)
+* Возможность звукового оповещения при появлении новых постов в треде. (Значок динамика на панели)
+* Настраиваемый в секундах интервал обновления треда.
+
+
 == **v2012.05.30** ==
 
 Скачать [исходный](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4896a16be2bc1e326304322f682a69d8f16238b9/Dollchan_Extension_Tools.user.js) / [сжатый](https://github.com/downloads/SthephanShinkufag/Dollchan-Extension-Tools/Dollchan_Extension_Tools_v20120530_compiled.user.js) файл
@@ -15,12 +33,12 @@
 >
 * Опция "Предварительно загружать изображения*". Возможность просматривать полные изображения при отсутствии интернет-соединения, либо утонувшем треде. (Firefox/Chrome)
 * Опция "Удалять EXIF-данные из JPEG-изображений". (Firefox/Chrome)
-* Автоподгрузка через API на dobrochan.ru
-* Подержка britfa.gs
-* Ускорение работы в Chrome/Opera
+* Автоподгрузка через API на dobrochan.ru.
+* Подержка britfa.gs.
+* Ускорение работы в Chrome/Opera.
 * Улучшена анимация в скрипте.
-* Новая тема скрипта "Glass Blue"
-* Поддержка нового html на 4chan.org
+* Новая тема скрипта "Glass Blue".
+* Поддержка нового html на 4chan.org.
 * Добавлена задержка появления превью.
 * Множественные исправления текущих проблем.
 
