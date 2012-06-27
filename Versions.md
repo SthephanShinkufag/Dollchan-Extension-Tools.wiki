@@ -10,13 +10,15 @@
 
 == **v2012.06.27** ==
 
+Скачать [исходный](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/edf53022cfed5d4f7870627126f046defa8eee08/Dollchan_Extension_Tools.user.js) файл
+
 >
 * Поддержка Safari. ([Подробнее](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Installation))
-* Возможность интеллектуального распознавания и скрытия схожих изображений. (В меню кнопки скрытия поста. [Подробнее](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Spells))
-* Новый оператор скрытия по тегам ютуба #vtag. ([Подробнее](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Spells))
-* Возможность создавать и отправлять rarjpeg и rarpng файлы. (Firefox/Chrome)
-* Детектор rarjpeg/rarpng файлов на странице. Опция "Распознавать rarJPEG'и в изображениях". (Требует включенной опции "Предварительно загружать изображения") (Firefox/Chrome)
-* Анимирование gif фалов на странице. (Требует включенной опции "Предварительно загружать изображения*") (Firefox/Chrome)
+* Возможность интеллектуального распознавания и скрытия схожих изображений - оператор #ihash. (В меню кнопки скрытия поста. [Подробнее](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Spells))
+* Новый оператор скрытия по тегам ютуба - #vtag. ([Подробнее](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Spells))
+* Возможность создавать и отправлять rarjpeg- и rarpng-файлы. (Firefox/Chrome)
+* Детектор rarjpeg- и rarpng-файлов на странице. Опция "Распознавать rarJPEG'и в изображениях". (Требует включенной опции "Предварительно загружать изображения") (Firefox/Chrome)
+* Анимирование gif-фалов на странице. (Требует включенной опции "Предварительно загружать изображения*") (Firefox/Chrome)
 * Опция "Удалять имя из отправляемых файлов". (Firefox/Chrome)
 * Добавлена кнопка очистки поля "Файл" формы отправки.
 * Desktop-уведомления о новых постах. (Опция "Уведомления на рабочем столе") (Chrome)
