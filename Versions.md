@@ -10,7 +10,7 @@
 
 == **v2012.06.27** ==
 
-Скачать [исходный](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/edf53022cfed5d4f7870627126f046defa8eee08/Dollchan_Extension_Tools.user.js) файл
+Скачать [исходный](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/60ab30d0ecbd91734ac95b435b22385e69467b49/Dollchan_Extension_Tools.user.js) файл
 
 >
 * Поддержка Safari. ([Подробнее](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Installation))
