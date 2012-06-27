@@ -8,9 +8,9 @@
 
 Скачать более ранние версии с [freedollchan.org](http://www.freedollchan.org/scripts)
 
-== **v2012.06.27** ==
+== **v2012.06.28** ==
 
-Скачать [исходный](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/60ab30d0ecbd91734ac95b435b22385e69467b49/Dollchan_Extension_Tools.user.js) файл
+Скачать [исходный](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/f17dcf674476a34c2cf04cb94ce2448f959eea21/Dollchan_Extension_Tools.user.js) / [сжатый](https://github.com/downloads/SthephanShinkufag/Dollchan-Extension-Tools/Dollchan_Extension_Tools_v20120628_compiled.user.js) файл
 
 >
 * Поддержка Safari. ([Подробнее](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Installation))
