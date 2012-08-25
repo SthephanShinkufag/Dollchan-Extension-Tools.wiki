@@ -14,7 +14,7 @@
 
 ### ![Opera](http://www.freedollchan.org/_/rsrc/1292779097377/scripts/Opera_icn.png?height=17&width=17) Opera
 
-**Требования**: версия 9.6 и выше.
+**Требования**: версия 10.5 и выше.
 
 **Установка**:
 
