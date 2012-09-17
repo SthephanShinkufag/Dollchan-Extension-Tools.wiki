@@ -3,9 +3,8 @@
 * [Описание установки скрипта](wiki/Installation)
 * [Поддерживаемые сайты](wiki/Supported)
 * [Выражения и команды](wiki/Spells)
-* [Описание настроек](wiki/Settings)
 
-[Здесь](http://iichan.hk/b/res/2355532.html) доступно текущее обсуждение скрипта на iichan.hk.
+Текущее обсуждение скрипта доступно на [iichan.hk](http://iichan.hk/b/res/2355532.html).
 
 Сообщения об ошибках в работе и прочие пожелания желательно оставлять в [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Пожалуйста! Прежде чем сообщать об ошибках, прочитайте [данное руководство](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Bug-writing-guidelines)!
 
