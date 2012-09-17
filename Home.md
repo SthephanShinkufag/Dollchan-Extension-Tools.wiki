@@ -14,4 +14,4 @@
 
 Юзерскрипт предоставляется с открытым незашифрованным кодом. Пользователь сам несет ответственность за использование скрипта.
 
-![INSTALL DOLLCHAn EXTENSION](http://www.freedollchan.org/_/rsrc/1347880035091/scripts/INSTALL_DOLLCHAN_EXTENSION.png)
+## [INSTALL DOLLCHAN EXTENSION](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
