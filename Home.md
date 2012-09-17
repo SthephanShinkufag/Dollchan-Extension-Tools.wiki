@@ -10,8 +10,10 @@
 * [Выражения и команды](wiki/Spells)
 * [Описание настроек](wiki/Settings)
 
-Сообщения об ошибках в работе и прочие пожелания желательно оставлять в [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Также доступен текущий тред с [обсуждением](http://iichan.hk/b/res/2355532.html) на имиджборде.
+[Здесь](http://iichan.hk/b/res/2355532.html) доступно текущее обсуждение скрипта.
 
-Пожалуйста! Прежде чем сообщать об ошибках, прочитайте [данное руководство](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Bug-writing-guidelines)!
+Сообщения об ошибках в работе и прочие пожелания желательно оставлять в [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Пожалуйста! Прежде чем сообщать об ошибках, прочитайте [данное руководство](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Bug-writing-guidelines)!
 
 Юзерскрипт предоставляется с открытым незашифрованным кодом. Пользователь сам несет ответственность за использование скрипта.
+
+![INSTALL DOLLCHAn EXTENSION](http://www.freedollchan.org/_/rsrc/1347880035091/scripts/INSTALL_DOLLCHAN_EXTENSION.png)
