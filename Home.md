@@ -3,7 +3,6 @@
 
 #### Вики-страницы:
 
-* [Доступные версии скрипта](wiki/Versions)
 * [Поддерживаемые сайты](wiki/Supported)
 * [Установка скрипта](wiki/Installation)
 * [Руководство по репортам](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Bug-writing-guidelines)
