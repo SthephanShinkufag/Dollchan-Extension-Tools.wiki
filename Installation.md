@@ -6,12 +6,12 @@
 
 **Установка**:
 
-1. Установите расширение [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/), либо [Scriptish](https://addons.mozilla.org/firefox/addon/scriptish/).
+1. Установите расширение [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/), либо [Scriptish](https://addons.mozilla.org/firefox/addon/scriptish/). **Для версий 17 и выше**: для нормальной работы скрипта установите разрабатываемые версии [Scriptish](https://github.com/scriptish/scriptish-nightlies/downloads) или [Greasemonkey](https://arantius.com/misc/gm-nightly/greasemonkey-2012.09.17.nightly.xpi)
 
 2. Установите скрипт, нажав по ссылке, либо скачайте и перетяните файл скрипта в браузер, после чего подтвердите.
 
 **Удаление настроек**: просто удалить скрипт из Greasemonkey/Scriptish. Либо, опционально, набрать в адресной строке `about:config`, сделать поиск по DESU, и сбросить найденное.
-
+<hr>
 ### ![Opera](http://www.freedollchan.org/_/rsrc/1292779097377/scripts/Opera_icn.png?height=17&width=17) Opera
 
 **Требования**: версия 11 и выше.
@@ -31,7 +31,7 @@
 6. Для работы скрипта на https:// ресурсах введите в адресную строку `opera:config` > `User JavaScript on HTTPS`, установите галочку.
 
 **Удаление настроек**: удалить записи для посещаемых борд, введя в адресной строке `opera:webstorage`.
-
+<hr>
 ### ![Chrome](http://www.freedollchan.org/_/rsrc/1292779097369/scripts/Chrome_icn%20-%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.png?height=17&width=17) Google Chrome
 
 **Требования**: версия 5.0 и выше.
