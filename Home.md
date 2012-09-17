@@ -3,7 +3,7 @@
 
 #### Вики-страницы:
 
-* [Установка скрипта](wiki/Installation)
+* [Описание установки скрипта](wiki/Installation)
 * [Поддерживаемые сайты](wiki/Supported)
 * [Выражения и команды](wiki/Spells)
 * [Описание настроек](wiki/Settings)
