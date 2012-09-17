@@ -1,0 +1,1 @@
+## [INSTALL DOLLCHAN EXTENSION](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
