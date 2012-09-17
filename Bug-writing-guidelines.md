@@ -1,8 +1,7 @@
 ## Прежде чем отправить сообщение об ошибке
 
 1. Убедитесь, что Вы используете последнюю версию скрипта.
-    * Также убедитесь, что ошибка появляется в [разрабатываемой версии скрипта](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
-2. Поищите вашу ошибку в [списке уже извеcтных ошибок](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues?direction=desc&sort=created&state=open).
+2. Поищите вашу ошибку в [списке уже известных ошибок](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues?direction=desc&sort=created&state=open).
 3. Откройте [форму для заполнения ошибок](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new), и укажите:
     * браузер и его версию;
     * используемую версию скрипта;
