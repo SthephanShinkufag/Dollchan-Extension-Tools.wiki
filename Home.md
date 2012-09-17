@@ -9,6 +9,8 @@
 
 Сообщения об ошибках в работе и прочие пожелания желательно оставлять в [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Пожалуйста! Прежде чем сообщать об ошибках, прочитайте [данное руководство](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Bug-writing-guidelines)!
 
-Юзерскрипт предоставляется с открытым незашифрованным кодом. Пользователь сам несет ответственность за использование скрипта.
+По различным вопросам, пишите на почтовый ящик: [straiister@yandex.ru](straiister@yandex.ru). 
+
+Скрипт предоставляется с открытым незашифрованным кодом. Пользователь сам несет ответственность за использование скрипта.
 
 ## [INSTALL DOLLCHAN EXTENSION](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
