@@ -45,7 +45,7 @@
 
 `#words[b](gay) | #words[b](durr)` &ndash; скроет все посты на доске `/b/`, содержащие в любом месте или `gay`, или `durr`. Например, будут скрыты посты "You are homo gay." и "Hurr durr, your argument is invalid!"<br>
 `#words(gay) & #words(durr)` &ndash; скроет посты, содержащие одновременно `gay` и `durr`. Например, пост "You are homo gay!" скрыт не будет. Но в тоже время, будет скрыт "Hurr durr! Fake and gay !"<br>
-`!#words(nya)` &ndash; скроет посты, не содержащие слово `nya`. Будет скрыт пост, "Hi, animufags!", но не будет тронут "Hi, animufags! Nyaaaa~"<br>
+`!#words(nya)` &ndash; скроет посты, не содержащие слово `nya`. Будет скрыт пост, "Sage to animufags!", но не будет тронут "Hi, animufags! Nyaaaa~"<br>
 `(#words(:3) | #words(^_^)) & #words(sage)` &ndash; скроет посты "Sage!! ^_^", "Sage :3", но не скроет "Nya! :3"
 
 
@@ -53,8 +53,9 @@
 
 Возвращает `true`, если пост является опом. Аргумент игнорируется. Позволяет скрывать только треды, либо только ответы. Примеры:
 
-`#op & #words(roll)` &ndash; скроет треды, содержащие `roll`. Например, будет скрыт тред с темой `Roll thread go!`
-`!#op() & #words[a](bump)` &ndash; скроет посты в `/a/`, содержащие `bump`, кроме тредов.
+`#op & #words(roll)` &ndash; скроет треды во всех досках, содержащие `roll`. Например, будет скрыт тред с темой "Roll thread go!"<br>
+#op[a] & !#words(touhou) &ndash; скроет все треды в `/a/`, не содержащие в оп-посте слова `touhou`
+`!#op() & #words[a](bump)` &ndash; скроет посты в `/a/`, содержащие `bump`, кроме тредов
 
 
 ### #subj
