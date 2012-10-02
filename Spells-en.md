@@ -24,11 +24,9 @@ In case of a few spells, then they must be combined into a single logical expres
 * `!` &ndash; logic "NOT", `!#spell_1`
 * `)` и `(` &ndash; brackets for logical combinations, `(#spell_1 & #spell_2) | #spell_3`
 
-All of this is clearly shown below, in `#words` example.
+**Important!** Each closing bracket in `)` arguments of hiding spells `#words`, `#name` and `#trip`, and replacement string in the argument of replace spells `#rep` and `#outrep` must be screened thus: `\)`.
 
-**Important!** Each closing bracket in `)` arguments of hiding spells `#words`, `#name` and `#trip`, and replacement string in argument of replcae spells `#rep` and `#outrep` must be screened thus: `\)`.
-
-**Important** All hiding spells should be linked by logical operators. Simple entry in a new line, like in the old format - is unacceptable. This is example of valid entries:
+**Important** All hiding spells should be linked by logical operators. Simple entry in a new line, like in the old format - is unacceptable. Here is an example of the proper recording:
 
 <pre>
 #spell_1 |
