@@ -287,6 +287,7 @@
 
 * `#video[b](/rickroll/i)` &mdash; скрыть посты с youtube-рикроллом на доске `/b/`
 * `#video(/vocaloid|miku|iosys|nya|neko|japan|touhou|anime/i)` - скрыть по всем перечисленным совпадениям в названии
+* `#video(/цой|летов|гражданск|rick|skrillex|bieber/i)`
 
 ***
 
