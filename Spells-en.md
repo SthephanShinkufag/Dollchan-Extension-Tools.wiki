@@ -1,7 +1,7 @@
 ## Magic spells
 
-Dollchan Extension has a lot of features for content managing on a page, what includes posts hiding with a various conditions, and for content replacement with a regular expressions.
-Due to fact that the script is in state of permanent development, a set of control words can be changed and updated.
+Dollchan Extension has a lot of features for content managing on a page, what includes posts hiding with a various conditions, and content replacement with a regular expressions.
+Due to the fact that the script is in state of permanent development, a set of control words can be changed and updated.
 
 ## Hiding spells
 
@@ -9,15 +9,15 @@ All of them have the following syntax:
 
 `#spell_name[board_name,thread_number](arguments)`
 
-Where `[board_name,thread_number]` is the scope of spell in the certain thread of board. In this case, outside the thread, it will not work. You can also specify:
+Where `[board_name,thread_number]` is the scope of spell in the certain thread of the certain board. In this case, outside the thread, it will not work. You can also specify:
 
 * `#spell_name(arguments)` &ndash; then it will apply to all boards and threads<br />
-* `#spell_name[board_name](arguments)` &ndash; effects on one board and all of its threads<br />
-* `#spell_name[board_name,](arguments)` &ndash; effects only on the board but not in the thread
+* `#spell_name[board_name](arguments)` &ndash; effects on the specified board and all of its threads<br />
+* `#spell_name[board_name,](arguments)` &ndash; effects only on the specified board but not in the thread
 
-Each hiding spell can return two states &ndash; `true` and `false`. If while checking of all conditions it retruns `true` for one of posts, then that post will be hidden. In case that this post will be op-post, the whole thread will be hidden. To be able to hide threads, the option `Filters` &ndash; `Apply filters to threads` must be enabled.
+Each hiding spell can return two states &ndash; `true` and `false`. If while checking of all conditions it retruns `true` for one of posts, then that post will be hidden. In a case that this post will be op-post, the whole thread will be hidden. To be able to hide threads, the option `Filters` &ndash; `Apply filters to threads` must be enabled.
 
-In case of a few spells, then they must be combined into single logical expression, which for each posts will also return `true` or `false`. For that, use the following logic operations:
+In a case of a few spells they must be combined into the logical expression, which will also return `true` or `false` for each post. For that, use the following logic operations:
 
 * `&` &ndash; logic "AND",  `#spell_1 & #spell_2`
 * `|`  &ndash; logic "OR", `#spell_1 | #spell_2`
