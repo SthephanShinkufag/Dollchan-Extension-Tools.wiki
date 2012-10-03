@@ -46,9 +46,9 @@ Returns `true`, if a text or a theme in message includes the expression specifie
 
 * `#words(herp derp)` &mdash; hides the posts that contain "herp derp" (including "Ololo hErP DeRp!11", "HURR DURR HERP DERP HUUUURRRR", etc)
 * `#words[b](fag)` &mdash; hides the posts on `/b/` board and its threads that contain "fag" (including "Faggot! Sage!", "OP IS A FAG", "A am oldfag, and you are dick", etc)
-* `#words[b,32768](fag)` &mdash;  hides the posts of thread №32768 on `/b/` board that contain "fag". In this case, the posts will be hidden only if you are in this thread
+* `#words[b,32768](fag)` &mdash;  hides the posts of thread `№32768` on `/b/` board that contain "fag". In this case, the posts will be hidden only if you are in this thread
 * `#words[b,](fag)` &mdash; similarly, but the posts will disappear only when viewing the threads of `/b/` board
-* `#words(123\))` &mdash; hide the posts that contain "123)." Please note that the bracket `)` is screened.
+* `#words((123\))` &mdash; hide the posts that contain "(123)" Please note that the bracket `)` is screened.
 
 ***
 
