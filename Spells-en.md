@@ -26,15 +26,17 @@ If all spells evaluates to `true` for the post, then it will be hidden. If that 
 
 **Important!** Each closing bracket `)` in the argument of spells `#words`, `#name` and `#trip`, and replacement string in the argument of spells `#rep` and `#outrep` must be preceded with `\`: `\)`.
 
-**Important** All hiding spells should be linked by a logical operators. Simple entry in a new line, like in the old format is unacceptable. Here is an example of the proper recording:
+**Important!** All hiding spells should be linked by a logical operators. Simple entry in a new line, like in the old format is unacceptable. Here is an example of the proper recording:
 
-```
+<pre>
 #spell_1 |
-#spell_2 |
-!#spell_3 |
-#spell_4 & #spell_5 |
-!(#spell_6 & #spell_7 | #spell_8)
-```
+!#spell_2 |
+(#spell_3 & #spell_4) |
+!(#spell_5 & #spell_6) |
+((#spell_7 | #spell_8) & #spell_9)
+</pre>
+
+**Important** Please note that all spells with the operator `&` are combined with brackets to perform logical operations in correct order. The lack of brackets will cause to incorrect handling of your expressions by the compiler.
 
 ***
 
@@ -49,6 +51,51 @@ Returns `true`, if a text or a theme in message contains argument string. Case a
 * `#words[b,32768](fag)` &mdash;  hides any post that contains "fag" in thread `№32768` on `/b/` board. Post will be hidden only if you are in this thread.
 * `#words[b,](fag)` &mdash; similarly as above, but the posts will be hidden only when you view the threads on `/b/` board
 * `#words((123\))` &mdash; hide any post that contains "(123)" Please note that the close bracket `)` is escaped.
+
+***
+
+### Examples of logical operations:
+
+* Hide any post [with word "fag"] [OR] [the word "derp"]
+
+`#words(fag) | #words(derp)` &mdash; hides, for example, such posts as "You are fag!", "Hurr durr derp.", "You are fag, derp!" etc
+
+* Hide any post [with word "fag"] [AND] [the word "derp"]
+
+`#words(fag) & #words(derp)` &mdash; hides only "You are fag, derp!", because it contains both of this words
+
+* Hide any post that [NOT] [contains the word "nya"]
+
+`!#words(nya)` &mdash; in this case, the post "You are fag, derp!" will be hidden, because it not contains "nya". But the post "You are fag, nya!" will be not hidden.
+
+* Hide any post that [NOT\] ( [contains smile":3"] [OR] ["^_^"] ) [AND] [contains the word "fag"]
+
+`!(#words(:3) | #words(^_^)) & #words(LoL)` &mdash; will hide posts "LoL! ^_^", "LoL :3", because they contain smiles. But post "Nya! :3" will be not hidden, because not contains "LoL".
+
+***
+
+### Anti-wipe detector #wipe
+
+The script has built-in algorithms for search messages that can fit to definition of a wipe, and not specific to usual text. These messages usually contain a high percentage of repeating words and lines, incorrect average words size and non-specific characters.
+
+The spell of anti-wipe detector has the following format:
+
+`#wipe[board_name,thread_number](list)`
+
+the argument of list can contain following parameters:
+
+* `samelines` - detector of a large percentage of duplicate rows
+* `samewords` - tdetector of a high percentage of repeating words
+* `longwords` - detector of a long words, non-specific for usual text
+* `symbols` - detector of a large percentage of non-alphabetic characters
+* `capslock` - detector of a large percentage of CapsLock and uppercase words
+* `numbers` - detector of a large percentage of numeric characters
+
+Examples of use:
+
+* `#wipe(samelines,samewords,longwords,numbers)` &mdash; enables listed detectors on all boards
+* `#wipe[b,32767](capslock,symbols,numbers)` &mdash; enables listed detectors in thread `№32768` on `/b/` board
+* `!#op & #wipe[b](capslock)` &mdash; enables capslock detecor on `/b/` board, but without affecting the threads
 
 ***
 
