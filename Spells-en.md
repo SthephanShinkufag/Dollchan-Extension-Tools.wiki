@@ -11,16 +11,16 @@ All of them have the following syntax:
 
 `[board_name,thread_number]` is the scope of spell, which means that spell works in the thread `thread_number` of the board `board_name`. **Outside the scope spell always returns `false`.** You can also specify:
 
-* `#spell_name(arguments)` &ndash; spell works in all boards and threads
-* `#spell_name[board_name](arguments)` &ndash; spell works on the `board_name` and all of its threads
-* `#spell_name[board_name,](arguments)` &ndash; spell works only on the `board_name` but not in the thread
+* `#spell_name(arguments)` &mdash; spell works in all boards and threads
+* `#spell_name[board_name](arguments)` &mdash; spell works on the `board_name` and all of its threads
+* `#spell_name[board_name,](arguments)` &mdash; spell works only on the `board_name` but not in the thread
 
 Each hiding spell returns `true` and `false`. If there are few spells they must be combined into the logical expression, which also returns `true` or `false`. You can use the following logic operations to do that:
 
-* `&` &ndash; logic "AND",  `#spell_1 & #spell_2`
-* `|`  &ndash; logic "OR", `#spell_1 | #spell_2`
-* `!` &ndash; logic "NOT", `!#spell_1`
-* `)` и `(` &ndash; brackets for logical combinations, `(#spell_1 & #spell_2) | #spell_3`
+* `&` &mdash; logic "AND",  `#spell_1 & #spell_2`
+* `|`  &mdash; logic "OR", `#spell_1 | #spell_2`
+* `!` &mdash; logic "NOT", `!#spell_1`
+* `)` и `(` &mdash; brackets for logical combinations, `(#spell_1 & #spell_2) | #spell_3`
 
 If all spells evaluates to `true` for the post, then it will be hidden. If that post is op-post, the whole thread will be hidden.
 
@@ -96,6 +96,23 @@ Examples of use:
 * `#wipe(samelines,samewords,longwords,numbers)` &mdash; enables listed detectors on all boards
 * `#wipe[b,32767](capslock,symbols,numbers)` &mdash; enables listed detectors in thread `№32768` on `/b/` board
 * `!#op & #wipe[b](capslock)` &mdash; enables capslock detecor on `/b/` board, but without affecting the threads
+
+***
+
+### #op
+
+`#op[board_name,thread_number]()`
+
+Returns`true`if post is op-post. Argument is ignored. Hides only threads without affecting the normal posts, or conversely. Examples:
+
+* `#op & #words(roll)` &mdash; hides any thread that contains "roll". For example, the thread with "Roll thread go!" theme. Does not affects inside thread
+* `#op[a] & !#words(touhou)` &mdash; hides any thread on `/a/`, that not contains "touhou"
+* `!#op() & #words[a](bump)` &mdash; hides regular posts on `/a/`, that contains "bump". Does not affects on op-posts (i.e. threads)
+
+**Important!** `#op` is only an indicator of op-posts (i.e., threads), and does not allow any data in the argument
+
+* `#op(fool)` &mdash; is incorrect! This is equivalent to `#op()`, and will hide all your threads
+* `#op & #words(fool)` &mdash; correct entry!
 
 ***
 
