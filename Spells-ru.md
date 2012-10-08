@@ -75,7 +75,6 @@
 <pre>
 #wipe(samelines,samewords,longwords,numbers) |
 #exp(/^(?:bump|up|бамп|вверх)$/i) |
-#img[a,65535](<20) |
 (#all[b,32767] & !#img) |
 (#name(Сажа-кун) & #trip(!!SAGEy+453)) |
 (#op & #subj(/rozen maiden|pony/i)) |
