@@ -221,15 +221,24 @@ Examples of use:
 
 `#subj[board,thread](regexp)`
 
-Returns `true`, if the text content of the post subject is match to regexp (regular expression), specified in the argument. If there is no argument, it returns `true` if there are subject in the post.
+Returns `true`, if the text content of post subject is match to regexp (regular expression), specified in the argument. If there is no argument, it returns `true` if post contains subject.
 
 More about regular expressions you can read [here](http://en.wikipedia.org/wiki/Regexp). The expression must be look like `/pattern/`, or `/pattern/i`, where `i` is the case insensitivity flag. Flag `g` for `#subj` is useless, because the posts wiil be hidden on the first match. Examples:
 
-* `#subj(/sage/i)` &mdash; hides any post or thread, that contains "sage" in subject.
+* `#subj(/sage/i)` &mdash; hides any post or thread, that contains word "sage" in subject.
 * `#subj[b,32767]` &mdash; hides in thread `№32767` on `/b/` any post with existing subject.
 * `(#all[b,32767] & !#subj)` &mdash; hides in thread `№32767` on `/b/` any post without subject.
 * `(#op[b] & !#subj)` &mdash; hides on /b/ any thread without subject.
 * `(#op[b] & #subj(/newfags|triforce/i))` &mdash; hides on `/b/` any thread with words "newfags" or "triforce" in subject (for example, "Newfags vs oldfags", "You can't triforce").
+
+### #name
+
+`#name[board,thread](string)`
+
+Returns `true`, if user name in post contains expression specified in the argument string. Case sensitive. If there is no argument, it returns `true` if post contains user name. Examples:
+
+* `#name[a](Bob)` &mdash; hides on `/a/` any post or thread with word "Bob" in user name.
+* `#name[b,32767](Sage)` &mdash; hides in thread `№32767` on `/b/` any post, that contains word "Sage" in user name, (for example, posts of "Sage-kun" namefag).
 
 ***
 
