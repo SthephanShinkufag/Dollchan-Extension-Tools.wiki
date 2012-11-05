@@ -246,7 +246,7 @@ Returns `true`, if user name in post contains expression specified in the argume
 
 `#trip[board,thread](string)`
 
-Returns `true`, if user trip-code in post equals expression specified in the argument string. If there is no argument, it returns `true` if post contains any trip-code. Examples:
+Returns `true`, if user trip-code in post contains expression specified in the argument string. If there is no argument, it returns `true` if post contains any trip-code. Examples:
 
 * `#trip` &mdash; hides any post or thread with trip-code.
 * `#trip(TRiF0RCE9)` &mdash; hides any post or thread with trip-code "!TRiF0RCE9" or "!!TRiF0RCE9".
@@ -275,7 +275,7 @@ This spell is automatically added, if you click on the sage icon in post.
 
 `#tlen[board,thread](argument)`
 
-Returns `true`, if the length of the post text corresponds to the argument. May contain exact values, ranges and lists. If there is no argument, it returns `true` if post contains any text. Examples:
+Returns `true`, if the text length in post corresponds to the argument. May contain exact values, ranges and lists. If there is no argument, it returns `true` if post contains any text. Examples:
 
 * `#tlen(22)` &mdash; hides any post with 22 symbols in text.
 * `#tlen(500-10000)` &mdash; hides any post with more than 500 symbols in text.
@@ -293,7 +293,7 @@ If you select `"Hide without text"` in menu of post hiding button, and this post
 
 `#num[board,thread](argument)`
 
-Returns `true`, if index number of the post in a thread corresponds to the argument. Argument is required, and, as in case of `#tlen` spell, may contain exact values, ranges and lists. Use this spell to hide posts by their indexes, or to exclude posts from filters scope. Examples:
+Returns `true`, if post index number in a thread corresponds to the argument. Argument is required, and, as in case of `#tlen` spell, may contain exact values, ranges and lists. Use this spell to hide posts by their indexes, or to exclude posts from filters scope. Examples:
 
 * `#num[b,32767](100-200)` &mdash; hides in thread `№32767` on `/b/` any post with index number between 100 and 200.
 * `#num[m,65535](100-200,255,300-500)` &mdash; hides in thread `№65535` on `/m/` any post with index number specified in list.
@@ -370,12 +370,31 @@ Returns `true`, if the <u>text</u> information about post image corresponds to a
 
 `#ihash[board,thread](hash)`
 
-Returns `true`, if post image corresponds to hash specified in argument. Argiument required.
+Returns `true`, if post image corresponds to hash specified in the argument. Argument required.
 
-Spell allows you to intelligently hide <i>similar</i> images, comparing their [hash](http://en.wikipedia.org/wiki/Hash_function), that obtains by filtering and checksum. You can select menu `"Hide similar images"`. Then generated hash with spell `#ihash` will be added to spells list automatically. Example:
+This spell allows you to intellectually hide <u>similar</u> images by comparing their [hash](http://en.wikipedia.org/wiki/Hash_function), that obtained by filtering and checksum recieving. You can select menu `"Hide similar images"` of a post hiding button, and generated hash with `#ihash` will be added to the spells list automatically. Examples:
 
-* `#ihash(603323568)` &mdash; hides any post with specified image hash.
-* `#ihash[b,32767](267050447) & !#tlen` &mdash; hides in thread `№32767` on `/b/` any post with specified image hash, but without text message.
+* `#ihash(603323568)` &mdash; hides any post with a specified image hash.
+* `#ihash[b,32767](267050447) & !#tlen` &mdash; hides in thread `№32767` of `/b/` any post with a specified image hash, but without a text.
+
+***
+
+### #exp
+
+`#exp[доска,тред](регекс)`
+
+Возвращает `true`, если текст поста соответствует регексу (регулярному выражению), указанному в аргументе. Аргумент обязателен.
+
+Спелл позволяет использовать регулярные выражения для поиска и скрытия по <u>текстовому содержимому</u> поста, без учета разметки. Выражение должно иметь вид `/шаблон/`, либо `/шаблон/i`, где `i` &mdash; флаг нечувствительности к регистру. Прочие флаги для спелла `#exp` бесполезны, так как пост скрывается при первом найденном совпадении. Примеры:
+
+* `#exp(/^[^A-ZА-Я\.]+$/)` &mdash; скрыть посты без заглавных букв и точек.
+* `#exp[b](/\u25b2\s\u25b2/)` &mdash; скрыть трифорсы на доске `/b/`.
+* `#exp[b,32767](/(?:>>\d+\s*){8}/)` &mdash; скрыть вайп >>ссылками в треде `№32767` доски `/b/`.
+* `#exp(/[fs]uck|fag|dick/i)` &mdash; "fuck", "Suck", "FAG", "dick", и т.п..
+* `#exp(/[hd]urr/i)` &mdash; "hurr", "HURR", "durr", "DuRr", и т.п.
+* `(#op & #exp(/конф(?:ер|[оау]ч?|ы)/i))` &mdash; "конфочка", "конференция", и т.п. в оп-постах.
+* `#exp(/в ?контакт/i)` &mdash; "в контакте", "вконтакт", и т.п.
+* `#exp(/[^a-zа-я](?:re|ре)?(?:roll|ролл)/i)` &mdash; "roll", "reroll", "ролл", "реролл", и т.п.
 
 ***
 
