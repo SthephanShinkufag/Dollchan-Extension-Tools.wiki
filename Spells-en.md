@@ -5,35 +5,87 @@ Due to the fact that the script is in state of permanent development, a set of c
 
 ## Hiding spells
 
-All of them have the following syntax:
+Each hiding spell returns `true` and `false`. If one of spells evaluates to `true` for the post, then it will be hidden. If that post is op-post, the whole thread will be hidden.
 
-`#spell_name[board_name,thread_number](arguments)`
+Here is the full syntax of hiding spells:
 
-`[board_name,thread_number]` is the scope of spell, which means that spell works in the thread `thread_number` of the board `board_name`. **Outside the scope spell always returns `false`.** You can also specify:
+`#spell[board,thread](argument)`
 
-* `#spell_name(arguments)` &mdash; spell works in all boards and threads
-* `#spell_name[board_name](arguments)` &mdash; spell works on the `board_name` and all of its threads
-* `#spell_name[board_name,](arguments)` &mdash; spell works only on the `board_name` but not in the thread
+where `spell` is the spell name, `board` and `thread` is the scope of spell, `argument` is the condition on which spell evaluates.
 
-Each hiding spell returns `true` and `false`. If there are few spells they must be combined into the logical expression, which also returns `true` or `false`. You can use the following logic operations to do that:
+All of spells can have the following syntax variations:
+
+* `#spell(argument)` &mdash; spell works in all boards and threads.
+* `#spell[board](argument)` &mdash; spell works on the certain board and all of its threads. On other boards it always returns `false`.
+* `#spell[board,](argument)` &mdash; spell works only on the certain board but not in the thread. In the threads of this board, and on other boards it always returns `false`.
+* `#spell[board,thread](argument)` &mdash; spell works in certain thread of the certain board. In this case, outside of ths thread, the spell will always return `false`.
+
+<center><table><tbody>
+  <tr>
+      <td>
+      </td>
+      <td>/b/ board</td>
+      <td>thread 32767 of /b/</td>
+      <td>/c/ board</td>
+      <td>thread 4095 of /c/</td>
+  </tr>
+  <tr>
+      <td>#spell(argument)</td>
+      <td>true/false</td>
+      <td>true/false</td>
+      <td>true/false</td>
+      <td>true/false</td>
+  </tr>
+  <tr>
+      <td>#spell[b\](argument)</td>
+      <td>true/false</td>
+      <td>true/false</td>
+      <td>false</td>
+      <td>false</td>
+  </tr>
+  <tr>
+      <td>#spell[b,\](argument)</td>
+      <td>true/false</td>
+      <td>false</td>
+      <td>false</td>
+      <td>false</td>
+  </tr>
+  <tr>
+      <td>#spell[b,32767\](argument)</td>
+      <td>false</td>
+      <td>true/false</td>
+      <td>false</td>
+      <td>false</td>
+  </tr>
+</tbody></table></center>
+
+In case of few spells they must be combined into the logical expression, which also returns `true` or `false`. You can use the following logic operations to do that:
 
 * `&` &mdash; logic "AND",  `#spell_1 & #spell_2`
 * `|`  &mdash; logic "OR", `#spell_1 | #spell_2`
 * `!` &mdash; logic "NOT", `!#spell_1`
 * `)` и `(` &mdash; brackets for logical combinations, `(#spell_1 & #spell_2) | #spell_3`
 
-If all spells evaluates to `true` for the post, then it will be hidden. If that post is op-post, the whole thread will be hidden.
+**Important!** Each closing bracket `)` in the argument of spells `#words`, `#name` and `#trip`, and replacement string in the argument of spells `#rep` and `#outrep` must be preceded like this: `\)`.
 
-**Important!** Each closing bracket `)` in the argument of spells `#words`, `#name` and `#trip`, and replacement string in the argument of spells `#rep` and `#outrep` must be preceded with `\`: `\)`.
-
-**Important!** All hiding spells should be linked by a logical operators. Simple entry in a new line, like in the old format is unacceptable. Here is an example of the proper recording:
+**Important!** All hiding spells should be linked by a logical operators. Replace spells should be written separately, without logical operators. Here is an example of the proper recording:
 
 <pre>
-#spell_1 |
-!#spell_2 |
-(#spell_3 & #spell_4) |
-!(#spell_5 & #spell_6) |
-((#spell_7 | #spell_8) & #spell_9)
+#wipe(samelines,samewords,longwords,numbers) |
+#exp(/^(?:bump|up|fgsfds)$/i) |
+(#all[b,32767] & !#img) |
+(#name(Sage-kun) & #trip(!!SAGEy+453)) |
+(#op & #subj(/rozen maiden|pony/i)) |
+(#op[s] & #words(newfags)) |
+(#op[b] & (
+    #words(roll thread) |
+    #words(oldfags) |
+    #words(porn)
+)) |
+#video(/rickroll/i)
+
+#rep(/fag/ig,friend)
+#outrep(/\.{3}/g,…)
 </pre>
 
 **Important** Please note that all spells with the operator `&` are combined with brackets to perform logical operations in correct order. The lack of brackets will cause to incorrect handling of your expressions by the compiler.
@@ -42,35 +94,100 @@ If all spells evaluates to `true` for the post, then it will be hidden. If that 
 
 ### #words
 
-`#words[board_name,thread_number](string)`
+`#words[board,thread](string)`
 
 Returns `true`, if a text or a theme in message contains argument string. Case and markup are ignored. Argument is required. Examples:
 
-* `#words(herp derp)` &mdash; hides any post that contains "herp derp" (e.g. "Ololo hErP DeRp!11", "HURR DURR HERP DERP HUUUURRRR", etc)
-* `#words[b](fag)` &mdash; hides any post that contains "fag" only if it located on `/b/` board and its threads (e.g. "Faggot! Sage!", "OP IS A FAG", "A am oldfag, and you are dick", etc)
-* `#words[b,32768](fag)` &mdash;  hides any post that contains "fag" in thread `№32768` on `/b/` board. Post will be hidden only if you are in this thread.
-* `#words[b,](fag)` &mdash; similarly as above, but the posts will be hidden only when you view the threads on `/b/` board
-* `#words((123\))` &mdash; hide any post that contains "(123)" Please note that the close bracket `)` is escaped.
+* `#words(herp derp)` &mdash; hides any post that contains "herp derp" (e.g. "Ololo hErP DeRp!11", "HURR DURR HERP DERP HUUUURRRR", etc).
+* `#words[b](fag)` &mdash; hides on `/b/` and its threads any post that contains "fag" (e.g. "Faggot! Sage!", "OP IS A FAG", "A am oldfag, and you are dick", etc).
+* `#words[b,32767](fag)` &mdash;  hides in thread `№32767` on `/b/` any post that contains "fag". Post will be hidden only if you are in this thread.
+* `#words[b,](fag)` &mdash; similarly as above, but the posts will be hidden only when you view threads list on `/b/` board.
+* `#words(123\)\)\))` &mdash; hide any post that contains "123)))". Please note that all close bracket `\)` are escaped.
 
 ***
 
 ### Examples of logical operations:
 
-* Hide any post [with word "fag"] [OR] [the word "derp"]
+* Hide any post `[with word "fag"] [OR] [the word "derp"]`:
 
-`#words(fag) | #words(derp)` &mdash; hides, for example, such posts as "You are fag!", "Hurr durr derp.", "You are fag, derp!" etc
+`#words(fag) | #words(derp)` &mdash; hides, for example, such posts as "You are fag!", "Hurr durr derp.", "You are fag, derp!" etc.
 
-* Hide any post [with word "fag"] [AND] [the word "derp"]
+* Hide any post `[with word "fag"] [AND] [the word "derp"]`:
 
-`#words(fag) & #words(derp)` &mdash; hides only "You are fag, derp!", because it contains both of this words
+`#words(fag) & #words(derp)` &mdash; hides only "You are fag, derp!", because it contains both of this words.
 
-* Hide any post that [NOT] [contains the word "nya"]
+* Hide any post that `[NOT] [contains the word "nya"]`:
 
 `!#words(nya)` &mdash; in this case, the post "You are fag, derp!" will be hidden, because it not contains "nya". But the post "You are fag, nya!" will be not hidden.
 
-* Hide any post that [NOT\] ( [contains smile":3"] [OR] ["^_^"] ) [AND] [contains the word "fag"]
+* Hide any post that `( [contains the word "fag"] [OR] [contains the word "lol"] ) [AND] [NOT] [contains the word "nya"]`:
 
-`!(#words(:3) | #words(^_^)) & #words(LoL)` &mdash; will hide posts "LoL! ^_^", "LoL :3", because they contain smiles. But post "Nya! :3" will be not hidden, because not contains "LoL".
+`((#words(fag) | #words(lol)) & !#words(nya))` &mdash; will hide posts "Newfag detected!", "LOL HERP DERP", because they contain first two words. But post "Lol nya!" will be not hidden, because not contains "nya".
+
+***
+
+### #all
+
+`#all[board,thread]()`
+
+Always returns `true`. Argument is ignored.
+This is very important auxiliary spell, which is useful if you want to limit the scope.
+
+Let's take a closer look:
+
+* `!#words[b,32767](nya)` &ndash; this expression hides in thread `№32767` on `/b/` any post, that not contains "nya".
+
+**But!!** Outside of thread `№32767` spell `#words[b,32767](nya)` always returns `false`. And `!false` equals `true`. That is, outside this thread all your content will be hidden. 
+
+To solve this problem, use `#all`:
+
+* `(#all[b,32767] & !#words(nya))` &ndash; which means
+
+find and hide `[any post in b/32767] [AND] [NOT] [contains the word "nya"]`.
+
+This expression works correctly, and never returns `true` outside of certain thread, because here we use `#all[b,32767]`, to limit by thread `№32767` on `/b/`.
+
+Other applications:
+
+* `(#all[b] & !#words(nya))` &ndash; hide on `/b/` any post, that not contains "nya".
+* `(!#all[a] & #words(anime))` &mdash; hide on all boards except `/a/` any post that contains "anime".
+* `(!#all[a,4095] & #words(touhou))` &mdash; hide everywhere except `№4095` on `/a/` any post that contains "touhou".
+
+<pre>
+(#all[b,32767] & (
+    #words(butthurt) |
+    #words(herp derp) |
+    #words(ololo)
+))
+</pre>
+
+expression similar to 
+
+<pre>
+#words[b,32767](butthurt) |
+#words[b,32767](herp derp) |
+#words[b,32767](ololo)
+</pre>
+
+but it will runs faster. Always use `#all[board]` or `#all[board,thread]` to group spells with the same scope, it will work faster, and make it easier to orientate in your expressions if you have many of them.
+
+***
+
+### #op
+
+`#op[board,thread]()`
+
+Returns `true` if post is op-post. Argument is ignored. Hides only threads without affecting the normal posts, or conversely. Examples:
+
+* `(#op & #words(roll))` &mdash; hides any thread that contains "roll". For example, the thread with "Roll thread go!" theme. Does not affects inside thread.
+* `(!#op & #words(bump))` &mdash; hides regular posts, that contains "bump". Does not affects on op-posts (i.e. threads).
+* `(#op[a] & !#words(nya))` &mdash; hides any thread on `/a/`, that not contains "nya".
+* `(!#op & #words[b](herp derp))` &mdash; hides regular posts on `/b/` that contains "herp derp", without affecting on op-posts (i.e. threads).
+
+**Important!** `#op` is only an indicator of op-posts (i.e., threads), and does not allow any data in the argument
+
+* `#op(fool)` &mdash; is incorrect! This is equivalent to `#op()`, and will hide all your threads
+* `#op & #words(fool)` &mdash; correct entry!
 
 ***
 
@@ -80,39 +197,23 @@ The script has built-in algorithms for search messages that can fit to definitio
 
 The spell of anti-wipe detector has the following format:
 
-`#wipe[board_name,thread_number](list)`
+`#wipe[board,thread](list)`
 
-the argument of list can contain following parameters:
+the argument of list can contains following comma-separated parameters:
 
-* `samelines` - detector of a large percentage of duplicate rows
-* `samewords` - tdetector of a high percentage of repeating words
-* `longwords` - detector of a long words, non-specific for usual text
-* `symbols` - detector of a large percentage of non-alphabetic characters
-* `capslock` - detector of a large percentage of CapsLock and uppercase words
-* `numbers` - detector of a large percentage of numeric characters
+* `samelines` - detector of a large percentage of duplicate rows,
+* `samewords` - tdetector of a high percentage of repeating words,
+* `longwords` - detector of a long words, non-specific for usual text,
+* `symbols` - detector of a large percentage of non-alphabetic characters,
+* `capslock` - detector of a large percentage of CapsLock and uppercase words,
+* `numbers` - detector of a large percentage of numeric characters.
 
 Examples of use:
 
-* `#wipe(samelines,samewords,longwords,numbers)` &mdash; enables listed detectors on all boards
-* `#wipe[b,32767](capslock,symbols,numbers)` &mdash; enables listed detectors in thread `№32768` on `/b/` board
-* `!#op & #wipe[b](capslock)` &mdash; enables capslock detecor on `/b/` board, but without affecting the threads
-
-***
-
-### #op
-
-`#op[board_name,thread_number]()`
-
-Returns`true`if post is op-post. Argument is ignored. Hides only threads without affecting the normal posts, or conversely. Examples:
-
-* `#op & #words(roll)` &mdash; hides any thread that contains "roll". For example, the thread with "Roll thread go!" theme. Does not affects inside thread
-* `#op[a] & !#words(touhou)` &mdash; hides any thread on `/a/`, that not contains "touhou"
-* `!#op() & #words[a](bump)` &mdash; hides regular posts on `/a/`, that contains "bump". Does not affects on op-posts (i.e. threads)
-
-**Important!** `#op` is only an indicator of op-posts (i.e., threads), and does not allow any data in the argument
-
-* `#op(fool)` &mdash; is incorrect! This is equivalent to `#op()`, and will hide all your threads
-* `#op & #words(fool)` &mdash; correct entry!
+* `#wipe(samelines,samewords,longwords,numbers)` &mdash; enables listed detectors on all boards.
+* `#wipe[b,32767](capslock,symbols,numbers)` &mdash; enables listed detectors in thread `№32767` on `/b/` board.
+* `(!#op & #wipe[b](capslock))` &mdash; enables capslock detecor on `/b/` board, but without affecting the threads.
+* `(#op[a] & #wipe(samelines))` &mdash; enables samelines detecor on `/a/`, which hides only threads.
 
 ***
 
