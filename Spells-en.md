@@ -354,7 +354,7 @@ If you don't want to enter image parameters and calculate its weight, you can se
 
 ### #imgn
 
-`#imgn[[board,thread]](regexp)`
+`#imgn[board,thread](regexp)`
 
 Returns `true`, if the <u>text</u> information about post image corresponds to argument regexp (regular expression). Argument required. For example, for information like `(1040 KB, 900x700, Trollface.gif)`, spell use might look like:
 
@@ -363,6 +363,19 @@ Returns `true`, if the <u>text</u> information about post image corresponds to a
 * `#imgn[b,32767](/Trollface\.gif/)` &mdash; hides in thread `№32767` on `/b/` any post, that contain file "Trollface.gif".
 * `#imgn(/1040 KB/)` &mdash; equals to `#img(=1040)`.
 * `#imgn(/900x700/)` &mdash; equals to `#img(=@900x700)`.
+
+***
+
+### #ihash
+
+`#ihash[board,thread](hash)`
+
+Returns `true`, if post image corresponds to hash specified in argument. Argiument required.
+
+Spell allows you to intelligently hide <i>similar</i> images, comparing their [hash](http://en.wikipedia.org/wiki/Hash_function), that obtains by filtering and checksum. You can select menu `"Hide similar images"`. Then generated hash with spell `#ihash` will be added to spells list automatically. Example:
+
+* `#ihash(603323568)` &mdash; hides any post with specified image hash.
+* `#ihash[b,32767](267050447) & !#tlen` &mdash; hides in thread `№32767` on `/b/` any post with specified image hash, but without text message.
 
 ***
 
