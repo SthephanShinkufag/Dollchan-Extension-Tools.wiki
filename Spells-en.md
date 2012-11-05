@@ -315,22 +315,29 @@ This expression can be used to protect from anti-wipe detector in thread `№327
 `#img[board,thread](argument)`
 
 Returns `true`, if image parameters in post corresponds to the argument.
-The argument has format `[><=][weight_1[-weight_2]][@{width_1[-width_2]}x{height_1[-height_2]}]`
+The argument has following format:
+
+`[><=][weight_1[-weight_2]][@{width_1[-width_2]}x{height_1[-height_2]}]`
+
 If there is no argument, it returns `true` if post contains any image.
 
-Spell allows you to hide posts by <u>numeric</u> information about attached images, by comparing information about their weight, height and width. Script has unified recording of image weight, with multiplication of Mb number to 1000, division bytes number to 1000, and rounding two digits after 0 for non-integer values. For example, specified 100KB must be recorded as 100. Similarly: `100.85KB = 100.85, 1.84MB = 1840, 150955B = 150.96, 760B = 0.76`. Examples with exact values, without range specifying:
+Spell allows you to hide posts by <u>numeric</u> information about attached images, by comparing information about their weight, height and width. Script has unified recording of image weight, with multiplication of Mb number to 1000, division bytes number to 1000, and rounding two digits after 0 for non-integer values. For example, specified 100KB must be recorded as 100. Similarly:
+
+`100.85KB = 100.85, 1.84MB = 1840, 150955B = 150.96, 760B = 0.76`.
+
+Here an examples with exact values:
 
 * `#img[b,32767]` &mdash; hides in thread `№32767` on `/b/` any post with any image.
-* `!#img` &mdash; hides on any board any post or thread without image.
+* `!#img` &mdash; hides on any post or thread without image.
 * `(#all[b,32767] & !#img)` &mdash; hides in thread `№32767` on `/b/` any post without image.
 * `#img(<35@640x480)` &mdash; hides any post with image weight less than 35Kb and size less than 640x480.
 * `#img(>@640x480)` &mdash; hides any post with image size more than 640x480.
 * `#img(<@300x100)` &mdash; hides any post with image size less than 300x100.
 * `(#op & #img(=@900x700))` &mdash; hides any op-post (i.e. thread) with image size exactly 900x700.
-* `(#op & #img[b](>1500))` &mdash; hides in /b/ any thread with image weight more than 1.5 Mb.
+* `(#op & #img[b](>1500))` &mdash; hides on /b/ any thread with image weight more than 1.5 Mb.
 * `#img[a,65535](=180.50)` &mdash; hides in thread `№65535` on `/a/` any post with image weight exactly 180.5 Kb.
 * `(!#img | #img(<1))` &mdash; hides any post with image weight less than 1 Kb, and posts without images.
-* `(#sage & #img & !#tlen)` &mdash; hides on any board any sage post with image, but without text.
+* `(#sage & #img & !#tlen)` &mdash; hides any sage post with image, but without text.
 
 Below are examples of specifying range as a parameter. Please note, that the literals `>` and `<` are sensitive only to the first values of range:
 
@@ -341,7 +348,21 @@ Below are examples of specifying range as a parameter. Please note, that the lit
 * `#img(<200-300)` &mdash; equals `#img(<200)`.
 * `#img(>@800-1000x600)` &mdash; equals `#img(>@800x600)`.
 
-If you don't want to enter image parameters and calculate its weight, you can select menu `"Hide same images"` of post hiding button, and `#img` will be added to spells list automatically. You just have to edit the condition. If post does not contain any image, and you select menu `"hide without images"`, thien will be added `!#img`.
+If you don't want to enter image parameters and calculate its weight, you can select menu `"Hide same images"` of post hiding button, and `#img` will be added to spells list automatically. You just have to edit the condition. If post does not contain any image, and you have selected menu `"hide without images"`, then will be added `!#img`.
+
+***
+
+### #imgn
+
+`#imgn[[board,thread]](regexp)`
+
+Returns `true`, if the <u>text</u> information about post image corresponds to argument regexp (regular expression). Argument required. For example, for information like `(1040 KB, 900x700, Trollface.gif)`, spell use might look like:
+
+* `#imgn(/\.gif/i)` &mdash; hide any post with .gif file.
+* `#imgn(/trollface/i)` &mdash; hide any post, that contain "trollface", "TROLLface", etc in file name.
+* `#imgn[b,32767](/Trollface\.gif/)` &mdash; hides in thread `№32767` on `/b/` any post, that contain file "Trollface.gif".
+* `#imgn(/1040 KB/)` &mdash; equals to `#img(=1040)`.
+* `#imgn(/900x700/)` &mdash; equals to `#img(=@900x700)`.
 
 ***
 
