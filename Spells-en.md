@@ -267,7 +267,7 @@ Returns `true`, if post contains SAGE. Argument is ignored. Examples:
 * `#sage` &mdash; hides on all boards any post or thread with sage.
 * `(#sage[b,32767] & #name(Sage-kun))` &mdash; hides in thread `№32767` on `/b/` posts with sage from "Sage-kun" namefag.
 
-This apell is automatically added, if you click on the sage icon in post.
+This spell is automatically added, if you click on the sage icon in post.
 
 ***
 
@@ -275,7 +275,7 @@ This apell is automatically added, if you click on the sage icon in post.
 
 `#tlen[board,thread](argument)`
 
-Returns `true`, if the length of the post text corresponds to the argument. May contain listings and exact values. If there is no argument, it returns `true` if post contains any text. Examples:
+Returns `true`, if the length of the post text corresponds to the argument. May contain exact values, ranges and lists. If there is no argument, it returns `true` if post contains any text. Examples:
 
 * `#tlen(22)` &mdash; hides any post with 22 symbols in text.
 * `#tlen(500-10000)` &mdash; hides any post with more than 500 symbols in text.
@@ -286,6 +286,62 @@ Returns `true`, if the length of the post text corresponds to the argument. May 
 * `(#all[b,32767] & !#tlen(50-100))` &mdash; hides in thread `№32767` on `/b/` any post with text less than 50 symbols, or more than 100 symbols.
 
 If you select `"Hide without text"` in menu of post hiding button, and this post not contains any text, then `!#tlen` will be added to spells list.
+
+***
+
+### #num
+
+`#num[board,thread](argument)`
+
+Returns `true`, if index number of the post in a thread corresponds to the argument. Argument is required, and, as in case of `#tlen` spell, may contain exact values, ranges and lists. Use this spell to hide posts by their indexes, or to exclude posts from filters scope. Examples:
+
+* `#num[b,32767](100-200)` &mdash; hides in thread `№32767` on `/b/` any post with index number between 100 and 200.
+* `#num[m,65535](100-200,255,300-500)` &mdash; hides in thread `№65535` on `/m/` any post with index number specified in list.
+
+Spell has an interesting property to exclude posts from any filter. For this, add to the top of spells list `!#num[доска,тред](аргумент) &`. Example:
+
+<pre>
+!#num[b,32767](50-150) &
+!#num[m,65535](100-200) &
+#wipe(samelines,samewords,longwords,numbers)
+</pre>
+
+This expression can be used to protect from anti-wipe detector in thread `№32767` on `/b/` and thread `№65535` on `/m/` any post specified in list.
+
+***
+
+### #img
+
+`#img[board,thread](argument)`
+
+Returns `true`, if image parameters in post corresponds to the argument.
+The argument has format `[><=][weight_1[-weight_2]][@{width_1[-width_2]}x{height_1[-height_2]}]`
+If there is no argument, it returns `true` if post contains any image.
+
+Spell allows you to hide posts by <u>numeric</u> information about attached images, by comparing information about their weight, height and width. Script has unified recording of image weight, with multiplication of Mb number to 1000, division bytes number to 1000, and rounding two digits after 0 for non-integer values. For example, specified 100KB must be recorded as 100. Similarly: `100.85KB = 100.85, 1.84MB = 1840, 150955B = 150.96, 760B = 0.76`. Examples with exact values, without range specifying:
+
+* `#img[b,32767]` &mdash; hides in thread `№32767` on `/b/` any post with any image.
+* `!#img` &mdash; hides on any board any post or thread without image.
+* `(#all[b,32767] & !#img)` &mdash; hides in thread `№32767` on `/b/` any post without image.
+* `#img(<35@640x480)` &mdash; hides any post with image weight less than 35Kb and size less than 640x480.
+* `#img(>@640x480)` &mdash; hides any post with image size more than 640x480.
+* `#img(<@300x100)` &mdash; hides any post with image size less than 300x100.
+* `(#op & #img(=@900x700))` &mdash; hides any op-post (i.e. thread) with image size exactly 900x700.
+* `(#op & #img[b](>1500))` &mdash; hides in /b/ any thread with image weight more than 1.5 Mb.
+* `#img[a,65535](=180.50)` &mdash; hides in thread `№65535` on `/a/` any post with image weight exactly 180.5 Kb.
+* `(!#img | #img(<1))` &mdash; hides any post with image weight less than 1 Kb, and posts without images.
+* `(#sage & #img & !#tlen)` &mdash; hides on any board any sage post with image, but without text.
+
+Below are examples of specifying range as a parameter. Please note, that the literals `>` and `<` are sensitive only to the first values of range:
+
+* `#img(=30-60@640x480)` &mdash; hides any post with image weight from 30 to 60 Kb, and size exactly 640x480.
+* `#img(=29.80-30.20)` &mdash; hides any post with image weight from 29.8 to 30.2 Kb.
+* `#img(=@300-500x500-700)` &mdash; hides any post with image size from 300x500 to 500x700.
+* `#img(=75@700-900x200)`
+* `#img(<200-300)` &mdash; equals `#img(<200)`.
+* `#img(>@800-1000x600)` &mdash; equals `#img(>@800x600)`.
+
+If you don't want to enter image parameters and calculate its weight, you can select menu `"Hide same images"` of post hiding button, and `#img` will be added to spells list automatically. You just have to edit the condition. If post does not contain any image, and you select menu `"hide without images"`, thien will be added `!#img`.
 
 ***
 
