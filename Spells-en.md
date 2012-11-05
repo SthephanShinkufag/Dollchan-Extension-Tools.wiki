@@ -217,5 +217,21 @@ Examples of use:
 
 ***
 
+### #subj
+
+`#subj[board,thread](regexp)`
+
+Returns `true`, if the text content of the post subject is match to regexp (regular expression), specified in the argument. If there is no argument, it returns `true` if there are subject in the post.
+
+More about regular expressions you can read [here](http://en.wikipedia.org/wiki/Regexp). The expression must be look like `/pattern/`, or `/pattern/i`, where `i` is the case insensitivity flag. Flag `g` for `#subj` is useless, because the posts wiil be hidden on the first match. Examples:
+
+* `#subj(/sage/i)` &mdash; hides any post or thread, that contains "sage" in subject.
+* `#subj[b,32767]` &mdash; hides in thread `№32767` on `/b/` any post with existing subject.
+* `(#all[b,32767] & !#subj)` &mdash; hides in thread `№32767` on `/b/` any post without subject.
+* `(#op[b] & !#subj)` &mdash; hides on /b/ any thread without subject.
+* `(#op[b] & #subj(/newfags|triforce/i))` &mdash; hides on `/b/` any thread with words "newfags" or "triforce" in subject (for example, "Newfags vs oldfags", "You can't triforce").
+
+***
+
 Page will be translated in the near future.
 [Original page in russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Spells-ru/_edit)
