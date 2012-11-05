@@ -242,5 +242,21 @@ Returns `true`, if user name in post contains expression specified in the argume
 
 ***
 
+### #trip
+
+`#trip[board,thread](string)`
+
+Returns `true`, if user trip-code in post equals expression specified in the argument string. If there is no argument, it returns `true` if post contains trip-code. Examples:
+
+* `#trip` &mdash; hides any post or thread with trip-code.
+* `#trip(TRiF0RCE9)` &mdash; hides any post or thread with trip-code "!TRiF0RCE9" or "!!TRiF0RCE9".
+* `#trip[s,32767](!!Canc3RL0L4)` &mdash; hides in thread `№32767` on `/s/` any post with tripcode "!!Canc3RL0L4".
+* `(#name(Oldfag) & #trip(!O.L.D.w79+!!2GE305Qc4))` &mdash; hides everywhere namefag "Oldfag!O.L.D.w79+!!2GE305Qc4"".
+* `!#trip` &mdash; hides any post or thread without trip-code.
+* `(#all[a,4095] & !#trip)` &mdash; hides in thread `№4095` on `/a/` posts without trip-code.
+* `(#all[a,4095] & !#trip(!nyanCaT+73))` &mdash; hides in thread `№4095` on `/a/` posts without trip-code "!nyanCaT+73".
+
+***
+
 Page will be translated in the near future.
 [Original page in russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Spells-ru/_edit)
