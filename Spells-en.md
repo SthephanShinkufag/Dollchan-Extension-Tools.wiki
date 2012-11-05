@@ -221,7 +221,7 @@ Examples of use:
 
 `#subj[board,thread](regexp)`
 
-Returns `true`, if the text content of post subject is match to regexp (regular expression), specified in the argument. If there is no argument, it returns `true` if post contains subject.
+Returns `true`, if the text content of post subject is match to regexp (regular expression), specified in the argument. If there is no argument, it returns `true` if post contains any subject.
 
 More about regular expressions you can read [here](http://en.wikipedia.org/wiki/Regexp). The expression must be look like `/pattern/`, or `/pattern/i`, where `i` is the case insensitivity flag. Flag `g` for `#subj` is useless, because the posts wiil be hidden on the first match. Examples:
 
@@ -235,7 +235,7 @@ More about regular expressions you can read [here](http://en.wikipedia.org/wiki/
 
 `#name[board,thread](string)`
 
-Returns `true`, if user name in post contains expression specified in the argument string. Case sensitive. If there is no argument, it returns `true` if post contains user name. Examples:
+Returns `true`, if user name in post contains expression specified in the argument string. Case sensitive. If there is no argument, it returns `true` if post contains any user name. Examples:
 
 * `#name[a](Bob)` &mdash; hides on `/a/` any post or thread with word "Bob" in user name.
 * `#name[b,32767](Sage)` &mdash; hides in thread `№32767` on `/b/` any post, that contains word "Sage" in user name, (for example, posts of "Sage-kun" namefag).
@@ -246,7 +246,7 @@ Returns `true`, if user name in post contains expression specified in the argume
 
 `#trip[board,thread](string)`
 
-Returns `true`, if user trip-code in post equals expression specified in the argument string. If there is no argument, it returns `true` if post contains trip-code. Examples:
+Returns `true`, if user trip-code in post equals expression specified in the argument string. If there is no argument, it returns `true` if post contains any trip-code. Examples:
 
 * `#trip` &mdash; hides any post or thread with trip-code.
 * `#trip(TRiF0RCE9)` &mdash; hides any post or thread with trip-code "!TRiF0RCE9" or "!!TRiF0RCE9".
@@ -255,6 +255,37 @@ Returns `true`, if user trip-code in post equals expression specified in the arg
 * `!#trip` &mdash; hides any post or thread without trip-code.
 * `(#all[a,4095] & !#trip)` &mdash; hides in thread `№4095` on `/a/` posts without trip-code.
 * `(#all[a,4095] & !#trip(!nyanCaT+73))` &mdash; hides in thread `№4095` on `/a/` posts without trip-code "!nyanCaT+73".
+
+***
+
+### #sage
+
+`#sage[board,thread]()`
+
+Returns `true`, if post contains SAGE. Argument is ignored. Examples:
+
+* `#sage` &mdash; hides on all boards any post or thread with sage.
+* `(#sage[b,32767] & #name(Sage-kun))` &mdash; hides in thread `№32767` on `/b/` posts with sage from "Sage-kun" namefag.
+
+This apell is automatically added, if you click on the sage icon in post.
+
+***
+
+### #tlen
+
+`#tlen[board,thread](argument)`
+
+Returns `true`, if the length of the post text corresponds to the argument. May contain listings and exact values. If there is no argument, it returns `true` if post contains any text. Examples:
+
+* `#tlen(22)` &mdash; hides any post with 22 symbols in text.
+* `#tlen(500-10000)` &mdash; hides any post with more than 500 symbols in text.
+* `#tlen[ph](0-100,225,500-1000)` &mdash; hides on `/ph/` any post with text size specified in argument list.
+* `(!#op & #tlen)` &mdash; hides regular post, that contains any text. Op-posts and threads are ignored.
+* `(#sage & !#tlen)` &mdash; hides any post with sage and no text.
+* `#tlen[b,32767](0-20)` &mdash; hides in thread `№32767` on `/b/` any post with text less than 20 symbols.
+* `(#all[b,32767] & !#tlen(50-100))` &mdash; hides in thread `№32767` on `/b/` any post with text less than 50 symbols, or more than 100 symbols.
+
+If you select `"Hide without text"` in menu of post hiding button, and this post not contains any text, then `!#tlen` will be added to spells list.
 
 ***
 
