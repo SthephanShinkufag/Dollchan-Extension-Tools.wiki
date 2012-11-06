@@ -5,20 +5,20 @@ Due to fact that the script is in a state of permanent development, a set of con
 
 ## Hiding spells
 
-Each hiding spell returns `true` and `false`. If one of the spells evaluates to `true`, then the post will be hidden. If that post is an op-post, whole thread will be hidden.
+Each hiding spell returns `true` and `false`. If one of the spells evaluates to `true`, then the post will be hidden. If that post is an op-post, the whole thread will be hidden.
 
 Here is the full syntax of hiding spells:
 
 `#spell[board,thread](argument)`
 
-Where `spell` is spell name, `board` and `thread` is the scope of the spell, `argument` is condition, on which spell evaluates.
+Where `spell` is the spell name, `board` and `thread` is the scope of the spell, `argument` is the condition, on which spell evaluates.
 
-All spells can have following syntax variations:
+All spells can have the following syntax variations:
 
 * `#spell(argument)` &mdash; spell works in all boards and threads.
-* `#spell[board](argument)` &mdash; spell works on certain board and all of its threads. On other boards it always returns `false`.
-* `#spell[board,](argument)` &mdash; spell works only on certain board but not in a thread. In threads on this board, and on other boards it always returns `false`.
-* `#spell[board,thread](argument)` &mdash; spell works in certain thread of certain board. In this case, outside of this thread, the spell will always return `false`.
+* `#spell[board](argument)` &mdash; spell works on a certain board and all of its threads. On other boards it always returns `false`.
+* `#spell[board,](argument)` &mdash; spell works only on a certain board but not in a thread. In threads on this board, and on other boards it always returns `false`.
+* `#spell[board,thread](argument)` &mdash; spell works in a certain thread on a certain board. In this case, outside of this thread, the spell will always return `false`.
 
 <center><table><tbody>
   <tr>
@@ -59,12 +59,12 @@ All spells can have following syntax variations:
   </tr>
 </tbody></table></center>
 
-In case of few spells they must be combined into logical expression, which also returns `true` or `false`. You can use following logic operations to do that:
+In case of a few spells they must be combined into logical expression, which also returns `true` or `false`. You can use following logic operations to do that:
 
-* `&` &mdash; logic "AND",  `#spell_1 & #spell_2`
-* `|`  &mdash; logic "OR", `#spell_1 | #spell_2`
+* `&` &mdash; logic "AND", `#spell_1 & #spell_2`
+* `|` &mdash; logic "OR", `#spell_1 | #spell_2`
 * `!` &mdash; logic "NOT", `!#spell_1`
-* `)` и `(` &mdash; brackets for logical combinations, `(#spell_1 & #spell_2) | #spell_3`
+* `)` and `(` &mdash; brackets for logical combinations, `(#spell_1 & #spell_2) | #spell_3`
 
 **Important!** Each closing bracket `)` in argument of spells `#words`, `#name` and `#trip`, and replacement string in argument of spells `#rep` and `#outrep` must be preceded like this: `\)`.
 
@@ -418,17 +418,46 @@ This spell allows you to use regular expressions to hide posts by their <u>html 
 
 `#video[board,thread](regex)`
 
-Returns true`, if the video title in post matches to [regex](http://en.wikipedia.org/wiki/Regexp), specified in the argument. If there is no argument, it returns `true` if the post contains any video. If there is argument and disabled option `Links` &mdash; `Load titles into YouTube-links*`, then it always returns `false`.
+Returns `true`, if the video title in post matches to [regex](http://en.wikipedia.org/wiki/Regexp), specified in the argument. If there is no argument, it returns `true` if the post contains any video. If the option `Links` &mdash; `Load titles into YouTube-links*` is disabled, then this spell always returns `false`.
 
 This spell allows you to use regular expressions to hide posts by loaded YouTube video:
 
 * `#video[b](/rickroll/i)` &mdash; hides on `/b/` any post with RickRoll.
 * `#video(/vocaloid|miku|iosys|nya|neko|japan|touhou|anime/i)` &mdash; hides by matches.
-* `#video(/цой|летов|гражданск|rick|skrillex|bieber/i)`
+* `#video(/rick|skrillex|bieber/i)`
 
 **Important!** To use this spell enable option `Links` &mdash; `Load titles into YouTube-links*`.
 
 ***
 
-Page will be translated in near future.
-[Original page in russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Spells-ru/_edit)
+## Replacing spells
+
+### #rep
+
+`#rep[board,thread](regex,string)`
+
+This spell allows you to replace a thread html code with [regex](http://en.wikipedia.org/wiki/Regexp) to user-defined string, specified in the argument. All changes will be implemented only after adding a spell to the list and refreshing a page. The flag `/g` is strongly required for the changes taking place in all matches. Examples of use:
+
+* `#rep(/fag/ig,friend)` &mdash; simple replacing the word.
+* `#rep(/chrome/ig,pseudo-browser)`.
+* `#rep(/\?(123\?)/g,(321\))` &mdash; replaces `(123)` to `(321)`. Please note that `)` is escaped with `\)`.
+* `#rep(/http:\/\/2ch.hk[^<> ]*/ig,)` &mdash; removes links to 2ch.hk.
+* `#rep(/-red-(.*?)-red-/ig,<font color="red"></font>)` &mdash; allows you to write with red color.
+* `#rep[b](/([^a-z])(fuck|[hd]erp|[hd]urr|faggot|gay)([^a-z])/ig,$1 I suck cocks! $3)`.
+
+This spell must be separated from hiding spells.
+
+***
+
+### #outrep
+
+`#outrep[board,thread](regex,string)`
+
+This spell allows you to replace your messages with [regex](http://en.wikipedia.org/wiki/Regexp) before reply submit, and will be useful, for example, for evasion from the blacklist spam-filter. Examples of use:
+
+* `#outrep(/\.{3}/g,…)` &mdash; replaces three dots to an ellipsis.
+* `#outrep(/ - /g, — )` &mdash; replaces hyphen to a dash.
+* `#outrep(/nigger/ig,n*i*gger)`
+* `#outrep(/nigger/ig,nig[b][/b]ger)`
+
+This spell must be separated from hiding spells.
