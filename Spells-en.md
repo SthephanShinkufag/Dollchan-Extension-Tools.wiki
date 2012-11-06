@@ -1,3 +1,5 @@
+[[Read in russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/spells-ru))
+
 ## Magic spells
 
 Dollchan Extension has a lot of features for content managing on a page, what includes posts hiding with various conditions, and content replacement with regular expressions.
