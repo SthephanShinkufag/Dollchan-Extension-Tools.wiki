@@ -11,6 +11,6 @@ The current discussions about the script are available on [iichan.hk](http://iic
 
 Bug reports and other suggestions is desirable to leave in [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Before error reporting, please read [this guide](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Bug-writing-guidelines)!
 
-Also on various issues you can write to email: [straiister@yandex.ru](straiister@yandex.ru).
+Also on various issues you can write to email: [straiister@yandex.ru](mailto:straiister@yandex.ru).
 
 This script is provided with an open source. You are yourself responsible for the use of the script.
