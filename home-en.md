@@ -1,7 +1,8 @@
 [[Read in russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/)]
 
-**Dollchan Extension Tools** (also called "dollscript") is the user script that combines many various features, which make your spending time on [imageboards](http://en.wikipedia.org/wiki/Imageboard) more easier and convenient. Userscript has crossbrowser and crossboard working scope.
-List of supported sites includes imageboards based on wakaba/kusaba, or other similar engines.
+**Dollchan Extension Tools** (also called "dollscript") is the user script that combines many various features, which make your spending time on [imageboards](http://en.wikipedia.org/wiki/Imageboard) more easier and convenient. 
+
+Userscript has cross-browser and cross-board working scope. List of supported sites includes an imageboards based on wakaba, kusaba, and other similar board engines with a similar generated html source, without critical changes by their administration, that can easily parsed by the script. Otherwise, the script will be locked or will not work correctly.
 
 * [Script installation](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/installation-en)
 * [Spells guide](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/spells-en)
