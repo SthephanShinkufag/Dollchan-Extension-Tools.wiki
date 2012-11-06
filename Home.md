@@ -11,7 +11,7 @@
 
 Сообщения об ошибках в работе и прочие пожелания желательно оставлять в [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Пожалуйста! Прежде чем сообщать об ошибках, прочитайте [данное руководство](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Bug-writing-guidelines)!
 
-По различным вопросам, пишите на почтовый ящик: [straiister@yandex.ru](straiister@yandex.ru). 
+По различным вопросам, пишите на почтовый ящик: [straiister@yandex.ru](mailto:straiister@yandex.ru). 
 
 Скрипт предоставляется с открытым незашифрованным кодом. Пользователь сам несет ответственность за использование скрипта.
 
