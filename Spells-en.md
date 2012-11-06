@@ -1,4 +1,4 @@
-[[Read in russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/spells-ru))
+[[Read in russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/spells-ru)]
 
 ## Magic spells
 
