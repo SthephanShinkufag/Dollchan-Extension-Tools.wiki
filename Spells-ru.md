@@ -1,4 +1,4 @@
-[[Read in english](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/home-en)]
+[[Read in english](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/spells-en)]
 
 ## Волшебные команды (спеллы)
 
