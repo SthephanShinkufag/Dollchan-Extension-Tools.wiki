@@ -1,4 +1,4 @@
-[[Read in russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/installation-ru)]
+[[Read in russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/installation)]
 
 ## Supported browsers
 
@@ -33,7 +33,7 @@
 
 5. Paste `opera:config#UserPrefs|UserJavaScriptonHTTPS` into the address bar, enable `User JavaScript on HTTPS` and save your settings.
 
-**Settings deleting**: Paste `opera:webstorage` into the address bar and remove all storage entries.
+**Settings deleting**: paste `opera:webstorage` into the address bar and remove all storage entries.
 <hr>
 
 ### ![Chrome](http://www.freedollchan.org/_/rsrc/1292779097369/scripts/Chrome_icn%20-%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.png?height=17&width=17) Google Chrome
@@ -50,7 +50,7 @@
 
 Also you can set `--enable-easy-off-store-extension-install` in the browser shortcut properties.
 
-**Settings deleting**: Paste `chrome://chrome/extensions/` into the address bar, remove the script and reinstall. Or optionally, `(Ctrl + Shift + I)` > `Resources` > remove from `Local Storage` all `DESU` entries.
+**Settings deleting**: paste `chrome://chrome/extensions/` into the address bar, remove the script and reinstall. Or optionally, `(Ctrl + Shift + I)` > `Resources` > remove from `Local Storage` all `DESU` entries.
 
 ### ![Safari](http://rghost.net/38718425/image.png) Safari
 
