@@ -29,7 +29,7 @@
 
 4. Переместите файл со скриптом в эту папку.
 
-5. Вставьте в адресной строке `opera:config#PersistentStorage|UserJSStorageQuota`, установите `User JS Storage Quota` равным `102400` и сохраните изменения.
+5. Введите в адресной строке `opera:config#PersistentStorage|UserJSStorageQuota`, установите `User JS Storage Quota` равным `102400` и сохраните изменения.
 
 6. Введите в адресной строке `opera:config#UserPrefs|UserJavaScriptonHTTPS`, включите `User JavaScript on HTTPS` и сохраните изменения.
 
@@ -50,7 +50,7 @@
 
 Также, можно вписать `--enable-easy-off-store-extension-install` в свойства ярлыка браузера.
 
-**Удаление настроек**: Введите в адресной строке `chrome://chrome/extensions/`, удалите скрипт и переустановите. Либо опционально, `(Ctrl + Shift + I)` > `Resources` > удалить из `Local Storage` найденные `DESU` записи.
+**Удаление настроек**: Введите в адресной строке `chrome://chrome/extensions/`, удалите скрипт и установите заново. Либо опционально, `(Ctrl + Shift + I)` > `Resources` > удалить из `Local Storage` найденные `DESU` записи.
 
 ### ![Safari](http://rghost.net/38718425/image.png) Safari
 
