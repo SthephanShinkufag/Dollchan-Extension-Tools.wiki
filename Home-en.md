@@ -14,3 +14,8 @@ Bug reports and other suggestions is desirable to leave in [Issues](https://gith
 Also on various issues you can write to email: [straiister@yandex.ru](mailto:straiister@yandex.ru).
 
 This script is provided with an open source. You are yourself responsible for the use of the script.
+
+***
+
+>
+**[INSTALL USERSCRIPT](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)**
