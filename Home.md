@@ -17,3 +17,8 @@
 По различным вопросам, пишите на почтовый ящик: [straiister@yandex.ru](mailto:straiister@yandex.ru). 
 
 Скрипт предоставляется с открытым незашифрованным кодом. Пользователь сам несет ответственность за использование скрипта.
+
+***
+
+>
+**[УСТАНОВИТЬ СКРИПТ](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)**
