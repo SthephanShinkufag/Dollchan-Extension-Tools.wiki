@@ -4,11 +4,11 @@
 
 ### ![Firefox](http://www.freedollchan.org/_/rsrc/1292779097376/scripts/Firefox_icn.png?height=17&width=17) Mozilla Firefox
 
-**Requirements**: version 4 and higher.
+**Requirements**: version 8 and higher.
 
 **Installation**:
 
-1. Install [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/), or [Scriptish](https://addons.mozilla.org/firefox/addon/scriptish/) extension. **For alpha versions**: development versions of [Scriptish](https://github.com/scriptish/scriptish-nightlies/downloads) or [Greasemonkey](https://arantius.com/misc/gm-nightly/greasemonkey-2012.09.17.nightly.xpi).
+1. Install [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/), or [Scriptish](https://addons.mozilla.org/firefox/addon/scriptish/) extension. **For alpha versions**: development versions of [Scriptish](https://github.com/scriptish/scriptish-nightlies/downloads) or [Greasemonkey](https://arantius.com/misc/gm-nightly/).
 
 2. Install the script by clicking on the link, or drag its file into your browser.
 
@@ -17,7 +17,7 @@
 
 ### ![Opera](http://www.freedollchan.org/_/rsrc/1292779097377/scripts/Opera_icn.png?height=17&width=17) Opera
 
-**Requirements**: version 11 and higher.
+**Requirements**: version 11.6 and higher.
 
 **Installation**:
 
@@ -37,8 +37,6 @@
 <hr>
 
 ### ![Chrome](http://www.freedollchan.org/_/rsrc/1292779097369/scripts/Chrome_icn%20-%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.png?height=17&width=17) Google Chrome
-
-**Requirements**: version 5.0 and higher.
 
 **Installation**:
 
