@@ -7,10 +7,11 @@
 Более детально ознакомиться со списком поддерживаемых (русскоязычных) имиджбордов вы можете на [freedollchan.org](https://sites.google.com/a/freedollchan.org/public/scripts/stats)
 
 * [Описание установки скрипта](wiki/installation)
+* [Список основных изменений](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/blob/master/Changelog.txt)
 * [Руководство по спеллам (новый формат)](wiki/spells-ru)
 * [Руководство по спеллам (старый формат)](wiki/spells)
 
-Текущее обсуждение скрипта доступно на [iichan.hk](http://iichan.hk/b/res/2496259.html).
+Текущее обсуждение скрипта доступно на [iichan.hk](http://iichan.hk/b/res/2601734.html).
 
 Сообщения об ошибках в работе и прочие пожелания желательно оставлять в [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Пожалуйста! Прежде чем сообщать об ошибках, прочитайте [данное руководство](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Bug-writing-guidelines)!
 
