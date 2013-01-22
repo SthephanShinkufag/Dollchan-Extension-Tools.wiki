@@ -21,34 +21,19 @@
 
 **Установка**:
 
-1. Сохраните файл скрипта на жесткий диск.
+1. Установите расширение [Violentmonkey](https://addons.opera.com/ru/extensions/details/violent-monkey/).
 
-2. Измените расширение скрипта с `.user.js` на `.js`.
-
-3. Если вы еще не настроили папку с юзерскриптами: зайдите в настройки `(Ctrl + F12)` > `Расширенные` > `Содержимое` > выберите `Включить JavaScript` > `Настроить JavaScript`, укажите путь к папке.
-
-4. Переместите файл со скриптом в эту папку.
-
-5. Введите в адресной строке `opera:config#PersistentStorage|UserJSStorageQuota`, установите `User JS Storage Quota` равным `102400` и сохраните изменения.
-
-6. Введите в адресной строке `opera:config#UserPrefs|UserJavaScriptonHTTPS`, включите `User JavaScript on HTTPS` и сохраните изменения.
-
-**Удаление настроек**: введите в адресной строке `opera:webstorage`, и удалите записи для посещенных имиджордов.
+2. Кликните по ссылке со скриптом, подтвердите установку.
 <hr>
 
 ### ![Chrome](http://www.freedollchan.org/_/rsrc/1292779097369/scripts/Chrome_icn%20-%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.png?height=17&width=17) Google Chrome
 
 **Установка**: 
 
-1. Сохраните файл скрипта на жесткий диск.
+1. Установите расширение [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo).
 
-2. Убедитесь, что скрипт имеет расширение `.user.js`. Расширение вида `.user(1).js` недопустимо.
-
-3. Введите в адресной строке `chrome://chrome/extensions/`, переместите туда файл скрипта, подтвердите.
-
-Также, можно вписать `--enable-easy-off-store-extension-install` в свойства ярлыка браузера.
-
-**Удаление настроек**: Введите в адресной строке `chrome://chrome/extensions/`, удалите скрипт и установите заново. Либо опционально, `(Ctrl + Shift + I)` > `Resources` > удалить из `Local Storage` найденные `DESU` записи.
+2. Кликните по ссылке со скриптом, подтвердите установку.
+<hr>
 
 ### ![Safari](http://rghost.net/38718425/image.png) Safari
 
