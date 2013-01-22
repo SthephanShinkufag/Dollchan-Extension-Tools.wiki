@@ -21,34 +21,19 @@
 
 **Installation**:
 
-1. Save the script file into your hard disk.
+1. Install [Violentmonkey](https://addons.opera.com/en/extensions/details/violent-monkey/) extension.
 
-2. Rename file extension from `.user.js` to `.js`.
-
-3. If you haven't set your user scripts folder: go to `(Ctrl + F12)` > `Advanced` > `Content` > set `Enable JavaScript` > `JavaScript Options ` > specify the path to the user scripts folder.
-
-4. Move the script file into this folder.
-
-5. Paste `opera:config#PersistentStorage|UserJSStorageQuota` into the address bar, set `User JavaScript on HTTPS` to `1024000`, and save your settings.
-
-5. Paste `opera:config#UserPrefs|UserJavaScriptonHTTPS` into the address bar, enable `User JavaScript on HTTPS` and save your settings.
-
-**Settings deleting**: paste `opera:webstorage` into the address bar and remove all storage entries.
+2. Click on the link to script, then confirm installation.
 <hr>
 
 ### ![Chrome](http://www.freedollchan.org/_/rsrc/1292779097369/scripts/Chrome_icn%20-%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.png?height=17&width=17) Google Chrome
 
 **Installation**:
 
-1. Save the script file into your hard disk.
+1. Install [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) extension.
 
-2. Make sure that the file has `.user.js` extension. The extension like `.user(1).js` is unacceptable.
-
-3. Paste `chrome://chrome/extensions/` into the address bar, drag the file into this page.
-
-Also you can set `--enable-easy-off-store-extension-install` in the browser shortcut properties.
-
-**Settings deleting**: paste `chrome://chrome/extensions/` into the address bar, remove the script and reinstall. Or optionally, `(Ctrl + Shift + I)` > `Resources` > remove from `Local Storage` all `DESU` entries.
+2. Click on the link to script, then confirm installation.
+<hr>
 
 ### ![Safari](http://rghost.net/38718425/image.png) Safari
 
