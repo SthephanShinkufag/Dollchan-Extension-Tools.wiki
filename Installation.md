@@ -10,9 +10,9 @@
 
 1. Установите расширение [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/), либо [Scriptish](https://addons.mozilla.org/firefox/addon/scriptish/). **Для альфа-версий**: для нормальной работы скрипта установите разрабатываемые версии [Scriptish](https://github.com/scriptish/scriptish-nightlies/downloads) или [Greasemonkey](https://arantius.com/misc/gm-nightly/).
 
-2. Установите скрипт, нажав по ссылке, либо скачайте и перетяните файл скрипта в браузер, после чего подтвердите.
+2. Кликните по ссылке со скриптом, либо скачайте и перетяните файл скрипта в браузер.
 
-**Удаление настроек**: удалить скрипт из Greasemonkey/Scriptish и установить заново. Либо, опционально, набрать в адресной строке `about:config`, сделать поиск по `DESU`, и сбросить найденные записи.
+3. Подтвердите установку.
 <hr>
 
 ### ![Opera](http://www.freedollchan.org/_/rsrc/1292779097377/scripts/Opera_icn.png?height=17&width=17) Opera
@@ -23,7 +23,9 @@
 
 1. Установите расширение [Violentmonkey](https://addons.opera.com/ru/extensions/details/violent-monkey/).
 
-2. Кликните по ссылке со скриптом, подтвердите установку.
+2. Кликните по ссылке со скриптом, либо скачайте и перетяните файл скрипта в браузер.
+
+3. Подтвердите установку.
 <hr>
 
 ### ![Chrome](http://www.freedollchan.org/_/rsrc/1292779097369/scripts/Chrome_icn%20-%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.png?height=17&width=17) Google Chrome
@@ -32,7 +34,9 @@
 
 1. Установите расширение [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). Если расширение не устанавливается, зайдите (либо выйдите) из вашего google-аккаунта.
 
-2. Кликните по ссылке со скриптом, подтвердите установку.
+2. Кликните по ссылке со скриптом.
+
+3. Подтвердите установку.
 <hr>
 
 ### ![Safari](http://rghost.net/38718425/image.png) Safari
