@@ -2,7 +2,7 @@
 
 ## Поддерживаемые браузеры
 
-### ![Firefox](http://www.freedollchan.org/_/rsrc/1292779097376/scripts/Firefox_icn.png?height=17&width=17) Mozilla Firefox
+<h3 id="Firefox"><img alt="Firefox" src="http://www.freedollchan.org/_/rsrc/1292779097376/scripts/Firefox_icn.png?height=17&width=17"></img> Mozilla Firefox</h3>
 
 **Требования**: версия 8 и выше.
 
@@ -15,7 +15,7 @@
 3. Подтвердите установку.
 <hr>
 
-### ![Opera](http://www.freedollchan.org/_/rsrc/1292779097377/scripts/Opera_icn.png?height=17&width=17) Opera
+<h3 id="Opera"><img alt="Opera" src="http://www.freedollchan.org/_/rsrc/1292779097377/scripts/Opera_icn.png?height=17&width=17"></img> Opera</h3>
 
 **Требования**: версия 11.6 и выше.
 
@@ -28,7 +28,7 @@
 3. Подтвердите установку.
 <hr>
 
-### ![Chrome](http://www.freedollchan.org/_/rsrc/1292779097369/scripts/Chrome_icn%20-%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.png?height=17&width=17) Google Chrome
+<h3 id="Chrome"><img alt="Chrome" src="http://www.freedollchan.org/_/rsrc/1292779097369/scripts/Chrome_icn%20-%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.png?height=17&width=17"></img> Google Chrome</h3>
 
 **Установка**: 
 
@@ -39,7 +39,7 @@
 3. Подтвердите установку.
 <hr>
 
-### ![Safari](http://rghost.net/38718425/image.png) Safari
+<h3 id="Safari"><img alt="Safari" src="http://rghost.net/38718425/image.png"></img> Safari</h3>
 
 **Установка**:
 
