@@ -12,7 +12,7 @@ The current discussion about the script is going on [iichan.hk](http://iichan.hk
 
 The preferred place for bug reports and general suggestions is [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Before submitting an error report, please read [this guide](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Bug-writing-guidelines)!
 
-Also on various issues you can write me to email: [straiister@yandex.ru](mailto:straiister@yandex.ru).
+Also on various issues you can write me to email: [sthephan.shi@gmail.com](mailto:sthephan.shi@gmail.com).
 
 This script is provided with an open source code. You are responsible yourself for the use of the script.
 
