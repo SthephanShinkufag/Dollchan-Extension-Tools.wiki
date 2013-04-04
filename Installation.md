@@ -8,7 +8,7 @@
 
 **Установка**:
 
-1. Установите расширение [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/), либо [Scriptish](https://addons.mozilla.org/firefox/addon/scriptish/). **Для альфа-версий**: для нормальной работы скрипта установите разрабатываемые версии [Scriptish](https://github.com/scriptish/scriptish-nightlies/downloads) или [Greasemonkey](https://arantius.com/misc/gm-nightly/).
+1. Установите расширение [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/). **Для альфа-версий**: для нормальной работы скрипта установите разрабатываемую версию [Greasemonkey](https://arantius.com/misc/gm-nightly/).
 
 2. Кликните по ссылке со скриптом, либо скачайте и перетяните файл скрипта в браузер.
 
