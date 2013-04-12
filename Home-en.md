@@ -5,7 +5,6 @@
 Userscript has cross-browser and cross-board working scope. List of supported sites includes all imageboards based on wakaba, kusaba, or other similar board engines that generate matching html source, implying no critical changes were made by board administration. Otherwise, the script will either block itself or will not work correctly.
 
 * [Script installation](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/installation-en)
-* [Major changes log](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/blob/master/Changelog.txt)
 * [Spells guide](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/spells-en)
 
 The current discussion about the script is going on [iichan.hk](http://iichan.hk/b/res/2601734.html). Don't hesitate to ask in English.
