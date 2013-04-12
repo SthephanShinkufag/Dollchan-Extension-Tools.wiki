@@ -1,6 +1,5 @@
 ## [CLICK TO INSTALL DOLLCHAN EXTENSION](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
-***
 
 [2013.04.12](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e21a5522064420a4f2a4662d2000f76bf11968de/Dollchan_Extension_Tools.user.js)
 
@@ -18,4 +17,4 @@
 
 [2013.01.8](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/dcef7a6131db36adc770f1f38add31bbee0adbce/Dollchan_Extension_Tools.user.js)
 
-
+[2012.12.21](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/48039bfdae118c4d4492ca5186cf81cebf95bcaf/Dollchan_Extension_Tools.user.js)
