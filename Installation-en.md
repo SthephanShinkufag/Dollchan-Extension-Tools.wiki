@@ -8,7 +8,7 @@
 
 **Installation**:
 
-1. Install [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/), or [Scriptish](https://addons.mozilla.org/firefox/addon/scriptish/) extension. **For alpha versions**: development versions of [Scriptish](https://github.com/scriptish/scriptish-nightlies/downloads) or [Greasemonkey](https://arantius.com/misc/gm-nightly/).
+1. Install [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/) extension. **For alpha versions**: development versions of [Greasemonkey](https://arantius.com/misc/gm-nightly/).
 
 2. Click on the link to the script, or drag its file into your browser.
 
