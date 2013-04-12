@@ -9,7 +9,7 @@ Userscript has cross-browser and cross-board working scope. List of supported si
 
 The current discussion about the script is going on [iichan.hk](http://iichan.hk/b/res/2601734.html). Don't hesitate to ask in English.
 
-The preferred place for bug reports and general suggestions is [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Before submitting an error report, please read [this guide](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Bug-writing-guidelines)!
+The preferred place for bug reports and general suggestions is [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new).
 
 Also on various issues you can write me to email: [sthephan.shi@gmail.com](mailto:sthephan.shi@gmail.com).
 
