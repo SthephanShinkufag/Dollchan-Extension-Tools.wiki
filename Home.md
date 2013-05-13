@@ -6,6 +6,7 @@
 
 Более детально ознакомиться со списком поддерживаемых (русскоязычных) имиджбордов вы можете на [freedollchan.org](https://sites.google.com/a/freedollchan.org/public/scripts/stats)
 
+* [Версии и изменения](wiki/versions)
 * [Описание установки скрипта](wiki/installation)
 * [Руководство по спеллам (новый формат)](wiki/spells-ru)
 * [Руководство по спеллам (старый формат)](wiki/spells)
