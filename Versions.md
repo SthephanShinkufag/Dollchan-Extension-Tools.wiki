@@ -5,7 +5,7 @@
 * Fix: на `choroychan.org` плохо работал парсер youtube-ссылок.
 * Fix: нсправлена работа кнопки "Правка" в Избранном.
 
-[2013.5.15](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/772b45f0afcd5652b3e34ee792d7c2298c5760df/Dollchan_Extension_Tools.user.js)
+[2013.5.13](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/772b45f0afcd5652b3e34ee792d7c2298c5760df/Dollchan_Extension_Tools.user.js)
 
 [2013.4.14](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/c094afe3a9e04c29938b4c63d3dda950a1795434/Dollchan_Extension_Tools.user.js)
 
