@@ -1,7 +1,15 @@
-## [CLICK TO INSTALL DOLLCHAN EXTENSION](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 
-[2013.4.12](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e21a5522064420a4f2a4662d2000f76bf11968de/Dollchan_Extension_Tools.user.js)
+[Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
+
+>
+* Fix: на `7chan.org` не определялся размер картинки.
+* Fix: на `choroychan.org` плохо работал парсер youtube-ссылок.
+* Fix: нсправлена работа кнопки "Правка" в Избранном.
+
+[2013.3.15](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/772b45f0afcd5652b3e34ee792d7c2298c5760df/Dollchan_Extension_Tools.user.js)
+
+[2013.4.14](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/c094afe3a9e04c29938b4c63d3dda950a1795434/Dollchan_Extension_Tools.user.js)
 
 [2013.4.5](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/b3a00d65811a66511b7979ebd31e932f1e4f1456/Dollchan_Extension_Tools.user.js)
 
