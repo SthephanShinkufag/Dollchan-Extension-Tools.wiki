@@ -23,15 +23,15 @@
 
 [2012.10.8](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/98cdd2749f63529723782965bd8dbf742ee388cb/Dollchan_Extension_Tools.user.js)
 
-[2012.09.24](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/40592aa7f5171a63a077adaa432a656e997addf9/Dollchan_Extension_Tools.user.js)
+[2012.9.24](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/40592aa7f5171a63a077adaa432a656e997addf9/Dollchan_Extension_Tools.user.js)
 
-[2012.09.19](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/17fea20ab0f3a0f979f9826a120f2728558b68ad/Dollchan_Extension_Tools.user.js)
+[2012.9.19](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/17fea20ab0f3a0f979f9826a120f2728558b68ad/Dollchan_Extension_Tools.user.js)
 
-[2012.08.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4f64f2c8104b53fee22acc1afe59721b76e1a7b9/Dollchan_Extension_Tools.user.js)
+[2012.8.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4f64f2c8104b53fee22acc1afe59721b76e1a7b9/Dollchan_Extension_Tools.user.js)
 
-[2012.08.11](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2bf8c0a7327da752b9b39299746db5b64527f6e6/Dollchan_Extension_Tools.user.js)
+[2012.8.11](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2bf8c0a7327da752b9b39299746db5b64527f6e6/Dollchan_Extension_Tools.user.js)
 
-[2012.07.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7617be702fc1b71145238be976fc5e6cbe893fd7/Dollchan_Extension_Tools.user.js)
+[2012.7.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7617be702fc1b71145238be976fc5e6cbe893fd7/Dollchan_Extension_Tools.user.js)
 
 [2012.07.14](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/f3a4805655d43bf89d0435de643d3db999e20ad7/Dollchan_Extension_Tools.user.js)
 
