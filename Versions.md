@@ -1,7 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
-* New: Добавлены кнопки форматирования верхнего и нижнего индекса `sup` и `sub`
+* New: на `2ch.so` обавлены кнопки форматирования верхнего и нижнего индекса `sup` и `sub`
 * Fix: Исправлена работа кнопки форматирования `code` на `4chan.org`
 * Fix: на `7chan.org` не определялся размер картинки.
 * Fix: на `choroychan.org` плохо работал парсер youtube-ссылок.
