@@ -1,6 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
+* New: добавлена опция `Общее` > `Количество страниц, загружаемых по F5`.
 * Fix: исправлена работа автоподгрузки на `dobrochan.ru`
 * Fix: исправлен постинг с доски и раскрытие тредов
 * New: на `2ch.so` добавлены кнопки форматирования верхнего и нижнего индекса `sup` и `sub`
