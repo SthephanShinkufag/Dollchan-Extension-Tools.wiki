@@ -1,11 +1,13 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
-* New: на `2ch.so` обавлены кнопки форматирования верхнего и нижнего индекса `sup` и `sub`
-* Fix: Исправлена работа кнопки форматирования `code` на `4chan.org`
-* Fix: на `7chan.org` не определялся размер картинки.
-* Fix: на `choroychan.org` плохо работал парсер youtube-ссылок.
-* Fix: нсправлена работа кнопки `Правка` в Избранном.
+* Fix: исправлена работа автоподгрузки на `dobrochan.ru`
+* Fix: исправлен постинг с доски и раскрытие тредов (#453)
+* New: на `2ch.so` добавлены кнопки форматирования верхнего и нижнего индекса `sup` и `sub`
+* Fix: на `4chan.org` исправлена работа кнопки форматирования `code` 
+* Fix: на `7chan.org` исправлен разворот картинок.
+* Fix: на `choroychan.org` исправлен парсер youtube-ссылок.
+* Fix: исправлена работа кнопки `Правка` в Избранном.
 
 [2013.5.13](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/772b45f0afcd5652b3e34ee792d7c2298c5760df/Dollchan_Extension_Tools.user.js)
 
