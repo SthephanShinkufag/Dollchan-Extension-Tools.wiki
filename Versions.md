@@ -1,5 +1,8 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+
+[2013.5.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/fb47a7679b525e8ba03a6f5c1802883233f2002c/Dollchan_Extension_Tools.user.js)
+
 >
 * Fix: исправлена работа youtube-плейера в превью постов
 * New: обновление карты ответов оп-поста при загрузке треда
