@@ -1,26 +1,27 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
+* Fix: на `krautchan.net` исправлена работа кнопки форматирования `code`
 * Fix: исправлена проверка просмотренных постов
-* Fix: исправлено раскрытие картинок на `inach.org`
+* Fix: на `inach.org` исправлено раскрытие картинок 
 
 [2013.5.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/fb47a7679b525e8ba03a6f5c1802883233f2002c/Dollchan_Extension_Tools.user.js)
 
 >
 * Fix: исправлена навигация по >>/b/xxxxxx ссылкам
-* Fix: исправлена работа youtube-плейера в превью постов
+* Fix: в превью постов исправлена работа youtube-плейера
 * New: обновление карты ответов оп-поста при загрузке треда
 * New: добавление пометок `[OP]` к ссылкам на оп-посты
 * Fix: исправлено отправление постов с сажей
-* Fix: исправлена загрузка капчи на `2ch.hk`
+* Fix: на `2ch.hk` исправлена загрузка капчи
 * New: добавлена опция `Общее` > `Количество страниц, загружаемых по F5`
-* Fix: исправлена работа автоподгрузки на `dobrochan.ru`
+* Fix: на `dobrochan.ru` исправлена работа автоподгрузки
 * Fix: исправлен постинг с доски и раскрытие тредов
 * New: на `2ch.so` добавлены кнопки форматирования верхнего и нижнего индекса `sup` и `sub`
 * Fix: на `4chan.org` исправлена работа кнопки форматирования `code` 
 * Fix: на `7chan.org` исправлен разворот картинок
 * Fix: на `choroychan.org` исправлен парсер youtube-ссылок
-* Fix: исправлена работа кнопки `Правка` в Избранном
+* Fix: в Избранном исправлена работа кнопки `Правка`
 
 [2013.5.13](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/772b45f0afcd5652b3e34ee792d7c2298c5760df/Dollchan_Extension_Tools.user.js)
 
