@@ -1,6 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
+* New: на `2ch.hk` добавлена кнопка каталога
 * оптимизированы некоторые спеллы
 * New: отображение прогрессбара при сохранении треда
 * загрузка изображения повторно, если при первой попытке была ошибка
