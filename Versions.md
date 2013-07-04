@@ -1,6 +1,6 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
-[2013.5.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/eca8ce51951468d532a45668e896a4ed73648c43/Dollchan_Extension_Tools.user.js)
+[2013.7.4](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/eca8ce51951468d532a45668e896a4ed73648c43/Dollchan_Extension_Tools.user.js)
 
 >
 * Fix: отображение `Загрузки` при развороте сокращенных постов
