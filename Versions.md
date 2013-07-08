@@ -1,6 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
+* Автоматическое определение шаблона коррекции времени. Добавлено [руководство](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/settings-time-ru)
 * New: добавлена плавная прокрутка при навигации с помощью клавиатуры
 * New: скрытие поста или треда клавишей `H` при навигации с помощью клавиатуры
 * Fix: исправление проблемы с постингом `.png` в опере
