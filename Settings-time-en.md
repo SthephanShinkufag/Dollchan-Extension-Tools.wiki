@@ -1,3 +1,5 @@
+[[Read in russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/home-ru)]
+
 ## Time correction
 
 Allows to adjust imageboard time to your local time zone. These settings are located in the `Posts` tab.
