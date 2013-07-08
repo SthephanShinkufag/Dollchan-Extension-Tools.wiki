@@ -1,3 +1,5 @@
+[[Read in english](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Settings-time-en)]
+
 ## Корректировка времени
 
 Позволяет скорректировать время имиджборды под ваше местное время.
