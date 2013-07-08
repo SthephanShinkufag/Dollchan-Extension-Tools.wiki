@@ -209,7 +209,7 @@ The list can contain following comma-separated parameters:
 * `symbols` - detector of a large percentage of non-alphabetic characters,
 * `capslock` - detector of a large percentage of CapsLock and uppercase words,
 * `numbers` - detector of a large percentage of numeric characters,
-* `whitespase` &mdash; detector of "empty" posts with large percentage of line breaks.
+* `whitespase` &mdash; detector of "empty" posts with lot of line breaks.
 
 Examples of use:
 
@@ -428,6 +428,21 @@ This spell allows you using regular expressions to hide posts by loaded YouTube 
 * `#video[b](/rickroll/i)` &mdash; hides any post with RickRoll on `/b/`.
 * `#video(/vocaloid|miku|iosys|nya|neko|japan|touhou|anime/i)` &mdash; hides by matches.
 * `#video(/rick|skrillex|bieber/i)`
+
+**Important!** To use this spell, enable option `Links` &mdash; `Load titles into YouTube-links*`.
+
+***
+
+### #vauthor
+
+`#vauthor[доска,тред](строка)`
+
+Returns `true`, if video author in a post matches a string specified in the argument. If the option `Links` &mdash; `Load titles into YouTube-links*` is disabled, this spell always returns `false`.
+
+This spell allows you to hide posts by authors of loaded YouTube videos:
+
+* `#vauthor(Sthephan Shi)`
+* `#vauthor[mu](RickAstleyVEVO)`
 
 **Important!** To use this spell, enable option `Links` &mdash; `Load titles into YouTube-links*`.
 
