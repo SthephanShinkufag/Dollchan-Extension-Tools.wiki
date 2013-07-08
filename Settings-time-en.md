@@ -1,4 +1,4 @@
-[[Read in russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/home-ru)]
+[[Read in russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Settings-time-ru)]
 
 ## Time correction
 
