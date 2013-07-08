@@ -48,7 +48,7 @@ Examples for some imageboards:
 
 ### `Replace pattern` field
 
-This field is optional. It defines your preferred format of displaying date and time. Can contain any symbols and pattern's elements, which will be replaced by corresponding values:
+This field is optional. It defines your preferred format for displaying date and time. May contain any symbols and pattern's elements, which will be replaced by corresponding values:
 
 * `_s` &mdash; seconds;
 * `_i` &mdash; minutes;
