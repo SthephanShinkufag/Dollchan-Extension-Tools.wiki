@@ -208,7 +208,8 @@ The list can contain following comma-separated parameters:
 * `longwords` - detector of long words not specific for usual text,
 * `symbols` - detector of a large percentage of non-alphabetic characters,
 * `capslock` - detector of a large percentage of CapsLock and uppercase words,
-* `numbers` - detector of a large percentage of numeric characters.
+* `numbers` - detector of a large percentage of numeric characters,
+* `whitespase` &mdash; detector of "empty" posts with large percentage of line breaks.
 
 Examples of use:
 
