@@ -1,5 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+[2013.7.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/435c8739e58d4cf9a4e4f0c596a159ec4070c181/Dollchan_Extension_Tools.user.js)
+
 >
 * Fix: В превью на 404-треды вместо вечной `Загрузка...` теперь сообщается `Тред не найден`.
 * New: Новая опция: `Посты` > `Добавить кнопку обновления треда`. Кнопка появляется внизу треда.
