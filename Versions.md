@@ -1,6 +1,6 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
-[2013.7.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/435c8739e58d4cf9a4e4f0c596a159ec4070c181/Dollchan_Extension_Tools.user.js)
+[2013.11.05](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e3df87df19f91992f4b224fd93548b00a186c8ea/Dollchan_Extension_Tools.user.js)
 
 >
 * Новый пункт меню `Скрывать имя` для кнопки скрытия.
