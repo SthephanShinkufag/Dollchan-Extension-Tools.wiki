@@ -1,5 +1,14 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+>
+* Кнопка быстрого ответа теперь доступна в превью постов.
+* Исправление ошибок автообновления.
+* Исправление ошибок загрузки на `2ch.hk`.
+* Горячие клавиши теперь показываются в подписях к кнопкам панели.
+* Firefox < 16 версии больше не поддерживается.
+* На `dobrochan.com` и `krautchan.net` исправлена загрузка страниц.
+* Исправлен разворот картинок.
+
 [2013.11.05](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e3df87df19f91992f4b224fd93548b00a186c8ea/Dollchan_Extension_Tools.user.js)
 
 >
