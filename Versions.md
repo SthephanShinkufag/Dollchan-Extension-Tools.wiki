@@ -1,6 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
+* Исправлен fullscreen режим для youtube.
 * Кнопка быстрого ответа теперь доступна в превью постов.
 * Исправление ошибок автообновления.
 * Исправление ошибок загрузки на `2ch.hk`.
