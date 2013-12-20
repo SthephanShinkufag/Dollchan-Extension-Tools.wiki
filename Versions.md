@@ -1,6 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
+* В превью поста обавлена кнопка скрытия оригинального поста.
 * Исправлен fullscreen режим для youtube.
 * Кнопка быстрого ответа теперь доступна в превью постов.
 * Исправление ошибок автообновления.
