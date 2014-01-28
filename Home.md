@@ -7,8 +7,8 @@
 Более детально ознакомиться со списком поддерживаемых (русскоязычных) имиджбордов вы можете на [freedollchan.org](https://sites.google.com/a/freedollchan.org/public/scripts/stats)
 
 * [Версии и изменения](wiki/versions)
+* [Поддерживаемые имиджборды](wiki/supported)
 * [Описание установки скрипта](wiki/installation)
-* [Поддерживаемые форумы](wiki/supported)
 * [Руководство по спеллам (новый формат)](wiki/spells-ru)
 * [Руководство по спеллам (старый формат)](wiki/spells)
 * [Руководство по корректировке времени](wiki/settings-time-ru)
