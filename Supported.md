@@ -18,7 +18,7 @@
 	<td><a href="http://2ch.hk/b/" target="_blank">2ch.hk</td>
 	<td>61378243</td>
 	<td>Костыли: +</td>
-	<td>модиф. Wakaba 3.0.8 + костыли by Sthephan Shinkufag</td>
+	<td>модиф. Wakaba 3.0.8 + костыли by Sthephan</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/stats/Ok.gif"></td>
@@ -53,7 +53,7 @@
 	<td><a href="http://2chru.net/b" target="_blank">2chru.net</td>
 	<td>578446</td>
 	<td>Костыли: +</td>
-	<td>TinyIb</td>
+	<td>TinyIB</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/stats/Ok.gif"></td>
@@ -172,7 +172,7 @@
 	<td><a href="http://chan.ru/b" target="_blank">chan.ru</td>
 	<td>6885</td>
 	<td>Не раскрываются картинки (скриптом)</td>
-	<td>модиф. Wakaba 3.0.8 + костыли by Sthephan Shinkufag</td>
+	<td>модиф. Wakaba 3.0.8 + костыли by Sthephan</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/stats/No.gif"></td>
@@ -263,7 +263,7 @@
 	<td><a href="http://klinchan.net/" target="_blank">klinchan.net</td>
 	<td>2026</td>
 	<td>Не отправляются посты, ошибка "ок1", "ок2"</td>
-	<td>TinyIb</td>
+	<td>TinyIB</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/stats/Ok.gif"></td>
@@ -319,7 +319,7 @@
 	<td><a href="http://reptila.ch/b/" target="_blank">reptila.ch</td>
 	<td>80</td>
 	<td>Ошибка парсера</td>
-	<td>TinyIb</td>
+	<td>TinyIB</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/stats/Ok.gif"></td>
