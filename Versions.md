@@ -1,6 +1,6 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
-[2014.2.4](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/9c31501057f59ddfbfec9479ecd4d3c6fad65c41/Dollchan_Extension_Tools.user.js)
+[2014.2.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/9c31501057f59ddfbfec9479ecd4d3c6fad65c41/Dollchan_Extension_Tools.user.js)
 
 >
 * Исправлена поддержка `ernstchan.com`, `urupchan.ru`, `2chru.net`, `2--ch.su`, `urupchan.ru`, `lambdadelta.net`, `9ch.ru`, `syn-ch.ru`.
@@ -21,7 +21,7 @@
 * Firefox < 16 версии больше не поддерживается.
 * На `dobrochan.com` и `krautchan.net` исправлена загрузка страниц.
 
-[2013.11.05](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e3df87df19f91992f4b224fd93548b00a186c8ea/Dollchan_Extension_Tools.user.js)
+[2013.11.5](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e3df87df19f91992f4b224fd93548b00a186c8ea/Dollchan_Extension_Tools.user.js)
 
 >
 * Новый пункт меню `Скрывать имя` для кнопки скрытия поста. Можно скрывать неймфагов.
