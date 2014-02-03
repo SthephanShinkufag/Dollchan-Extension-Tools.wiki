@@ -3,7 +3,7 @@
 [2014.2.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/9c31501057f59ddfbfec9479ecd4d3c6fad65c41/Dollchan_Extension_Tools.user.js)
 
 >
-* Исправлена поддержка `ernstchan.com`, `urupchan.ru`, `2chru.net`, `2--ch.su`, `urupchan.ru`, `lambdadelta.net`, `9ch.ru`, `syn-ch.ru`.
+* Исправлена поддержка `ernstchan.com`, `urupchan.ru`, `2chru.net`, `2--ch.su`, `urupchan.ru`, `lambdadelta.net`, `9ch.ru`, `syn-ch.ru`. См. [Поддерживаемые имиджборды](wiki/supported)
 * Отображение времени в ссылках youtube с временным указателем.
 * Исправлена работа кнопок текстовой разметки.
 * Добавлена кнопка генерации пароля. `Настройки > Форма > Постоянный пароль > кнопка "Сменить"`
