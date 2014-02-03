@@ -1,12 +1,14 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+[2014.2.4](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/9c31501057f59ddfbfec9479ecd4d3c6fad65c41/Dollchan_Extension_Tools.user.js)
+
 >
+* Исправлена поддержка `ernstchan.com`, `urupchan.ru`, `2chru.net`, `2--ch.su`, `urupchan.ru`, `lambdadelta.net`, `9ch.ru`, `syn-ch.ru`.
 * Отображение времени в ссылках youtube с временным указателем.
 * Исправлена работа кнопок текстовой разметки.
 * Добавлена кнопка генерации пароля. `Настройки > Форма > Постоянный пароль > кнопка "Сменить"`
 * Исправлено удаление постов из загруженых через ajax досок.
 * Анимация подгрузки постов в треде.
-* Поддержка `ernstchan.com`, `urupchan.ru`, `2chru.net`, `2--ch.su`, `2--ch.ru`, `urupchan.ru`, `lambdadelta.net`, `9ch.ru`.
 * Добавлены хоткеи для кнопок разметки. См. `Настройки > Общее > Навигация с помощью клавиатуры > Правка`.
 * Опция `Зачеркивать >>ссылки на скрытые посты` теперь работает для загруженных постов.
 * На `4chan.org` исправлено скрытие по `#ihash`.
