@@ -433,7 +433,7 @@ This spell allows you using regular expressions to hide posts by loaded YouTube 
 
 ### #vauthor
 
-`#vauthor[доска,тред](строка)`
+`#vauthor[board,thread](string)`
 
 Returns `true`, if video author in a post matches a string specified in the argument. If the option `Links` &mdash; `Load titles into YouTube-links*` is disabled, this spell always returns `false`.
 
