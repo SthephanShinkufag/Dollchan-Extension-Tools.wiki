@@ -1,5 +1,9 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+>
+* Добавлена кнопка `Предзагрузка картинок` на панели скрипта.
+* Поддержка флага `m` в регекспах спеллов.
+
 [2014.2.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/9c31501057f59ddfbfec9479ecd4d3c6fad65c41/Dollchan_Extension_Tools.user.js)
 
 >
