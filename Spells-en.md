@@ -224,9 +224,7 @@ Examples of use:
 
 `#subj[board,thread](regex)`
 
-Returns `true`, if post subject matches [regex](http://en.wikipedia.org/wiki/Regexp) specified in the argument. If there is no argument, it returns `true` if post contains any subject.
-
-The expression must look like `/pattern/` or `/pattern/i`, where `i` is case insensitivity flag. Flag `g` for `#subj` is useless, because posts are hidden after the first match. Examples:
+Returns `true`, if post subject matches [regex](http://en.wikipedia.org/wiki/Regexp) specified in the argument. If there is no argument, it returns `true` if post contains any subject. Examples:
 
 * `#subj(/sage/i)` &mdash; hides any post or thread that contains the word "sage" in a subject.
 * `#subj[b,32767]` &mdash; hides any post with a subject in thread `№32767` on `/b/`.
@@ -388,7 +386,7 @@ This spell allows you to intellectually hide <u>similar</u> images by comparing 
 
 Returns `true`, if post text matches [regex](http://en.wikipedia.org/wiki/Regexp) specified in the argument. The argument is required.
 
-This spell allows you to use regular expressions to hide posts by their <u>text content</u>, excluding markup. The expression must look like `/pattern/` or `/pattern/i`, where `i` is the case insensitivity flag. The flag `g` for `#subj` is useless because posts are hidden on the first match. Examples:
+This spell allows you to use regular expressions to hide posts by their <u>text content</u>, excluding markup. Examples:
 
 * `#exp(/^[^A-ZА-Я\.]+$/)` &mdash; hides any post without capital letters and dots.
 * `#exp[b](/\u25b2\s\u25b2/)` &mdash; hides a triforce on `/b/`.
