@@ -1,5 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+[2014.2.17](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4158b0ae42cd2afd7768759f5f824c6c2cd497e7/Dollchan_Extension_Tools.user.js)
+
 >
 * Экран теперь не скачет при разворачивании и сворачивании треда.
 * Текущая ссылка, для которой отображается видео-плейер, теперь выделяется указателем.
