@@ -268,7 +268,7 @@
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://netstalking.ru/b/" target="_blank">netstalking.ru</td>
-	<td>1861</td>
+	<td>1925</td>
 	<td></td>
 	<td>Wakaba 3.0.9</td>
 </tr>
