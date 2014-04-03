@@ -1,5 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+[2014.4.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/0b54c77673efc9b55989331a005200dd4382c387/Dollchan_Extension_Tools.user.js)
+
 >
 * На панели добавлена кнопка включения/выключения скрипта.
 * На `dvach.net` исправлена капча.
