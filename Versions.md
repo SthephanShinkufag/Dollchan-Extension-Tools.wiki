@@ -1,5 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+[2014.4.7](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/f1d6909dc3beb887b582d5408526cf20297aafe7/Dollchan_Extension_Tools.user.js)
+
 >
 * Поддержка `.webm` файлов: раскрытие по клику, предзагрузка.
 * Поддержка `0-chan.hk`, `0-chan.ru`, `2chru.net`, `2-chru.net`.
