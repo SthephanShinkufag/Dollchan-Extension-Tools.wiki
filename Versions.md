@@ -3,6 +3,7 @@
 [2014.4.7](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/f1d6909dc3beb887b582d5408526cf20297aafe7/Dollchan_Extension_Tools.user.js)
 
 >
+* Новые опции: `Картинки` > `Показывать контрол-бар для webm-файлов` (по умолчанию включено), и `Картинки` > `Громкость по умолчанию для webm-файлов` (по умолчанию равно 0, максимум 100).
 * Поддержка `.webm` файлов: раскрытие по клику, предзагрузка.
 * Поддержка `0-chan.hk`, `0-chan.ru`, `2chru.net`, `2-chru.net`.
 
