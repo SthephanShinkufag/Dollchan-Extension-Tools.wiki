@@ -1,6 +1,6 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
-[2014.4.7](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/f1d6909dc3beb887b582d5408526cf20297aafe7/Dollchan_Extension_Tools.user.js)
+[2014.4.8](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/45815c1073dd98a297e0bc6f3c7c8287a2afc401/Dollchan_Extension_Tools.user.js)
 
 >
 * Новая опция: `Посты` > `Оповещать об ошибке отправки поста в заголовке`.
