@@ -1,9 +1,6 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
->
-* Возможность постить одинаковые webm-файлы.
-
-[2014.4.8](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/45815c1073dd98a297e0bc6f3c7c8287a2afc401/Dollchan_Extension_Tools.user.js)
+[2014.4.8](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7a0b865a8dcbdc2f123e69ccb86de3227b44c53b/Dollchan_Extension_Tools.user.js)
 
 >
 * Новая опция: `Посты` > `Оповещать об ошибке отправки поста в заголовке`.
