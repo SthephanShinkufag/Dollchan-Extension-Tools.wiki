@@ -1,6 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
+* В `Chrome+Tampermonkey` исправлены тормоза и зависания в тредах.
 * На `krautchan.net` исправлены webm.
 * Исправлены ошибки на `4chan.org`.
 * Возможность постить одинаковые webm-файлы.
