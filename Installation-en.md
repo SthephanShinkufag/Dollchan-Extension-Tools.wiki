@@ -50,7 +50,7 @@ Method 2:
 
 1. Install [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) extension. If it fails to install, log-on (or log-off) from your google-account.
 
-2. Click on the link to script.
+2. Click on the [link](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) to script.
 
 3. Confirm script installation.
 <hr>
