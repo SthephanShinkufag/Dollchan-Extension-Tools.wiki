@@ -1,5 +1,9 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+>
+* Исправлена поддержка `dobrochan.org`.
+* Исправлено раскрытие предзагруженных картинок и webm.
+
 [2014.5.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/616e1ae25a8d949ae09cd2c56eb7e58cf7c90e67/Dollchan_Extension_Tools.user.js)
 
 >
