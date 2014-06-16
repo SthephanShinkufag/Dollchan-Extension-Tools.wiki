@@ -48,23 +48,11 @@ Method 2:
 
 **Installation**:
 
-Method 1:
-
 1. Install [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) extension. If it fails to install, log-on (or log-off) from your google-account.
 
 2. Click on the link to script.
 
 3. Confirm script installation.
-
-Method 2:
-
-1. Save the script file into your hard disk.
-
-2. Make sure that the file has `.user.js` extension. The extension like `.user(1).js` is unacceptable.
-
-3. Paste `chrome://chrome/extensions/` into the address bar, drag the file into this page.
-
-4. Also you can set `--enable-easy-off-store-extension-install` in the browser shortcut properties.
 <hr>
 
 ### ![Safari](http://rghost.net/38718425/image.png) Safari
