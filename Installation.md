@@ -10,9 +10,7 @@
 
 1. Установите расширение [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/). **Для альфа-версий**: установите разрабатываемую версию [Greasemonkey](https://arantius.com/misc/gm-nightly/).
 
-2. Кликните по ссылке со скриптом, либо скачайте и перетяните файл скрипта в браузер.
-
-3. Подтвердите установку.
+2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
 
 <h3 id="Opera"><img alt="Opera" src="http://www.freedollchan.org/_/rsrc/1292779097377/scripts/Opera_icn.png?height=17&width=17"></img> Opera</h3>
@@ -25,9 +23,7 @@
 
 1. Установите расширение [Violentmonkey](https://addons.opera.com/ru/extensions/details/violent-monkey/).
 
-2. Кликните по ссылке со скриптом, либо скачайте и перетяните файл скрипта в браузер.
-
-3. Подтвердите установку.
+2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 Способ 2:
 
@@ -50,9 +46,7 @@
 
 1. Установите расширение [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). Если расширение не устанавливается, зайдите (либо выйдите) из вашего google-аккаунта.
 
-2. Кликните по [ссылке](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) на скрипт.
-
-3. Подтвердите установку.
+2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
 
 <h3 id="Safari"><img alt="Safari" src="http://rghost.net/38718425/image.png"></img> Safari</h3>
