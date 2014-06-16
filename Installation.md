@@ -48,24 +48,11 @@
 
 **Установка**: 
 
-Способ 1:
-
 1. Установите расширение [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). Если расширение не устанавливается, зайдите (либо выйдите) из вашего google-аккаунта.
 
 2. Кликните по ссылке со скриптом.
 
 3. Подтвердите установку.
-
-Способ 2:
-
-1. Сохраните файл скрипта на жесткий диск.
-
-2. Убедитесь, что скрипт имеет расширение `.user.js`. Расширение вида `.user(1).js` недопустимо.
-
-3. Введите в адресной строке `chrome://chrome/extensions/`, переместите туда файл скрипта, подтвердите. 
-
-4. Также, можно вписать `--enable-easy-off-store-extension-install` в свойства ярлыка браузера.
-
 <hr>
 
 <h3 id="Safari"><img alt="Safari" src="http://rghost.net/38718425/image.png"></img> Safari</h3>
