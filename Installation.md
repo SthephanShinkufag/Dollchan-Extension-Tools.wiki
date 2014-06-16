@@ -50,7 +50,7 @@
 
 1. Установите расширение [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). Если расширение не устанавливается, зайдите (либо выйдите) из вашего google-аккаунта.
 
-2. Кликните по ссылке со скриптом.
+2. Кликните по [ссылке](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) на скрипт.
 
 3. Подтвердите установку.
 <hr>
