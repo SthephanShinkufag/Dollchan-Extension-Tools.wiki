@@ -10,9 +10,7 @@
 
 1. Install [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/) extension. **For alpha versions**: development versions of [Greasemonkey](https://arantius.com/misc/gm-nightly/).
 
-2. Click on the link to the script, or drag its file into your browser.
-
-3. Confirm script installation.
+2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
 
 ### ![Opera](http://www.freedollchan.org/_/rsrc/1292779097377/scripts/Opera_icn.png?height=17&width=17) Opera
@@ -25,9 +23,7 @@ Method 1:
 
 1. Install [Violentmonkey](https://addons.opera.com/en/extensions/details/violent-monkey/) extension.
 
-2. Click on the link to the script, or drag its file into your browser.
-
-3. Confirm script installation.
+2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
 Method 2:
 
@@ -50,9 +46,7 @@ Method 2:
 
 1. Install [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) extension. If it fails to install, log-on (or log-off) from your google-account.
 
-2. Click on the [link](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) to script.
-
-3. Confirm script installation.
+2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
 
 ### ![Safari](http://rghost.net/38718425/image.png) Safari
