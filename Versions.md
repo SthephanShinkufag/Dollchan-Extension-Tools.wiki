@@ -1,6 +1,10 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
+* При отправке постов теперь не происходит лишний аякс-запрос.
+* Навигация между изображениями, а также раскрытие всех картинок в треде теперь работают и с изображениями, добавленными к .jpg- .png- и .gif-ссылкам.
+* Переписаны функции, работающие с изображениями, в т.ч. раскрытие и навигация.
+* Создано [расширение для Chrome](https://chrome.google.com/webstore/detail/dollchan-extension-tools/ipnoalfffblkaodfmipjjgkfbgcfadad).
 * Исправлена поддержка `dobrochan.org`.
 * Исправлено раскрытие предзагруженных картинок и webm.
 
