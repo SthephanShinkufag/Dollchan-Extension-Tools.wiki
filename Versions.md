@@ -1,5 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+[2014.6.18](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3497fee20263f9d82b98bc5ac30bc70348455399/Dollchan_Extension_Tools.user.js)
+
 >
 * При отправке постов теперь не происходит лишний аякс-запрос.
 * Навигация между изображениями, а также раскрытие всех картинок в треде теперь работают и с изображениями, добавленными к .jpg- .png- и .gif-ссылкам.
