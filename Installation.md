@@ -29,7 +29,9 @@
 
 3. Сохраните туда файлы [manifest.json](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/manifest.json), [16.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/16.png), [32.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/32.png), [48.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/48.png), [128.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/128.png).
 
-4. Зайдите на страницу [chrome://extensions/](chrome://extensions/), установите галочку `Режим разрабочтика`, нажмите кнопку `Загрузить распакованной расширение`, укажите путь к папке, подтвердите.
+4. Зайдите в браузере на страницу ваших расширений, набрав в адресной строке `chrome://extensions/`.
+
+5.Установите галочку `Режим разрабочтика`, нажмите кнопку `Загрузить распакованной расширение`, укажите путь к папке, подтвердите.
 
 <hr>
 
