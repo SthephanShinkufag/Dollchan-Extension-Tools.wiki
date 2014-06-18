@@ -17,7 +17,20 @@
 
 **Установка**: 
 
+Способ 1:
+
 Установите [скрипт в виде расширения](https://chrome.google.com/webstore/detail/dollchan-extension-tools/ipnoalfffblkaodfmipjjgkfbgcfadad).
+
+Способ 2:
+
+1. Создайте папку `Chrome`.
+
+2. Сохраните туда ваш файл [скрипта](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) (расширение имени должно быть `.user.js`).
+
+3. Сохраните туда файлы [manifest.json](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/manifest.json), [16.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/16.png), [32.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/32.png), [48.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/48.png), [128.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/128.png).
+
+4. Зайдите на страницу [chrome://extensions/](chrome://extensions/), установите галочку `Режим разрабочтика`, нажмите кнопку `Загрузить распакованной расширение`, укажите путь к папке, подтвердите.
+
 <hr>
 
 <h3 id="Opera"><img alt="Opera" src="http://www.freedollchan.org/_/rsrc/1292779097377/scripts/Opera_icn.png?height=17&width=17"></img> Opera</h3>
