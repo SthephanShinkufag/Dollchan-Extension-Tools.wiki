@@ -6,7 +6,7 @@
 
 * [Версии и изменения](wiki/versions)
 * [Поддерживаемые имиджборды](wiki/supported)
-* [Установка](wiki/installation)
+* [Установка скрипта](wiki/installation)
 * [Руководство по спеллам (новый формат)](wiki/spells-ru)
 * [Руководство по спеллам (старый формат)](wiki/spells)
 * [Руководство по корректировке времени](wiki/settings-time-ru)
