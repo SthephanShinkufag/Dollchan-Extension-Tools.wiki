@@ -1,5 +1,9 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+*
+> Добавлены описания к кнопкам превью.
+> В превью постов добавлена кнопка &mdash; `закрепить превью`. Клик по ней отключает таймер пропадания, тем самым вся плавающая ветка дискуссии вплоть до закрепленного поста останется на странице. Повторный клик по кнопке запускает таймер пропадания, и превью снова могут исчезать, если над ними нет курсора.
+
 [2014.6.18](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3497fee20263f9d82b98bc5ac30bc70348455399/Dollchan_Extension_Tools.user.js)
 
 >
