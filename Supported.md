@@ -175,6 +175,13 @@
 	<td>Kusaba X 0.9.3</td>
 </tr>
 <tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="http://dva-ch.net/b/" target="_blank">dva-ch.net</td>
+	<td>4880</td>
+	<td>Костыли: +</td>
+	<td>Wakaba</td>
+</tr>
+<tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
 	<td><a href="http://ech.su/b/" target="_blank">ech.su</td>
 	<td>4620</td>
@@ -201,6 +208,13 @@
 	<td>3856</td>
 	<td>Ошибка парсера - не определяется ref в постах</td>
 	<td>модиф. Tinyboard</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="http://honokakawai.com/b" target="_blank">honokakawai.com</td>
+	<td>3282</td>
+	<td>Костыли: +</td>
+	<td>модиф. Wakaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
