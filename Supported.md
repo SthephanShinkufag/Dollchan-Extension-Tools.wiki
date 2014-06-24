@@ -37,9 +37,9 @@
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://syn-ch.ru/b/" target="_blank">syn-ch.ru</td>
-	<td>1320498</td>
+	<td>1321639</td>
 	<td>Множественные ошибки tinyboard. Костыли: +</td>
-	<td>Tinyboard v0.9.6-dev-22</td>
+	<td>Tinyboard</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
@@ -77,6 +77,13 @@
 	<td>Wakaba 3.0.9</td>
 </tr>
 <tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="http://exachan.com/b.php" target="_blank">exachan.com</td>
+	<td>151522</td>
+	<td>Движок не поддерживается</td>
+	<td>Exaba</td>
+</tr>
+<tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://chuck.dfwk.ru/df/" target="_blank">chuck.dfwk.ru</td>
 	<td>127510</td>
@@ -100,9 +107,30 @@
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://02ch.net/b/" target="_blank">02ch.net</td>
-	<td>62577</td>
+	<td>62578</td>
 	<td>Костыли: +</td>
 	<td>Wakaba 3.0.8</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://0chanru.net/b/" target="_blank">0chanru.net</td>
+	<td>50509</td>
+	<td>Ошибка постинга</td>
+	<td>Kusaba</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://www.0-chan.ru/b/" target="_blank">0-chan.ru</td>
+	<td>39967</td>
+	<td>Ошибка постинга</td>
+	<td>Kusaba</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="http://horochan.ru/b" target="_blank">horochan.ru</td>
+	<td>38101</td>
+	<td>Движок не поддерживается</td>
+	<td>Mayuri Engine</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
@@ -142,9 +170,16 @@
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
 	<td><a href="http://n0l.ch/b/" target="_blank">n0l.ch</td>
-	<td>13987</td>
-	<td>Ошибки tinyboard.</td>
+	<td>14059</td>
+	<td>Ошибка парсера</td>
 	<td>Tinyboard</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://www.deachrysal.is/ch/" target="_blank">deachrysal.is</td>
+	<td>10863 </td>
+	<td>Ошибка парсера</td>
+	<td>Kusaba X 0.9.3</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
@@ -152,6 +187,13 @@
 	<td>10816</td>
 	<td>Несовместимый движок</td>
 	<td>Orphereus 1.3.2.1824</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://2сн.рф/b/" target="_blank">2сн.рф</td>
+	<td>10258</td>
+	<td>Ошибка постинга</td>
+	<td>Kusaba X 0.9.3</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
@@ -166,6 +208,13 @@
 	<td>7813</td>
 	<td>Несовместимый движок</td>
 	<td>модиф. Kusaba</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="http://amychan.ru/b.php" target="_blank">amychan.ru</td>
+	<td>5900</td>
+	<td>Движок не поддерживается</td>
+	<td>Exaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
@@ -218,10 +267,24 @@
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
-	<td><a href="http://2--ch.su/b" target="_blank">2--ch.su</td>
-	<td>3168</td>
+	<td><a href="http://2--ch.ru/b/0.memhtml" target="_blank">2--ch.ru</td>
+	<td>3170</td>
 	<td>Костыли: +</td>
 	<td>модиф. Wakaba</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://urupchan.org/b/" target="_blank">urupchan.org</td>
+	<td>2900</td>
+	<td>Ошибка при постинге</td>
+	<td>Kusaba x 0.9.3</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="http://23ch.ru/b/" target="_blank">23ch.ru</td>
+	<td>2486</td>
+	<td>Движок не поддерживается</td>
+	<td>Exaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
@@ -231,7 +294,7 @@
 	<td>TinyIB</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://obu4an.com/b/" target="_blank">obu4an.com</td>
 	<td>1495</td>
 	<td>Встроенный древний куклоскрипт</td>
@@ -243,6 +306,48 @@
 	<td>1169</td>
 	<td>Ошибка парсера</td>
 	<td>TinyIB</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://10ch.ru/b/" target="_blank">10ch.ru</td>
+	<td>1048</td>
+	<td>Не детектируется Kusaba</td>
+	<td>Kusaba x 0.9.3</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="http://lambdadelta.net/b/" target="_blank">lambdadelta.net</td>
+	<td>1027</td>
+	<td>Костыли: +</td>
+	<td>Phutaba</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="https://4ch.kz/b/" target="_blank">4ch.kz</td>
+	<td>753</td>
+	<td>Не детектируется Kusaba</td>
+	<td>Kusaba x 0.9.3</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://imageboard.holmesduck.com/hsg/index.html" target="_blank">holmesduck.com</td>
+	<td>558</td>
+	<td>Ошибки Tinyboard</td>
+	<td>Tinyboard</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="http://02ch.in/b/" target="_blank">02ch.in</td>
+	<td>253</td>
+	<td>Борда мертва</td>
+	<td>Wakaba 3.0.7</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="https://touhouchan.org/hs/" target="_blank">touhouchan.org</td>
+	<td>179</td>
+	<td>Костыли: +</td>
+	<td>Модиф. Wakaba</td>
 </tr>
 </tbody>
 </table>
