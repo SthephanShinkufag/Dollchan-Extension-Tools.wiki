@@ -84,10 +84,10 @@
 	<td>Wakaba 3.0.9</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://chuck.dfwk.ru/df/" target="_blank">chuck.dfwk.ru</td>
 	<td>127521</td>
-	<td></td>
+	<td>Ошибка при постинге</td>
 	<td>Kusaba</td>
 </tr>
 <tr>
