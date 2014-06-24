@@ -63,10 +63,10 @@
 	<td>Kusaba</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://uchan.to/b/" target="_blank">uchan.to</td>
 	<td>248449</td>
-	<td>Ошибка при постинге</td>
+	<td></td>
 	<td>Модиф. Wakaba</td>
 </tr>
 <tr>
