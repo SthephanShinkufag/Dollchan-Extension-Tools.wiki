@@ -38,7 +38,7 @@
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://syn-ch.ru/b/" target="_blank">syn-ch.ru</td>
 	<td>1320498</td>
-	<td>Множественные ошибки tinyboard.</td>
+	<td>Множественные ошибки tinyboard. Костыли: +</td>
 	<td>Tinyboard v0.9.6-dev-22</td>
 </tr>
 <tr>
@@ -66,7 +66,7 @@
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://wakachan.org/unyl/" target="_blank">wakachan.org/unyl</td>
 	<td>174998</td>
-	<td></td>
+	<td>Костыли: +</td>
 	<td>Wakaba</td>
 </tr>
 <tr>
@@ -87,12 +87,12 @@
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://nowere.net/b/" target="_blank">nowere.net</td>
 	<td>105017</td>
-	<td></td>
+	<td>Костыли: +</td>
 	<td>Wakaba 3.0.7</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
-	<td><a href="http://410chan.ru/b/" target="_blank">410chan.ru</td>
+	<td><a href="http://410chan.org/b/" target="_blank">410chan.org</td>
 	<td>71919</td>
 	<td>Костыли: +</td>
 	<td>модиф. Kusaba</td>
@@ -115,7 +115,7 @@
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://belchan.org/b/" target="_blank">belchan.org</td>
 	<td>17351</td>
-	<td></td>
+	<td>Костыли: +</td>
 	<td>Kusaba X 0.9.3</td>
 </tr>
 <tr>
