@@ -51,49 +51,56 @@
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://2chru.net/b" target="_blank">2chru.net</td>
-	<td>715340</td>
+	<td>715951</td>
 	<td></td>
 	<td>TinyIB</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
-	<td><a href="http://uchan.to/b/" target="_blank">uchan.to</td>
+	<td><a href="http://board.everypony.ru/pony/" target="_blank">everypony.ru</td>
 	<td>248449</td>
 	<td></td>
+	<td>Kusaba</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://uchan.to/b/" target="_blank">uchan.to</td>
+	<td>248449</td>
+	<td>Ошибка при постинге</td>
 	<td>Модиф. Wakaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://wakachan.org/unyl/" target="_blank">wakachan.org/unyl</td>
-	<td>174998</td>
+	<td>175072</td>
 	<td></td>
 	<td>Wakaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://inach.org/b/" target="_blank">inach.org</td>
-	<td>158456</td>
+	<td>158798</td>
 	<td></td>
 	<td>Wakaba 3.0.9</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://chuck.dfwk.ru/df/" target="_blank">chuck.dfwk.ru</td>
-	<td>127510</td>
+	<td>127521</td>
 	<td></td>
 	<td>Kusaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://nowere.net/b/" target="_blank">nowere.net</td>
-	<td>105017</td>
+	<td>105035</td>
 	<td></td>
 	<td>Wakaba 3.0.7</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://410chan.org/b/" target="_blank">410chan.org</td>
-	<td>71919</td>
+	<td>71923</td>
 	<td></td>
 	<td>Модиф. Kusaba</td>
 </tr>
@@ -121,7 +128,7 @@
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://chaos.fm/b/" target="_blank">chaos.fm</td>
-	<td>20388</td>
+	<td>20399</td>
 	<td></td>
 	<td>Wakaba 3.0.8</td>
 </tr>
@@ -135,22 +142,22 @@
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://gaika.ch/b/" target="_blank">gaika.ch</td>
-	<td>15083</td>
+	<td>15085</td>
 	<td></td>
 	<td>Wakaba 3.0.8</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://zadraw.ch/b/" target="_blank">zadraw.ch</td>
-	<td>14860</td>
-	<td></td>
+	<td>14856</td>
+	<td>Ошибка при постинге</td>
 	<td>Kusaba X 0.9</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://omichan.com/b/" target="_blank">omichan.com</td>
 	<td>14201</td>
-	<td></td>
+	<td>Ошибка при постинге</td>
 	<td>Kusaba</td>
 </tr>
 <tr>
@@ -184,14 +191,14 @@
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://xynta.ch/b/" target="_blank">xynta.ch</td>
-	<td>9251</td>
+	<td>9252</td>
 	<td>Ошибка при раскрытии картинок</td>
 	<td>Kusaba X 0.9.3</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
 	<td><a href="http://sibirchan.ru/b/" target="_blank">sibirchan.ru</td>
-	<td>7813</td>
+	<td>7815</td>
 	<td>Движок не поддерживается</td>
 	<td>модиф. Kusaba</td>
 </tr>
@@ -205,9 +212,9 @@
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://dva-ch.net/b/" target="_blank">dva-ch.net</td>
-	<td>4880</td>
+	<td>4882</td>
 	<td></td>
-	<td>Wakaba</td>
+	<td>Модиф. Wakaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
@@ -217,11 +224,18 @@
 	<td>Модиф. Kusaba</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn2.gif"></td>
 	<td><a href="http://volgach.ru/b/" target="_blank">volgach.ru</td>
 	<td>4162</td>
-	<td></td>
+	<td>Ошибка при постинге</td>
 	<td>Kusaba X 0.9</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://boards.haruhiism.net/abe/wakaba.html" target="_blank">haruhiism.net</td>
+	<td>3909</td>
+	<td>При постинге с главной загружаются левые посты</td>
+	<td>Wakaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
@@ -260,6 +274,13 @@
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://mechachan.com/hei/" target="_blank">mechachan.com</td>
+	<td>2604</td>
+	<td>Ошибка при постинге</td>
+	<td>Kusaba x 0.9</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://klinchan.net/" target="_blank">klinchan.net</td>
 	<td>2272</td>
 	<td>Не удаляются посты.</td>
@@ -295,6 +316,13 @@
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://py-chat.so/board/b/" target="_blank">py-chat.so</td>
+	<td>916 </td>
+	<td>Ошибка при постинге</td>
+	<td>Kusaba</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="https://4ch.kz/b/" target="_blank">4ch.kz</td>
 	<td>753</td>
 	<td>Не детектируется Kusaba</td>
@@ -308,12 +336,41 @@
 	<td>Tinyboard</td>
 </tr>
 <tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="https://cryptochan.org/b/" target="_blank">cryptochan.org</td>
+	<td>303</td>
+	<td>Ошибка при постинге</td>
+	<td>Модиф. Kusaba</td>
+</tr>
+<tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="https://touhouchan.org/hs/" target="_blank">touhouchan.org</td>
 	<td>179</td>
 	<td></td>
 	<td>Модиф. Wakaba</td>
 </tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://2chik.ru/b/" target="_blank">2chik.ru</td>
+	<td>171</td>
+	<td>Ошибка при постинге</td>
+	<td>Kusaba x 0.9.3</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://2ch.yzi.me/b/" target="_blank">2ch.yzi.me</td>
+	<td>161</td>
+	<td>Встроенный куклоскрипт. Ошибка при постинге</td>
+	<td>Wakaba + куклоскрипт</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://aib.katab.asia/x/" target="_blank">aib.katab.asia</td>
+	<td>151</td>
+	<td>Ошибка при постинге</td>
+	<td>Kusaba x 0.9.3</td>
+</tr>
+
 </tbody>
 </table>
 
