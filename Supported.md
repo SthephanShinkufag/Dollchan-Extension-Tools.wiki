@@ -56,10 +56,10 @@
 	<td>TinyIB</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://board.everypony.ru/pony/" target="_blank">everypony.ru</td>
 	<td>248449</td>
-	<td></td>
+	<td>Ошибка при постинге</td>
 	<td>Kusaba</td>
 </tr>
 <tr>
