@@ -224,7 +224,7 @@
 	<td>Модиф. Kusaba</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn2.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://volgach.ru/b/" target="_blank">volgach.ru</td>
 	<td>4162</td>
 	<td>Ошибка при постинге</td>
