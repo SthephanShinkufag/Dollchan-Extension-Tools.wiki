@@ -1,5 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+[2014.7.10](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/53eca9c41980524cc5a701bb120a6ab2debdc36a/Dollchan_Extension_Tools.user.js)
+
 >
 * Теперь возле поля `Файл` формы ответа будет отображаться уменьшенное превью выбранной картинки.
 * Добавлена опция `Общее` > `Включать скрипт только на этом сайте`. Отключает скрипт на всех сайтах, кроме текущего.
