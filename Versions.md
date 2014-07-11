@@ -1,5 +1,8 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+>
+* Убрано поле `Файл` из формы ответа. Загрузка картинки происходит по клику на поле слева от текстового поля (надпись `Нет файла`). Поддерживаются борды с несколькими картинками в посте - `krautchan.net`, `dobrochan.com`, `2--ch.ru`. Новые иконки для кнопок удаления и встраивания в картинки.
+
 [2014.7.10](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/53eca9c41980524cc5a701bb120a6ab2debdc36a/Dollchan_Extension_Tools.user.js)
 
 >
