@@ -75,7 +75,7 @@
 5. Нажмите кнопку `Save`.
 <hr>
 
-<h3 id="Maxton">Maxton</h3>
+<h3 id="Maxthon">Maxthon</h3>
 
 **Установка**:
 
