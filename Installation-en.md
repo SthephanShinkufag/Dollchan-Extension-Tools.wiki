@@ -17,11 +17,11 @@
 
 **Installation**:
 
-Method 1:
+**Method 1**:
 
 Just install [script as extension](https://chrome.google.com/webstore/detail/dollchan-extension-tools/ipnoalfffblkaodfmipjjgkfbgcfadad).
 
-Method 2:
+**Method 2**:
 
 1. Create new `Chrome` directory at your local disc.
 
@@ -40,13 +40,13 @@ Method 2:
 
 **Installation**:
 
-Method 1:
+**Method 1**:
 
 1. Install [Violentmonkey](https://addons.opera.com/en/extensions/details/violent-monkey/) extension.
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
-Method 2:
+**Method 2**:
 
 1. Save the script file into your hard disk.
 
