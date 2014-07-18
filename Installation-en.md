@@ -2,7 +2,7 @@
 
 ## Supported browsers
 
-### ![Firefox](http://www.freedollchan.org/_/rsrc/1292779097376/scripts/Firefox_icn.png?height=17&width=17) Mozilla Firefox
+### Mozilla Firefox
 
 **Requirements**: version 8 and higher.
 
@@ -13,14 +13,14 @@
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
 
-### ![Chrome](http://www.freedollchan.org/_/rsrc/1292779097369/scripts/Chrome_icn%20-%20%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.png?height=17&width=17) Google Chrome
+### Google Chrome
 
 **Installation**:
 
 Just install [script as extension](https://chrome.google.com/webstore/detail/dollchan-extension-tools/ipnoalfffblkaodfmipjjgkfbgcfadad).
 <hr>
 
-### ![Opera](http://www.freedollchan.org/_/rsrc/1292779097377/scripts/Opera_icn.png?height=17&width=17) Opera
+### Opera
 
 **Requirements**: version 11.6 and higher.
 
@@ -47,7 +47,7 @@ Method 2:
 6. Paste `opera:config#UserPrefs|UserJavaScriptonHTTPS` into the address bar, enable `User JavaScript on HTTPS` and save your settings.
 <hr>
 
-### ![Safari](http://rghost.net/38718425/image.png) Safari
+### Safari
 
 **Installation**:
 
@@ -60,3 +60,10 @@ Method 2:
 4. Copy the script file contents into the text field. If necessary, replace the previous contents.
 
 5. Click `Save`.
+
+### Maxthon
+<hr>
+
+1. Install [Violentmonkey](http://extension.maxthon.com/detail/index.php?view_id=1680&category_id=#) extension.
+
+2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
