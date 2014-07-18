@@ -17,11 +17,11 @@
 
 **Установка**: 
 
-Способ 1:
+**Способ 1**:
 
 Установите [скрипт в виде расширения](https://chrome.google.com/webstore/detail/dollchan-extension-tools/ipnoalfffblkaodfmipjjgkfbgcfadad).
 
-Способ 2:
+**Способ 2**:
 
 1. Создайте папку `Chrome`.
 
@@ -39,13 +39,13 @@
 
 **Требования**: версия 11.60 и выше.
 
-Способ 1:
+**Способ 1**:
 
 1. Установите расширение [Violentmonkey](https://addons.opera.com/ru/extensions/details/violent-monkey/).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
-Способ 2 (для версий с 11.60 по 12.17):
+**Способ 2** (для версий с 11.60 по 12.17):
 
 1. Сохраните файл скрипта на жесткий диск.
 
