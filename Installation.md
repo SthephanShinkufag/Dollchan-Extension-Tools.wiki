@@ -37,17 +37,15 @@
 
 **Установка**:
 
-Способ 1:
+**Требования**: версия 11.6 и выше.
 
-Требования: версия 12 и выше.
+Способ 1:
 
 1. Установите расширение [Violentmonkey](https://addons.opera.com/ru/extensions/details/violent-monkey/).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
 Способ 2:
-
-Требования: версия 11.6 и выше.
 
 1. Сохраните файл скрипта на жесткий диск.
 
