@@ -17,7 +17,21 @@
 
 **Installation**:
 
+Method 1:
+
 Just install [script as extension](https://chrome.google.com/webstore/detail/dollchan-extension-tools/ipnoalfffblkaodfmipjjgkfbgcfadad).
+
+Method 2:
+
+1. Create new `Chrome` directory at your local disc.
+
+2. Save [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) file (with extension `.user.js`) into that directory.
+
+3.  Save [manifest.json](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/manifest.json), [16.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/16.png), [32.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/32.png), [48.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/48.png), [128.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/128.png) files into that directory.
+
+4. Go to extensions page by typing `chrome://extensions/` in address bar of your browser.
+
+5. Set `Developer's mode` checkbox, press `Load unpacked extension` button, set path to your directory and apply.
 <hr>
 
 ### Opera
