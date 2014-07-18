@@ -35,17 +35,19 @@
 
 <h3 id="Opera"><img alt="Opera" src="http://www.freedollchan.org/_/rsrc/1292779097377/scripts/Opera_icn.png?height=17&width=17"></img> Opera</h3>
 
-**Требования**: версия 11.6 и выше.
-
 **Установка**:
 
 Способ 1:
+
+Требования: версия 12 и выше.
 
 1. Установите расширение [Violentmonkey](https://addons.opera.com/ru/extensions/details/violent-monkey/).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
 Способ 2:
+
+Требования: версия 11.6 и выше.
 
 1. Сохраните файл скрипта на жесткий диск.
 
