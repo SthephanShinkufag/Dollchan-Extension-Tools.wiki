@@ -1,5 +1,13 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+>
+* Сброс подсвечивания синим цветом новых постов теперь доступен по клику (помимо нажатия клавиши `Esc`).
+* Исправлено отправление постов на `2ch.hk`.
+* Исправлен аякс на `dobrochan.com`. Детектируются удаленные и добавленные модератором посты.
+* Исправлена работа в некоторых браузерах (Opera Presto, Maxton)
+* Скрипт переписан для поддержки асинхронных конфигов.
+* Новая опция `Общее` > `Область превью картинок вместо кнопки "Файл"`. Превью файла теперь поддерживает перетягивание (drag-n-drop).
+
 [2014.7.11](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1ff57463b2f7460a8c507d9f1d406db8838858f4/Dollchan_Extension_Tools.user.js)
 
 >
