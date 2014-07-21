@@ -1,6 +1,6 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
-[2014.7.21](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4b94c3dba49ed972796464aa65704abbed80c61d/Dollchan_Extension_Tools.user.js)
+[2014.7.21](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/f8f3a8cb24dd868650951a07d3d1efeba65c938f/Dollchan_Extension_Tools.user.js)
 
 >
 * Новая опция `Общее` > `Область превью картинок вместо кнопки "Файл"`. Превью файла теперь поддерживает перетягивание (drag-n-drop).
