@@ -456,7 +456,7 @@ This spell allows you to replace thread's html code matched by [regex](http://en
 
 * `#rep(/fag/ig,friend)` &mdash; simple word replacing.
 * `#rep(/chrome/ig,pseudo-browser)`.
-* `#rep(/\?(123\?)/g,(321\))` &mdash; replaces `(123)` to `(321)`. Please note that `)` is escaped with `\)`.
+* `#rep(/\(123\)/g,(321\))` &mdash; replaces `(123)` to `(321)`. Please note that `)` is escaped with `\)`.
 * `#rep(/http:\/\/2ch.hk[^<> ]*/ig,)` &mdash; removes links to 2ch.hk.
 * `#rep(/-red-(.*?)-red-/ig,<font color="red"></font>)` &mdash; allows you to write in red color.
 * `#rep[b](/([^a-z])(fuck|[hd]erp|[hd]urr|faggot|gay)([^a-z])/ig,$1 I suck cocks! $3)`.
