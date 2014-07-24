@@ -13,7 +13,7 @@
 >
 * [Firefox Nightly](https://arantius.com/misc/gm-nightly/)
 * [Firefox 29 и выше](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/)
-* [Более старые версии](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)
+* [Firefox 28 и ниже](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
