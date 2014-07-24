@@ -10,9 +10,9 @@
 
 1. Установите расширение Greasemonkey для:
 >
-[Firefox Nightly](https://arantius.com/misc/gm-nightly/)<br>
 [Firefox 29 и выше](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/)<br>
-[Firefox 28 и ниже](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)
+[Firefox 28 и ниже](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)<br>
+[Firefox Nightly](https://arantius.com/misc/gm-nightly/)
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
