@@ -8,7 +8,12 @@
 
 **Установка**:
 
-1. Установите расширение [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/). **Для альфа-версий (Firefox Nightly)**: установите разрабатываемую версию [Greasemonkey](https://arantius.com/misc/gm-nightly/).
+1. Установите расширение Greasemonkey для:
+
+>
+* [Firefox Nightly](https://arantius.com/misc/gm-nightly/)
+* [Firefox 29 и новее](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/)
+* [Firefox 28 и старше](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
