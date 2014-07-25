@@ -56,7 +56,7 @@
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
-**Method 2**:
+**Method 2** (for 11.6-12.17 versions):
 
 1. Save the script file into your hard disk.
 
