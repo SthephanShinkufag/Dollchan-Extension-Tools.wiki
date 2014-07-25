@@ -1,5 +1,12 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+[2014.7.21](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7f61353bd6d73875b4192d3ff4c8c3fa8922fad2/Dollchan_Extension_Tools.user.js)
+
+>
+* Для расширения в `Chrome` доступно `chrome.storage API` &mdash; глобальное хранилище, доступное на любой борде. Все существующие настройки пользователя сохраняются, и импортируются из `localStorage`. Для этого необходимо посетить все ранее посещенные борды с нужными вам в дальнейшем настройками.
+* В `Избранном` заголовки досок теперь представлены в виде ссылок на соответствующую нулевую страницу. Для преобразования посетите нужные вам доски, и добавьте там любой тред в `Избранное`.
+* Исправлена работа в `Firefox 29-30` + `Greasemonkey 2.0`. Изменен [способ установки](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/installation) для более старых версий `Firefox`: 
+
 [2014.7.21](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/f8f3a8cb24dd868650951a07d3d1efeba65c938f/Dollchan_Extension_Tools.user.js)
 
 >
