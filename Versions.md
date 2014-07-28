@@ -1,5 +1,10 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+>
+* Исправлена работа на досках без тредов.
+* Исправлено скрытие постов в `Chrome`.
+* Исправлена работа асинхронных спеллов.
+
 [2014.7.25](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7f61353bd6d73875b4192d3ff4c8c3fa8922fad2/Dollchan_Extension_Tools.user.js)
 
 >
