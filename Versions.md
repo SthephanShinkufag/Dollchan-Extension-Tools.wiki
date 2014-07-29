@@ -1,7 +1,6 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
-* 
 * Исправлена работа на досках без тредов.
 * В `Chrome` исправлена работа на `4chan.org` и скрытие постов.
 * Исправлена работа асинхронных спеллов.
