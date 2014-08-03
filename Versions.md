@@ -1,6 +1,6 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
-[2014.8.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/a69724eac93a98f2f25865685735625e38889429/Dollchan_Extension_Tools.user.js)
+[2014.8.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/8b6e634d39b28ce662b5040fcea656bd12832c4d/Dollchan_Extension_Tools.user.js)
 
 >
 * Поддержка нового движка на `2ch.hk`.
