@@ -1,5 +1,14 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+>
+* Новая кнопка на панели скрипта &mdash; `Видео-ссылки`. Вызывает обобщенный список ссылок на Youtube и Vimeo, содержащихся на странице, а также плейер к ним. Можно смотреть видео/стримы и одновременно скроллить тред.
+
+[2014.8.26](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/218241d516e30038b0af6937de39754142a871e3/Dollchan_Extension_Tools.user.js)
+
+>
+* Добавлена опция `Картинки` > `Минимальный размер изображения (px)`
+* Добавлена опция `Картинки` > `Чувствительность зума изображений [1-100]`
+
 [2014.8.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/8b6e634d39b28ce662b5040fcea656bd12832c4d/Dollchan_Extension_Tools.user.js)
 
 >
