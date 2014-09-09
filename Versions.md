@@ -1,7 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
-* Новая кнопка на панели скрипта &mdash; `Видео-ссылки`. Вызывает обобщенный список ссылок на Youtube и Vimeo, содержащихся на странице, а также плейер к ним. Можно смотреть видео/стримы и одновременно скроллить тред.
+* Новая кнопка на панели скрипта &mdash; `Видео-ссылки`. Вызывает закрепленный возле панели список ссылок на Youtube и Vimeo, содержащихся на странице, а также плейер к ним. Можно смотреть видео/стримы и одновременно скроллить тред.
 
 [2014.8.26](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/218241d516e30038b0af6937de39754142a871e3/Dollchan_Extension_Tools.user.js)
 
