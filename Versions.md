@@ -1,6 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
+* Исправлена работа на `syn-ch.ru`, `8chan.co`, `2chru.net`, `4chan.org`, `2ch.hk`.
 * Поддержка плейлистов `&list=ID` в адресе youtube-ссылок.
 
 [2014.9.22](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/8c7961cf0da51f1702dbded6ce4edce08c3ea80f/Dollchan_Extension_Tools.user.js)
