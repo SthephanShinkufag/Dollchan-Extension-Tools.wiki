@@ -1,7 +1,11 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+[2014.9.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e281435bc065628c2b80f353ddfb7f69756c9766/Dollchan_Extension_Tools.user.js)
+
 >
-* Исправлена работа на `syn-ch.ru`, `8chan.co`, `2chru.net`, `4chan.org`, `2ch.hk`.
+* Нажатие на номер поста при наличии формы быстрого ответа на доске перемещает ее к этому посту.
+* Хоткей `R` теперь всегда вызывает быстрый ответ.
+* Исправлена работа на `syn-ch.ru`, `8chan.co`, `2chru.net`, `4chan.org`, `2ch.hk` и кусаба-досках.
 * Поддержка плейлистов `&list=ID` в адресе youtube-ссылок.
 
 [2014.9.22](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/8c7961cf0da51f1702dbded6ce4edce08c3ea80f/Dollchan_Extension_Tools.user.js)
