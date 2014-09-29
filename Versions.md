@@ -1,6 +1,6 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
-[2014.9.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e281435bc065628c2b80f353ddfb7f69756c9766/Dollchan_Extension_Tools.user.js)
+[2014.9.30](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/05d02e52580e143ac32e786b7964977bf4ecd273/Dollchan_Extension_Tools.user.js)
 
 >
 * Нажатие на номер поста при наличии формы быстрого ответа на доске перемещает ее к этому посту.
