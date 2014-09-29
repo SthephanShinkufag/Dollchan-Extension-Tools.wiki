@@ -16,168 +16,154 @@
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://2ch.hk/b/" target="_blank">2ch.hk</td>
-	<td>70591475</td>
+	<td>76526158</td>
 	<td></td>
-	<td>Модиф. Wakaba 3.0.8</td>
+	<td>Свой</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://iichan.hk/b/" target="_blank">iichan.hk</td>
-	<td>3193804</td>
+	<td>3272823</td>
 	<td></td>
 	<td>Wakaba 3.0.7</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://dobrochan.com/b/" target="_blank">dobrochan.com</td>
-	<td>3065621</td>
+	<td>3261543</td>
 	<td></td>
-	<td>Hanabira</td>
+	<td>Hanabira (Orphereus)</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://syn-ch.ru/b/" target="_blank">syn-ch.ru</td>
-	<td>1321639</td>
-	<td>Ошибки Tinyboard</td>
-	<td>Tinyboard</td>
+	<td>1528571</td>
+	<td></td>
+	<td>Модиф. Tinyboard</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://ponyach.ru/b/" target="_blank">ponyach.ru</td>
-	<td>853650</td>
-	<td>Проблемы с рекапчей</td>
-	<td>Kusaba + Куклоскрипт</td>
+	<td>995123</td>
+	<td></td>
+	<td>Модиф. Kusaba + Куклоскрипт</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://2chru.net/b" target="_blank">2chru.net</td>
-	<td>715951</td>
+	<td>806992</td>
 	<td></td>
-	<td>TinyIB</td>
+	<td>Модиф. TinyIB</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://board.everypony.ru/pony/" target="_blank">everypony.ru</td>
-	<td>248449</td>
-	<td>Ошибка при постинге</td>
+	<td>291973</td>
+	<td>Проблема с рекапчей</td>
 	<td>Kusaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://uchan.to/b/" target="_blank">uchan.to</td>
-	<td>248449</td>
+	<td>253423</td>
 	<td></td>
 	<td>Модиф. Wakaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="http://inach.org/b/" target="_blank">inach.org</td>
+	<td>188560</td>
+	<td></td>
+	<td>Wakaba 3.0.9</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://wakachan.org/unyl/" target="_blank">wakachan.org/unyl</td>
-	<td>175072</td>
+	<td>184306</td>
 	<td></td>
 	<td>Wakaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
-	<td><a href="http://inach.org/b/" target="_blank">inach.org</td>
-	<td>158798</td>
-	<td></td>
-	<td>Wakaba 3.0.9</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://chuck.dfwk.ru/df/" target="_blank">chuck.dfwk.ru</td>
-	<td>127521</td>
-	<td>Ошибка при постинге</td>
+	<td>131014</td>
+	<td></td>
 	<td>Kusaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://nowere.net/b/" target="_blank">nowere.net</td>
-	<td>105035</td>
+	<td>108083</td>
 	<td></td>
 	<td>Wakaba 3.0.7</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://410chan.org/b/" target="_blank">410chan.org</td>
-	<td>71923</td>
+	<td>74152</td>
 	<td></td>
 	<td>Модиф. Kusaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://02ch.net/b/" target="_blank">02ch.net</td>
-	<td>62578</td>
+	<td>63320</td>
 	<td></td>
 	<td>Wakaba 3.0.8</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
-	<td><a href="http://0chanru.net/b/" target="_blank">0chanru.net</td>
-	<td>50509</td>
-	<td>Ошибка при постинге</td>
-	<td>Kusaba</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
-	<td><a href="http://www.0-chan.ru/b/" target="_blank">0-chan.ru</td>
-	<td>39967</td>
-	<td>Ошибка при постинге</td>
-	<td>Kusaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
-	<td><a href="http://chaos.fm/b/" target="_blank">chaos.fm</td>
-	<td>20399</td>
+	<td><a href="http://0chanru.net/b/" target="_blank">0chanru.net</td>
+	<td>73828</td>
 	<td></td>
-	<td>Wakaba 3.0.8</td>
+	<td>Kusaba</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="http://n0l.ch/b/" target="_blank">n0l.ch</td>
+	<td>47822</td>
+	<td>Ошибка инициализации</td>
+	<td>Tinyboard</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://belchan.org/b/" target="_blank">belchan.org</td>
-	<td>17351</td>
+	<td>17714</td>
 	<td>Ошибка при удалении поста</td>
 	<td>Kusaba X 0.9.3</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://gaika.ch/b/" target="_blank">gaika.ch</td>
-	<td>15085</td>
+	<td>15614</td>
 	<td></td>
 	<td>Wakaba 3.0.8</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://zadraw.ch/b/" target="_blank">zadraw.ch</td>
-	<td>14856</td>
-	<td>Ошибка при постинге</td>
+	<td>14938</td>
+	<td>Ошибка в форме ответа</td>
 	<td>Kusaba X 0.9</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://omichan.com/b/" target="_blank">omichan.com</td>
-	<td>14201</td>
-	<td>Ошибка при постинге</td>
+	<td>14308</td>
+	<td></td>
 	<td>Kusaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
-	<td><a href="http://n0l.ch/b/" target="_blank">n0l.ch</td>
-	<td>14059</td>
-	<td>Ошибка инициализации</td>
-	<td>Tinyboard</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
 	<td><a href="http://www.deachrysal.is/ch/" target="_blank">deachrysal.is</td>
-	<td>10863 </td>
+	<td>11691</td>
 	<td>Ошибка инициализации</td>
 	<td>Kusaba X 0.9.3</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
 	<td><a href="http://img-board.com/b/" target="_blank">img-board.com</td>
-	<td>10816</td>
+	<td>10820</td>
 	<td>Движок не поддерживается</td>
 	<td>Orphereus 1.3.2.1824</td>
 </tr>
