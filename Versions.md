@@ -3,6 +3,7 @@
 [2014.9.30](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/05d02e52580e143ac32e786b7964977bf4ecd273/Dollchan_Extension_Tools.user.js)
 
 >
+* Исправлен css `Настроек`, `Избранного` и `Скрытого`.
 * Нажатие на номер поста при наличии формы быстрого ответа на доске перемещает ее к этому посту.
 * Хоткей `R` теперь всегда вызывает быстрый ответ.
 * Исправлена работа на `syn-ch.ru`, `8chan.co`, `2chru.net`, `4chan.org`, `2ch.hk` и кусаба-досках.
