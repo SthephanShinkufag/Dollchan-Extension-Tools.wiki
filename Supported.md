@@ -295,6 +295,13 @@
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="http://rollach.ru/b/" target="_blank">rollach.ru</td>
+	<td>560</td>
+	<td></td>
+	<td>kusaba x 0.9.3</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="https://touhouchan.org/hs/" target="_blank">touhouchan.org</td>
 	<td>271</td>
 	<td></td>
