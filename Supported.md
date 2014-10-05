@@ -18,7 +18,7 @@
 	<td><a href="http://2ch.hk/b/" target="_blank">2ch.hk</td>
 	<td>76692844</td>
 	<td></td>
-	<td>Свой</td>
+	<td>Самописный</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
@@ -165,7 +165,7 @@
 	<td><a href="http://img-board.com/b/" target="_blank">img-board.com</td>
 	<td>10820</td>
 	<td>Движок не поддерживается</td>
-	<td>Orphereus 1.3.2.1824</td>
+	<td>Orphereus</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
@@ -256,7 +256,7 @@
 	<td><a href="http://obu4an.com/b/" target="_blank">obu4an.com</td>
 	<td>1573</td>
 	<td>Встроенный древний куклоскрипт</td>
-	<td>Kusaba + куклоскрипт</td>
+	<td>Kusaba + Куклоскрипт</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
@@ -340,7 +340,7 @@
 	<td><a href="http://2ch.yzi.me/b/" target="_blank">2ch.yzi.me</td>
 	<td>187</td>
 	<td>Встроенный куклоскрипт. Ошибка при постинге</td>
-	<td>Wakaba + куклоскрипт</td>
+	<td>Wakaba + Куклоскрипт</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
