@@ -316,7 +316,7 @@
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
-	<td><a href="https://02ch.in/b/" target="_blank"02ch.in</td>
+	<td><a href="https://02ch.in/b/" target="_blank">02ch.in</td>
 	<td>331</td>
 	<td></td>
 	<td>Phutaba</td>
