@@ -169,6 +169,13 @@
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="http://2сн.рф/b/" target="_blank">2сн.рф</td>
+	<td>10688</td>
+	<td></td>
+	<td>Kusaba x 0.9.3</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://2--ch.ru/b/0.memhtml" target="_blank">2--ch.ru</td>
 	<td>9772</td>
 	<td></td>
@@ -259,10 +266,10 @@
 	<td>Kusaba x 0.9.3</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://reptila.ch/b/" target="_blank">reptila.ch</td>
-	<td>1214</td>
-	<td>Ошибка при инициализации</td>
+	<td>1222</td>
+	<td></td>
 	<td>TinyIB</td>
 </tr>
 <tr>
@@ -299,6 +306,20 @@
 	<td>560</td>
 	<td></td>
 	<td>kusaba x 0.9.3</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="http://9ch.ru/b/" target="_blank">9ch.ru</td>
+	<td>361</td>
+	<td>Движок не поддерживается</td>
+	<td>Самописный</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="https://02ch.in/b/" target="_blank"02ch.in</td>
+	<td>331</td>
+	<td></td>
+	<td>Phutaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
@@ -372,53 +393,25 @@
 	<td>GazouBBS (модиф. Futaba)</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
-	<td><a href="http://boards.420chan.org/b/" target="_blank">420chan.org</td>
-	<td></td>
-	<td>Антиспам-защита. Не отправляются посты</td>
-	<td>Taimaba (модиф. Wakaba)</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://4chon.net/new/" target="_blank">4chon.net</td>
 	<td></td>
-	<td>Проблемы tinyboard</td>
-	<td>Tinyboard v0.9.6-dev-22</td>
+	<td></td>
+	<td>Tinyboard</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
-	<td><a href="http://www.nido.org/b/" target="_blank">nido.org</td>
+	<td><a href="http://mlpg.co/co" target="_blank">mlpg.co</td>
 	<td></td>
 	<td></td>
-	<td>модиф. Kusaba</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
-	<td><a href="http://7chan.org/b/" target="_blank">7chan.org</td>
-	<td></td>
-	<td>Не отправляются посты. Не отображается textarea</td>
-	<td>Модиф. Kusaba X 0.9</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
-	<td><a href="http://mlpg.co/q" target="_blank">mlpg.co</td>
-	<td></td>
-	<td>Проблемы tinyboard</td>
-	<td>Tinyboard v0.9.6-dev-22</td>
+	<td>Tinyboard</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://ernstchan.com/b" target="_blank">ernstchan.com</td>
 	<td></td>
 	<td></td>
-	<td>Phutaba (модиф. Wakaba)</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
-	<td><a href="http://voile.gensokyo.org/" target="_blank">gensokyo.org</td>
-	<td></td>
-	<td></td>
-	<td>Wakaba 3.0.7</td>
+	<td>Phutaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
