@@ -1,6 +1,6 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
-[2014.10.9](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3ea00e29ff62bab84fb35f3acae2ad2d0ebd1d8f/Dollchan_Extension_Tools.user.js)
+[2014.10.11](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/9df760098b52491a042af4019dd09768884cc310/Dollchan_Extension_Tools.user.js)
 
 >
 * Улучшено раскрытие спойлеров.
