@@ -4,7 +4,7 @@
 
 ### Mozilla Firefox
 
-**Requirements**: version 8 and higher.
+**Requirements**: version 17 and higher.
 
 **Installation**:
 
