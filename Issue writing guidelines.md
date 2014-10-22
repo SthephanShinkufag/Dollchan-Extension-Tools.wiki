@@ -1,15 +1,16 @@
-## Прежде чем отправить обращение
+## Руководство по написанию обращений
 
-Определите тип обращения и пометьте его соответствующим [тэгом](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/How-to-use-tags-correctly):
-* **Bug / Баг** &mdash; сообщения об ошибке в работе скрипта;
-* **Enhancement / Улучшение** &mdash; пожелания к улучшению;
-* **Support / Поддержка** &mdash; вопросы по поддержке или пожелание к изменению существуюшего функционала.
+1. Откройте [форму для заполнения](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new).
+2. Определите тип обращения и пометьте его соответствующим [тэгом](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/How-to-use-tags-correctly):
+    * **Bug / Баг** &mdash; сообщения об ошибке в работе скрипта;
+    * **Enhancement / Улучшение** &mdash; пожелания к улучшению;
+    * **Support / Поддержка** &mdash; вопросы по поддержке или пожелание к изменению существуюшего функционала.
 
 В случае, если вы хотите сообщить об ошибке:
 
 1. Убедитесь, что Вы используете последнюю версию скрипта.
 2. Убедитесь, что обращения, подобного вашему не существует в [списке уже известных обращений](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues?direction=desc&sort=created&state=open).
-3. Откройте [форму для заполнения](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new), и укажите:
+3. Укажите в своем сообщении:
     * браузер и его версию;
     * используемую версию скрипта;
     * имиджборд, на котором встретилась ошибка
