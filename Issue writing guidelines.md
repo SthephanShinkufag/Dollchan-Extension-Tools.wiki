@@ -1,8 +1,8 @@
-## Руководство по написанию обращений
+# Руководство по написанию обращений
 
 1. Откройте [форму для заполнения](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new).
 2. Убедитесь, что обращения, подобного вашему не существует в [списке уже известных обращений](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues?direction=desc&sort=created&state=open).
-3. Определите тип обращения и пометьте его соответствующим [тэгом](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/How-to-use-tags-correctly):
+3. Определите тип обращения и пометьте его соответствующим [тэгом](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/How-to-use-issue-tags):
     * **Bug / Баг** &mdash; сообщения об ошибке в работе скрипта;
     * **Enhancement / Улучшение** &mdash; пожелания к улучшению;
     * **Support / Поддержка** &mdash; вопросы по поддержке или пожелание к изменению существуюшего функционала.
