@@ -13,7 +13,7 @@
 
 Текущее обсуждение скрипта доступно на [iichan.hk](http://iichan.hk/b/res/3266508.html).
 
-Сообщения об ошибках в работе и прочие пожелания желательно оставлять в [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Пожалуйста! Прежде чем сообщать об ошибках, прочитайте [данное руководство](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Issue-writing-guidelines)!
+Сообщения об ошибках в работе и прочие пожелания желательно оставлять в [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Пожалуйста! Прежде чем написать обращение, прочитайте [Руководство по написанию обращений](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Issue-writing-guidelines) и и определитесь с его [типом](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/How-to-use-tags-correctly).
 
 По различным вопросам, пишите на почтовый ящик: [sthephan.shi@gmail.com](mailto:sthephan.shi@gmail.com). 
 
