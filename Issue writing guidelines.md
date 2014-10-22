@@ -1,4 +1,4 @@
-# Руководство по написанию обращений
+## Руководство по написанию обращений
 
 1. Откройте [форму для заполнения](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new).
 2. Убедитесь, что обращения, подобного вашему не существует в [списке уже известных обращений](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues?direction=desc&sort=created&state=open).
