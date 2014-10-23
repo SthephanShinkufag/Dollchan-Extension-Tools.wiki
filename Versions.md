@@ -1,5 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+[2014.10.23](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7628b02fa5a3441d18bd9c3f507c4f8057dfe85e/Dollchan_Extension_Tools.user.js)
+
 >
 * Новая опция: `Форма` > `Скрыть [x] имя`. Скрывает поле "Имя" в форме ответа.
 * Новая опция: `Ссылки` > `[x] Вставлять >>ссылку при ответе на оп-пост на доске`.
