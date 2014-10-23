@@ -2,12 +2,12 @@
 
 1. Откройте [форму для заполнения](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new).
 2. Убедитесь, что обращения, подобного вашему не существует в [списке уже известных обращений](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues?direction=desc&sort=created&state=open).
-3. Определите тип обращения и пометьте его соответствующим [тэгом](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/How-to-use-issue-tags):
-    * **Bug / Баг** &mdash; сообщения об ошибке в работе скрипта;
-    * **Enhancement / Улучшение** &mdash; пожелания к улучшению;
-    * **Support / Поддержка** &mdash; вопросы по поддержке или пожелания к изменению существуюшего функционала.
+3. Определите тип обращения и укажите его после названием задачи в формате:
+    * **#Баг &mdash; сообщения об ошибке в работе скрипта (Например, "Не работает кнопка скрытия #Баг";
+    * **#Улучшение** &mdash; пожелания к улучшению;
+    * **#Поддержка** &mdash; вопросы по поддержке или пожелания к изменению существуюшего функционала.
 
-В случае, если вы хотите сообщить об ошибке:
+В случае, если вы хотите сообщить о баге:
 
 1. Убедитесь, что Вы используете самую [последнюю версию скрипта](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 2. Укажите в своем сообщении:
