@@ -42,7 +42,8 @@
 Примеры для конкретных имиджбордов:
 
 * `0chan.hk` &mdash; `w+yyyy+m+dd+hh+ii+ss`
-* `iichan.hk`, `2ch.hk` &mdash; `w+dd+m+yyyy+hh+ii+ss`
+* `iichan.hk` &mdash; `w+dd+m+yyyy+hh+ii+ss`
+* `2ch.hk` &mdash; `dd+nn+yy+w+hh+ii+ss`
 * `dobrochan.ru` &mdash; `dd+m+?+?+?+?+?+yyyy++w++hh+ii-?s?s?`
 * `410chan.org` &mdash; `dd+nn+yyyy++w++hh+ii+ss`
 * `4chan.org` &mdash; `nn+dd+yy+w+hh+ii-?s?s?`
