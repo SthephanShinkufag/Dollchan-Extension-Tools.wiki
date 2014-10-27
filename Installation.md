@@ -92,3 +92,12 @@
 1. Установите расширение [Violentmonkey](http://extension.maxthon.com/detail/index.php?view_id=1680&category_id=#).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+
+
+<h3 id="Pale Moon">Pale Moon</h3>
+
+**Установка**:
+
+1. Установите расширение [Greasemonkey v1.15](https://addons.mozilla.org/firefox/downloads/file/243212/greasemonkey-1.15-fx.xpi).
+
+2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
