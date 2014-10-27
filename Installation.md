@@ -92,7 +92,7 @@
 1. Установите расширение [Violentmonkey](http://extension.maxthon.com/detail/index.php?view_id=1680&category_id=#).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
-
+<hr>
 
 <h3 id="Pale Moon">Pale Moon</h3>
 
