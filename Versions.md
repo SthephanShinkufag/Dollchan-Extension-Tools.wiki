@@ -1,6 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
+* Запоминается положение скролла в треде при перезагрузке страницы.
 * Рядом с youtube-плеером добавлена кнопка увеличения/уменьшения его размеров.
 
 [2014.10.23](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7628b02fa5a3441d18bd9c3f507c4f8057dfe85e/Dollchan_Extension_Tools.user.js)
