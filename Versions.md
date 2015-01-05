@@ -1,9 +1,10 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
+* Исправлена мультизагрузка файлов на `ponya.ch`.
 * `4chan.org`: поддержка Google-капчи.
 * `2ch.hk`: исправлена загрузка картинок, поддержка Google-капчи.
-* Инициирована поддержка `archivach.org`.
+* Инициирована поддержка `archivach.org`, `hii.pm`, `dobrochan.ru`.
 * Запоминается положение скролла в треде при перезагрузке страницы.
 * Рядом с youtube-плеером добавлена кнопка увеличения/уменьшения его размеров.
 
