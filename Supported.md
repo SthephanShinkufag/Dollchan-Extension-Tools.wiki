@@ -113,6 +113,13 @@
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://0-chan.ru/b/" target="_blank">0-chan.ru</td>
+	<td>43805</td>
+	<td>Ошибка постинга</td>
+	<td>модиф Kusaba</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://belchan.org/b/" target="_blank">belchan.org</td>
 	<td>17362</td>
 	<td>Ошибка при удалении поста, ошибка встроенного youtube</td>
@@ -259,6 +266,13 @@
 	<td>TinyIB</td>
 </tr>
 <tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://board.d3w.org/b/" target="_blank">board.d3w.org</td>
+	<td>1235</td>
+	<td>Ошибка постинга</td>
+	<td>Tinyboard</td>
+</tr>
+<tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
 	<td><a href="http://9ch.ru/b/" target="_blank">9ch.ru</td>
 	<td>1105</td>
@@ -287,6 +301,13 @@
 	<td>Phutaba</td>
 </tr>
 <tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://30ch.ru/b/" target="_blank">30ch.ru</td>
+	<td>516</td>
+	<td>Не раскрываются картинки в оп-постах</td>
+	<td>Tinyboard</td>
+</tr>
+<tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="https://touhouchan.org/hs/" target="_blank">touhouchan.org</td>
 	<td>324</td>
@@ -306,6 +327,20 @@
 	<td>188</td>
 	<td></td>
 	<td>Kusaba x 0.9.3</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="http://www.shepel.site90.com/forum/b/" target="_blank">shepel.site90.com</td>
+	<td>63</td>
+	<td></td>
+	<td>Kusaba x 0.9.3</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://23ch.ru/b/" target="_blank">23ch.ru</td>
+	<td>17</td>
+	<td></td>
+	<td>Модиф. Tinyboard</td>
 </tr>
 
 </tbody>
