@@ -18,14 +18,14 @@
 	<td><a href="http://2ch.hk/b/" target="_blank">2ch.hk</td>
 	<td>83578594</td>
 	<td></td>
-	<td>Самописный</td>
+	<td>Самописный (Makaba)</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://dobrochan.org/b/" target="_blank">dobrochan.org</td>
 	<td>3471047</td>
 	<td></td>
-	<td>Hanabira (Orphereus)</td>
+	<td>Самописный (Hanabira)</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
@@ -35,10 +35,10 @@
 	<td>Wakaba 3.0.7</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://syn-ch.ru/b/" target="_blank">syn-ch.ru</td>
 	<td>1659612</td>
-	<td>Ошибка встроенного youtube</td>
+	<td></td>
 	<td>Модиф. Tinyboard</td>
 </tr>
 <tr>
@@ -91,10 +91,10 @@
 	<td>Wakaba 3.0.7</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://n0l.ch/b/" target="_blank">n0l.ch</td>
 	<td>88000</td>
-	<td>Ошибка инициализации, ошибка встроенного youtube</td>
+	<td></td>
 	<td>Tinyboard</td>
 </tr>
 <tr>
@@ -116,13 +116,13 @@
 	<td><a href="http://0-chan.ru/b/" target="_blank">0-chan.ru</td>
 	<td>43805</td>
 	<td>Ошибка постинга</td>
-	<td>модиф Kusaba</td>
+	<td>Модиф. Kusaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://belchan.org/b/" target="_blank">belchan.org</td>
 	<td>17362</td>
-	<td>Ошибка при удалении поста, ошибка встроенного youtube</td>
+	<td>Ошибка при удалении поста</td>
 	<td>Kusaba X 0.9.3</td>
 </tr>
 <tr>
@@ -179,13 +179,13 @@
 	<td><a href="http://sibirchan.ru/b/" target="_blank">sibirchan.ru</td>
 	<td>9667</td>
 	<td>Движок не поддерживается</td>
-	<td>модиф. Kusaba</td>
+	<td>Модиф. Kusaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://xynta.ch/b/" target="_blank">xynta.ch</td>
 	<td>9453</td>
-	<td>Ошибка при раскрытии картинок</td>
+	<td>Ошибка при раскрытии картинок, не детектируется youtube</td>
 	<td>Kusaba X 0.9.3</td>
 </tr>
 <tr>
@@ -234,7 +234,7 @@
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://10ch.ru/b/" target="_blank">10ch.ru</td>
 	<td>2363</td>
-	<td></td>
+	<td>Не определяет youtube</td>
 	<td>Kusaba x 0.9.3</td>
 </tr>
 <tr>
@@ -284,7 +284,7 @@
 	<td><a href="http://rollach.ru/b/" target="_blank">rollach.ru</td>
 	<td>986</td>
 	<td></td>
-	<td>kusaba x 0.9.3</td>
+	<td>Kusaba x 0.9.3</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
@@ -308,10 +308,10 @@
 	<td>Tinyboard</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="https://touhouchan.org/hs/" target="_blank">touhouchan.org</td>
 	<td>324</td>
-	<td></td>
+	<td>Ошибка youtube</td>
 	<td>Модиф. Wakaba</td>
 </tr>
 <tr>
