@@ -1,5 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+[2015.1.18](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e5736eb60f8adfa60b81baddcab567fc736614eb/Dollchan_Extension_Tools.user.js)
+
 >
 * Исправлено звуковое оповещение о новых постах.
 * Новая опция `Посты` > `Обратный счетчик секунд до обновления`.
