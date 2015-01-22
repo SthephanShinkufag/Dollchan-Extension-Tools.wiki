@@ -1,6 +1,7 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
 >
+* Исправлен антивайп-детектор.
 * Исправлено раскрытие тредов.
 * Уменьшено потребление памяти скриптом.
 * на `dobrochan.ru` справлен постинг.
