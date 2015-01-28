@@ -1,6 +1,6 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
-[2015.2.18](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/84a0b255afe1c44e8084656843454a3ce5934a9a/Dollchan_Extension_Tools.user.js)
+[2015.1.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/84a0b255afe1c44e8084656843454a3ce5934a9a/Dollchan_Extension_Tools.user.js)
 
 >
 * На `8ch.net` исправлено раскрытие картинок в посте.
