@@ -1,5 +1,9 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+>
+* Улучшено отображение производительности во вкладке `Инфо`.
+* Запоминается положение скролла в треде при перезагрузке страницы.
+
 [2015.1.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/84a0b255afe1c44e8084656843454a3ce5934a9a/Dollchan_Extension_Tools.user.js)
 
 >
@@ -30,7 +34,6 @@
 * На `4chan.org` исправлена поддержка Google-капчи, разворот картинок.
 * На `2ch.hk` исправлена поддержка Google-капчи, загрузка картинок, отображение ошибок.
 * Инициирована поддержка `archivach.org`, исправлены `hii.pm` и `dobrochan.ru`.
-* Запоминается положение скролла в треде при перезагрузке страницы (!временно отключено!).
 * Рядом с youtube-плеером добавлена кнопка увеличения/уменьшения его размеров.
 
 [2014.10.23](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7628b02fa5a3441d18bd9c3f507c4f8057dfe85e/Dollchan_Extension_Tools.user.js)
