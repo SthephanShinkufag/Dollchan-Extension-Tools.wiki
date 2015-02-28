@@ -3,7 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
 
 >
-* Использование ECMAScript 6. Скрипт будет разрабатываться с поддержкой этого стандарта. Пока ES6 поддерживается только в Firefox 36 и выше. Теперь будут две версии скрипта: [Dollchan-Extension-Tools.es6.user.js](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) &mdash; разрабатываемый скрипт с поддержкой ES6; [Dollchan-Extension-Tools.user.js](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; скомпилированный из первого скрипт для остальных браузеров, не поддерживающих ES6.
+* Использование ECMAScript 6. Скрипт будет разрабатываться с поддержкой этого стандарта. Пока ES6 поддерживается только в Firefox 36 и выше. Теперь будут две версии скрипта: [Dollchan-Extension-Tools.es6.user.js](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; разрабатываемый скрипт с поддержкой ES6; [Dollchan-Extension-Tools.user.js](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) &mdash; скомпилированный из первого скрипт для остальных браузеров, не поддерживающих ES6.
 * Исправлен детектор рарджпегов.
 * Новая опция: `Ссылки` > `Удалять из карты ответов`. Удаляет >>ссылки на скрытые посты в карте ответов.
 * В меню соуса картинки добавлен поиск по Yandex.
