@@ -6,8 +6,6 @@
 
 **Требования**: версия 17 и выше.
 
-**Установка**:
-
 1. Установите расширение Greasemonkey для:
 >
 [Firefox 29 и выше](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/)<br>
@@ -18,8 +16,6 @@
 <hr>
 
 <h3 id="Chrome">Google Chrome</h3>
-
-**Установка**: 
 
 **Способ 1**:
 
@@ -55,8 +51,6 @@
 
 <h3 id="Opera">Opera</h3>
 
-**Установка**:
-
 **Требования**: версия 11.60 и выше.
 
 **Способ 1**:
@@ -82,7 +76,13 @@
 
 <h3 id="Safari">Safari</h3>
 
-**Установка**:
+**Способ 1**:
+
+1. Установите расширение [Tampermonkey](https://safari.tampermonkey.net/tampermonkey.safariextz).
+
+2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+
+**Способ 2**:
 
 1. Установите расширение [NinjaKit](http://ss-o.net/safari/extension/NinjaKit.safariextz).
 
@@ -97,16 +97,12 @@
 
 <h3 id="Maxthon">Maxthon</h3>
 
-**Установка**:
-
 1. Установите расширение [Violentmonkey](http://extension.maxthon.com/detail/index.php?view_id=1680&category_id=#).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
 
 <h3 id="Pale Moon">Pale Moon</h3>
-
-**Установка**:
 
 1. Установите расширение [Greasemonkey v1.15](https://addons.mozilla.org/firefox/downloads/file/243212/greasemonkey-1.15-fx.xpi).
 
