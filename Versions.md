@@ -1,6 +1,10 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
+[Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
+
 >
+* Использование ECMAScript 6. Скрипт будет разрабатываться с поддержкой этого стандарта. На данный момент ES6 поддерживается только в Firefox 36 и выше. Доступны две версии скрипта: [Dollchan-Extension-Tools.es6.user.js](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; разрабатываемый скрипт с поддержкой ES6; [Dollchan-Extension-Tools.user.js](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) &mdash; скомпилированныйиз ES6 в ES5 скрипт для остальных браузеров, не поддерживающих ES6.
+* Исправлен детектор рарджпегов.
 * Новая опция: `Ссылки` > `Удалять из карты ответов`. Удаляет >>ссылки на скрытые посты в карте ответов.
 * В меню соуса картинки добавлен поиск по Yandex.
 * Апдейтер тредов теперь блокируется при отправке постов и стартует заново по окончанию отправки.
