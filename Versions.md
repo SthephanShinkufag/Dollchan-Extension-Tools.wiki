@@ -3,7 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
 
 >
-* New! Отображение прогресса загрузки постов на сервер.
+* New! Отображение прогресса и скорости загрузки постов на сервер.
 * Новая опция `Посты` > `Растягивать посты по ширине экрана`.
 * Исправлена работа в Safari.
 * Использование ECMAScript 6. Скрипт будет разрабатываться с поддержкой этого стандарта. На данный момент ES6 поддерживается только в Firefox 36 и выше. Доступны две версии скрипта: [Dollchan-Extension-Tools.es6.user.js](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; разрабатываемый скрипт с поддержкой ES6; [Dollchan-Extension-Tools.user.js](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) &mdash; скомпилированныйиз ES6 в ES5 скрипт для остальных браузеров, не поддерживающих ES6.
