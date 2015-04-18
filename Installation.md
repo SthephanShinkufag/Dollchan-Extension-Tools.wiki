@@ -35,7 +35,9 @@
 
 3. Сохраните туда файлы [manifest.json](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/manifest.json), [16.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/16.png), [32.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/32.png), [48.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/48.png), [128.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/128.png).
 
-4. Зайдите в браузере на страницу ваших расширений, набрав в адресной строке `chrome://extensions/`. Установите галочку `Режим разработчика`, нажмите кнопку `Загрузить распакованной расширение`, укажите путь к папке, подтвердите.
+4. Зайдите в браузере на страницу ваших расширений, набрав в адресной строке `chrome://extensions/`.
+
+5. Установите галочку `Режим разработчика`, нажмите кнопку `Загрузить распакованной расширение`, укажите путь к папке, подтвердите.
 
 **Если в хроме тормоза при анимации превью / новых постов**
 
@@ -46,7 +48,6 @@
 3. Введите в поиск `#ignore-gpu-blacklist`.
 
 4. Нажмите `Enable/Включить`.
-
 <hr>
 
 <h3 id="Opera">Opera</h3>
@@ -102,7 +103,7 @@
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
 
-<h3 id="Pale Moon">Pale Moon</h3>
+<h3 id="PaleMoon">Pale Moon</h3>
 
 1. Установите расширение [Greasemonkey v1.15](https://addons.mozilla.org/firefox/downloads/file/243212/greasemonkey-1.15-fx.xpi).
 
