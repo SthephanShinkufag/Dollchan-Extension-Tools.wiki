@@ -2,11 +2,9 @@
 
 ## Supported browsers
 
-### Mozilla Firefox
+<h3 id="Firefox">Mozilla Firefox</h3>
 
 **Requirements**: version 17 and higher.
-
-**Installation**:
 
 1. Install Greasemonkey extension for:
 >
@@ -17,9 +15,7 @@
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
 
-### Google Chrome
-
-**Installation**:
+<h3 id="Chrome">Google Chrome</h3>
 
 **Method 1**:
 
@@ -42,13 +38,21 @@
 4. Go to extensions page by typing `chrome://extensions/` in address bar of your browser.
 
 5. Set `Developer's mode` checkbox, press `Load unpacked extension` button, set path to your directory and apply.
+
+**If Сhrome freezes at animation of previews / new posts**
+
+1. Go to `chrome://flags`.
+
+2. Press `ctrl+F`.
+
+3. Enter a search by `#ignore-gpu-blacklist`.
+
+4. Press `Enable` button.
 <hr>
 
-### Opera
+<h3 id="Opera">Opera</h3>
 
 **Requirements**: version 11.6 and higher.
-
-**Installation**:
 
 **Method 1**:
 
@@ -71,9 +75,15 @@
 6. Paste `opera:config#UserPrefs|UserJavaScriptonHTTPS` into the address bar, enable `User JavaScript on HTTPS` and save your settings.
 <hr>
 
-### Safari
+<h3 id="Safari">Safari</h3>
 
-**Installation**:
+**Method 1**:
+
+1. Install [Tampermonkey](https://safari.tampermonkey.net/tampermonkey.safariextz) extension.
+
+2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+
+**Method 2**:
 
 1. Install [NinjaKit](http://ss-o.net/safari/extension/NinjaKit.safariextz) extension.
 
@@ -84,10 +94,17 @@
 4. Copy the script file contents into the text field. If necessary, replace the previous contents.
 
 5. Click `Save`.
-
-### Maxthon
 <hr>
 
+<h3 id="Maxthon">Maxthon</h3>
+
 1. Install [Violentmonkey](http://extension.maxthon.com/detail/index.php?view_id=1680&category_id=#) extension.
+
+2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+<hr>
+
+<h3 id="PaleMoon">Pale Moon</h3>
+
+1. Install [Greasemonkey v1.15](https://addons.mozilla.org/firefox/downloads/file/243212/greasemonkey-1.15-fx.xpi) extension.
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
