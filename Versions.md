@@ -3,7 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
 
 >
-* Новая опция: `Картинки` > `Скрывать имена картинок*`. Удаляет имена картинок, оставляет видимыми расширения.
+* Новая опция: `Картинки` > `Скрывать имена картинок*`. Скрывает имена картинок, оставляя видимыми расширения.
 
 [2015.4.19](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/0d0f005ff9c2c13853df8cf04e1b3ce33b4d46a5/Dollchan_Extension_Tools.user.js)
 
