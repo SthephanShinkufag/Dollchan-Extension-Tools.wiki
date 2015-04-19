@@ -2,6 +2,8 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
 
+[2015.4.19](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/0d0f005ff9c2c13853df8cf04e1b3ce33b4d46a5/Dollchan_Extension_Tools.user.js)
+
 >
 * На `8chan.net` исправлен постинг, доступна опция `Область превью картинок вместо кнопки "Файл"`.
 * Убрана устаревшая опция "HD" для youtube плеера.
