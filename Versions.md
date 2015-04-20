@@ -2,12 +2,11 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
 
+[2015.4.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/647362f87fa76d424d11b34121fa36b101a54610/Dollchan_Extension_Tools.user.js)
+
 >
+* Теперь, при раскрытии картинок из превью, они не исчезают при убирании курсора.
 * Новая опция: `Картинки` > `Скрывать имена картинок*`. Скрывает имена картинок, оставляя видимыми расширения.
-
-[2015.4.19](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/0d0f005ff9c2c13853df8cf04e1b3ce33b4d46a5/Dollchan_Extension_Tools.user.js)
-
->
 * На `8chan.net` исправлен постинг, доступна опция `Область превью картинок вместо кнопки "Файл"`.
 * Убрана устаревшая опция "HD" для youtube плеера.
 * Убрана опция `Посты` > `Без прокрутки в постах`.
