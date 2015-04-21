@@ -3,6 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
 
 >
+* Новая опция: `Форма` > `Вставлять пробел при цитировании "> "`.
 * Теперь треды не добавляются автоматически в избранное при ошибке отправки поста.
 
 [2015.4.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/647362f87fa76d424d11b34121fa36b101a54610/Dollchan_Extension_Tools.user.js)
