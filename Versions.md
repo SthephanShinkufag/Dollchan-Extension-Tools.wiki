@@ -3,6 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
 
 >
+* Поддержка имиджбордов на движке Claire (`rchan.ru`, `kurisu.ru`, etc).
 * Новая опция: `Форма` > `Вставлять пробел при цитировании "> "`.
 * Теперь треды не добавляются автоматически в избранное при ошибке отправки поста.
 
