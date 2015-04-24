@@ -2,7 +2,7 @@
 
 Скрипт работает на имиджбордах, основанных на двух популярных движках - [Wakaba](http://lurkmore.to/Wakaba) и [Kusaba](http://kusabax.cultnet.net/), а также их производных ([Tinyboard](http://tinyboard.org/)), и прочих движках, генерирующих схожий html код, распознаваемый парсером скрипта, без критических изменений и модификаций со стороны администрации. В остальных случаях скрипт будет самостоятельно блокироваться, либо будет работать некорректно.
 
-Состояние работы скрипта для отечественных имиджбордов на **2015.04.20**:
+Состояние работы скрипта для отечественных имиджбордов на **2015.04.24**:
 
 <table>
 <tbody>
@@ -19,15 +19,15 @@
 	<td><a href="http://2ch.hk/b/" target="_blank">2ch.hk</td>
 	<td>91476486</td>
 	<td></td>
-	<td>Самописный (Makaba)</td>
+	<td>Makaba</td>
 	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://dobrochan.org/b/" target="_blank">dobrochan.org</td>
 	<td>3677335</td>
-	<td>Ошибки при постинге.</td>
-	<td>Самописный (Hanabira)</td>
+	<td>Ошибки при отправке постов.</td>
+	<td>Hanabira</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -144,9 +144,33 @@
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="http://horochan.ru/b" target="_blank">horochan.ru</td>
+	<td>53043</td>
+	<td>Ошибка инициализации.</td>
+	<td>Mayuri</td>
+	<td>+</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
 	<td><a href="http://0chan.so/b/" target="_blank">0chan.so</td>
 	<td>52017</td>
 	<td>Не отправляются посты.</td>
+	<td>Модиф. Kusaba</td>
+	<td>+</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="https://sich.co.ua/b/" target="_blank">sich.co.ua</td>
+	<td>50217</td>
+	<td>Встроенная версия куклоскрипта.</td>
+	<td>Tinyboard + Куклоскрипт</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="http://0chan.cc/b/" target="_blank">0chan.cc</td>
+	<td>26564</td>
+	<td></td>
 	<td>Модиф. Kusaba</td>
 	<td>+</td>
 </tr>
@@ -197,6 +221,14 @@
 	<td>Не скрываются родные кнопки постов. Некорректно раскрываются картинки. Не детектируется youtube. Не удаляются посты.</td>
 	<td>Kusaba X 0.9.3</td>
 	<td>+</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="https://lainchan.org/layer/index.html" target="_blank">lainchan.org</td>
+	<td>910</td>
+	<td>Ошибка инициализации.</td>
+	<td>Tinyboard + Vichan</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
@@ -266,7 +298,7 @@
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
 	<td><a href="http://lampach.net/r/" target="_blank">lampach.net</td>
 	<td>1576 </td>
-	<td>Ошибка при инициализации.</td>
+	<td>Ошибка инициализации.</td>
 	<td>TinyIB</td>
 	<td></td>
 </tr>
@@ -274,7 +306,7 @@
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
 	<td><a href="http://9ch.ru/" target="_blank">9ch.ru</td>
 	<td>1452</td>
-	<td>Ошибка парсера.</td>
+	<td>Ошибка инициализации.</td>
 	<td>Самописный</td>
 	<td>+</td>
 </tr>
@@ -295,19 +327,27 @@
 	<td></td>
 </tr>
 <tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="http://hii.pm/h/" target="_blank">hii.pm</td>
+	<td>1072</td>
+	<td></td>
+	<td>Kusaba</td>
+	<td>+</td>
+</tr>
+<tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
 	<td><a href="http://imageboard.holmesduck.com/hsg/index.html" target="_blank">holmesduck.com</td>
 	<td>812</td>
-	<td>Ошибка парсера в треде.</td>
+	<td>Ошибка инициализации в треде.</td>
 	<td>Tinyboard + Vichan</td>
 	<td></td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
 	<td><a href="https://chaos.cyberpunk.us/b" target="_blank">chaos.cyberpunk.us</td>
 	<td>592</td>
-	<td></td>
-	<td>Самописный (Monaba)</td>
+	<td>Ошибка инициализации.</td>
+	<td>Monaba</td>
 	<td></td>
 </tr>
 <tr>
@@ -335,11 +375,27 @@
 	<td>Рекапча</td>
 </tr>
 <tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="http://www.2ch-an.ru/b/" target="_blank">2ch-an.ru</td>
+	<td>214</td>
+	<td></td>
+	<td>Kusaba</td>
+	<td></td>
+</tr>
+<tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
-	<td><a href="http://23ch.ru/b/" target="_blank">23ch.ru, http://23ch.eu</td>
+	<td><a href="http://23ch.ru/b/" target="_blank">23ch.ru</td>
 	<td>186</td>
 	<td>Неправильная карта ответов. Некорректно позиционируются превью. Не удаляются посты. Не раскрываются спойлеры</td>
 	<td>Модиф. Tinyboard</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="http://sal0-chan.cf/b/" target="_blank">sal0-chan.cf</td>
+	<td>150</td>
+	<td>Не отправляются посты.</td>
+	<td>Kusaba</td>
 	<td></td>
 </tr>
 <tr>
@@ -348,6 +404,14 @@
 	<td>128</td>
 	<td></td>
 	<td>Модиф. Wakaba</td>
+	<td>+</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="http://furrychan.ru/b/" target="_blank">furrychan.ru</td>
+	<td>119</td>
+	<td>Сломана капча. Не отправляются посты.</td>
+	<td>Kusaba x 0.9.3</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -364,6 +428,22 @@
 	<td>99</td>
 	<td>Не удаляются родные кнопки. Ошибки при отправке постов.</td>
 	<td>Модиф. Wakaba</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="http://haibane.ru/b" target="_blank">haibane.ru</td>
+	<td>96</td>
+	<td>Ошибка инициализации.</td>
+	<td>Monaba</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="http://netstalking.ru/b/" target="_blank">netstalking.ru</td>
+	<td>26</td>
+	<td></td>
+	<td>Wakaba 3.0.9</td>
 	<td></td>
 </tr>
 
