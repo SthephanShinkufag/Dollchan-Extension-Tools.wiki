@@ -51,7 +51,7 @@
 	<td><a href="http://ponyach.ru/b/" target="_blank">ponyach.ru</td>
 	<td>1311840</td>
 	<td></td>
-	<td>Модиф. Kusaba + Куклоскрипт</td>
+	<td>Модиф. Kusaba + Кукла</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -84,7 +84,7 @@
 	<td>292823</td>
 	<td></td>
 	<td>Kusaba</td>
-	<td>Рекапча</td>
+	<td>Recap</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
@@ -96,7 +96,7 @@
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
-	<td><a href="http://wakachan.org/unyl/" target="_blank">wakachan.org/unyl</td>
+	<td><a href="http://wakachan.org/unyl/" target="_blank">wakachan.org</td>
 	<td>192459</td>
 	<td></td>
 	<td>Wakaba</td>
@@ -163,7 +163,7 @@
 	<td><a href="https://sich.co.ua/b/" target="_blank">sich.co.ua</td>
 	<td>50217</td>
 	<td>Встроенная версия куклоскрипта.</td>
-	<td>Tinyboard + Куклоскрипт</td>
+	<td>Tinyboard + Кукла</td>
 	<td></td>
 </tr>
 <tr>
@@ -219,7 +219,7 @@
 	<td><a href="http://www.2сн.рф/b/" target="_blank">2сн.рф</td>
 	<td>11033</td>
 	<td>Нет панели скрипта. Не отправляются посты. Не создаются превью файлов в форме.</td>
-	<td>Kusaba x 0.9.3</td>
+	<td>Kusaba X 0.9.3</td>
 	<td></td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 	<td><a href="http://a-chan.org/b/" target="_blank">a-chan.org</td>
 	<td>6346</td>
 	<td></td>
-	<td>Kusaba x 0.9.3</td>
+	<td>Kusaba X 0.9.3</td>
 	<td></td>
 </tr>
 <tr>
@@ -243,7 +243,7 @@
 	<td><a href="http://urupchan.org/b/" target="_blank">urupchan.org</td>
 	<td>6245</td>
 	<td>Не детектируется youtube. Не удаляются посты. Дублируются sauce кнопки. Не удаляется поле goto. Не автообновляется капча.</td>
-	<td>Kusaba x 0.9.3</td>
+	<td>Kusaba X 0.9.3</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -267,7 +267,7 @@
 	<td><a href="http://10ch.ru/b/" target="_blank">10ch.ru</td>
 	<td>3220</td>
 	<td>Не определяет встроенный youtube. Не скрывается поле goto.</td>
-	<td>Kusaba x 0.9.3</td>
+	<td>Kusaba X 0.9.3</td>
 	<td></td>
 </tr>
 <tr>
@@ -275,7 +275,7 @@
 	<td><a href="http://mechachan.com/hei/" target="_blank">mechachan.com</td>
 	<td>2670</td>
 	<td>Не удаляются посты.</td>
-	<td>Kusaba x 0.9</td>
+	<td>Kusaba X 0.9</td>
 	<td></td>
 </tr>
 <tr>
@@ -300,7 +300,7 @@
 	<td>1711</td>
 	<td>Ошибка при отправке поста. Не автообновляется капча.</td>
 	<td>Tinyboard</td>
-	<td>Рекапча</td>
+	<td>Recap</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
@@ -339,7 +339,7 @@
 	<td><a href="http://rollach.ru/b/" target="_blank">rollach.ru</td>
 	<td>1234</td>
 	<td>Некорректно разворачиваются треды.</td>
-	<td>Kusaba x 0.9.3</td>
+	<td>Kusaba X 0.9.3</td>
 	<td></td>
 </tr>
 <tr>
@@ -395,8 +395,8 @@
 	<td><a href="http://zenchan.tk/z/" target="_blank">zenchan.tk</td>
 	<td>260</td>
 	<td></td>
-	<td>Kusaba x 0.9.3</td>
-	<td>Рекапча</td>
+	<td>Kusaba X 0.9.3</td>
+	<td>Recap</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
@@ -443,7 +443,7 @@
 	<td><a href="http://furrychan.ru/b/" target="_blank">furrychan.ru</td>
 	<td>119</td>
 	<td>Сломана капча. Не отправляются посты.</td>
-	<td>Kusaba x 0.9.3</td>
+	<td>Kusaba X 0.9.3</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -459,7 +459,7 @@
 	<td><a href="http://www.shepel.site90.com/forum/b/" target="_blank">shepel.site90.com</td>
 	<td>116</td>
 	<td>Не удаляются посты.</td>
-	<td>Kusaba x 0.9.3</td>
+	<td>Kusaba X 0.9.3</td>
 	<td></td>
 </tr>
 <tr>
