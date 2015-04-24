@@ -12,328 +12,359 @@
 	<th>Рейтинг /b</th>
 	<th>Особенности</th>
 	<th>Движок</th>
+	<th>Капча</th>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://2ch.hk/b/" target="_blank">2ch.hk</td>
-	<td>91212603</td>
+	<td>91476486</td>
 	<td></td>
 	<td>Самописный (Makaba)</td>
+	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://dobrochan.org/b/" target="_blank">dobrochan.org</td>
-	<td>3671527</td>
-	<td></td>
+	<td>3677335</td>
+	<td>Ошибки при постинге.</td>
 	<td>Самописный (Hanabira)</td>
+	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://iichan.hk/b/" target="_blank">iichan.hk</td>
-	<td>3493681</td>
+	<td>3497602</td>
 	<td></td>
 	<td>Wakaba 3.0.7</td>
+	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
-	<td><a href="http://syn-ch.com/b/" target="_blank">syn-ch.com</td>
-	<td>1810712</td>
+	<td><a href="http://syn-ch.ru/b/" target="_blank">syn-ch.ru</td>
+	<td>1816960</td>
 	<td></td>
 	<td>Модиф. Tinyboard</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://ponyach.ru/b/" target="_blank">ponyach.ru</td>
-	<td>1306078</td>
+	<td>1311840</td>
 	<td></td>
 	<td>Модиф. Kusaba + Куклоскрипт</td>
+	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://2chru.net/b" target="_blank">2chru.net</td>
-	<td>978898</td>
+	<td>982688</td>
 	<td></td>
-	<td>Модиф. TinyIB</td>
+	<td>Модиф. Wakaba</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://2--ch.ru/b/0.memhtml" target="_blank">2--ch.ru</td>
-	<td>399175</td>
+	<td>401747</td>
 	<td></td>
 	<td>Модиф. Wakaba</td>
+	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://inach.org/b/" target="_blank">inach.org</td>
-	<td>293584</td>
-	<td>Не удаляются посты</td>
+	<td>294649</td>
+	<td>Не детектируется название треда.</td>
 	<td>Wakaba 3.0.9</td>
+	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://board.everypony.ru/pony/" target="_blank">everypony.ru</td>
-	<td>292821</td>
-	<td>Проблема с рекапчей</td>
+	<td>292823</td>
+	<td></td>
 	<td>Kusaba</td>
+	<td>Рекапча</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://uchan.to/b/" target="_blank">uchan.to</td>
-	<td>263832</td>
-	<td>Не удаляются посты</td>
+	<td>263939</td>
+	<td>Не удаляются посты. Дублируются sauce кнопки. Растянутая форма ответа. Не скрывается поле goto.</td>
 	<td>Модиф. Wakaba</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://wakachan.org/unyl/" target="_blank">wakachan.org/unyl</td>
-	<td>192294</td>
+	<td>192459</td>
 	<td></td>
 	<td>Wakaba</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
-	<td><a href="http://nowere.net/b/" target="_blank">nowere.net</td>
-	<td>115883</td>
-	<td></td>
-	<td>Wakaba 3.0.7</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
-	<td><a href="http://n0l.ch/b/" target="_blank">n0l.ch</td>
-	<td>104337</td>
-	<td>Проблемы с CSS</td>
-	<td>Tinyboard</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
-	<td><a href="http://410chan.org/b/" target="_blank">410chan.org</td>
-	<td>79019</td>
-	<td>Не удаляются посты</td>
-	<td>Модиф. Kusaba</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
-	<td><a href="http://02ch.net/b/" target="_blank">02ch.net</td>
-	<td>64084</td>
-	<td></td>
-	<td>Wakaba 3.0.8</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
-	<td><a href="http://0-chan.ru/b/" target="_blank">0-chan.ru</td>
-	<td>51902</td>
-	<td>Ошибка постинга</td>
-	<td>Модиф. Kusaba</td>
+	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://chuck.dfwk.ru/df/" target="_blank">chuck.dfwk.ru</td>
-	<td>35992</td>
+	<td>136035</td>
 	<td></td>
 	<td>Kusaba</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="http://nowere.net/b/" target="_blank">nowere.net</td>
+	<td>116029</td>
+	<td></td>
+	<td>Wakaba 3.0.7</td>
+	<td>+</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://n0l.ch/b/" target="_blank">n0l.ch</td>
+	<td>104573</td>
+	<td>Проблемы с CSS.</td>
+	<td>Модиф. Tinyboard</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://410chan.org/b/" target="_blank">410chan.org</td>
+	<td>79080</td>
+	<td>Не удаляются посты.</td>
+	<td>Модиф. Kusaba</td>
+	<td>+</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="http://02ch.net/b/" target="_blank">02ch.net</td>
+	<td>64089</td>
+	<td></td>
+	<td>Wakaba 3.0.8</td>
+	<td>+</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="http://0chan.so/b/" target="_blank">0chan.so</td>
+	<td>52017</td>
+	<td>Не отправляются посты.</td>
+	<td>Модиф. Kusaba</td>
+	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://belchan.org/b/" target="_blank">belchan.org</td>
-	<td>17603</td>
-	<td>Не удаляются посты</td>
+	<td>17610</td>
+	<td>Не удаляются посты.</td>
 	<td>Kusaba X 0.9.3</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://gaika.ch/b/" target="_blank">gaika.ch</td>
-	<td>16663</td>
+	<td>16690</td>
 	<td></td>
 	<td>Wakaba 3.0.8</td>
+	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://zadraw.ch/b/" target="_blank">zadraw.ch</td>
 	<td>15075</td>
-	<td>Ошибка в форме ответа</td>
+	<td>Некорректная форма ответа.</td>
 	<td>Kusaba X 0.9</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
-	<td><a href="http://omichan.com/b/" target="_blank">omichan.com</td>
-	<td>Недоступен</td>
 	<td></td>
-	<td>Kusaba</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
 	<td><a href="http://www.deachrysal.is/ch/" target="_blank">deachrysal.is</td>
-	<td>14523</td>
-	<td>Ошибка инициализации</td>
+	<td>14538</td>
+	<td>Ошибка инициализации.</td>
 	<td>Kusaba X 0.9.3</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
-	<td><a href="http://www.2сн.рф/b/" target="_blank">2сн.рф</td>
-	<td>11028</td>
-	<td>Ошибка постинга</td>
-	<td>Kusaba x 0.9.3</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
-	<td><a href="http://img-board.com/b/" target="_blank">img-board.com</td>
-	<td>Недоступен</td>
-	<td>Движок не поддерживается</td>
-	<td>Orphereus</td>
+	<td><a href="http://www.2сн.рф/b/" target="_blank">2сн.рф</td>
+	<td>11033</td>
+	<td>Нет панели скрипта. Не отправляются посты. Не создаются превью файлов в форме.</td>
+	<td>Kusaba x 0.9.3</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://xynta.ch/b/" target="_blank">xynta.ch</td>
-	<td>9591</td>
-	<td>Ошибка при раскрытии картинок, не детектируется youtube, не удаляются посты</td>
+	<td>9592</td>
+	<td>Не скрываются родные кнопки постов. Некорректно раскрываются картинки. Не детектируется youtube. Не удаляются посты.</td>
 	<td>Kusaba X 0.9.3</td>
+	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://urupchan.org/b/" target="_blank">urupchan.org</td>
-	<td>6231</td>
-	<td>Не детектируется youtube, не удаляются посты</td>
+	<td>6245</td>
+	<td>Не детектируется youtube. Не удаляются посты. Дублируются sauce кнопки. Не удаляется поле goto. Не автообновляется капча.</td>
 	<td>Kusaba x 0.9.3</td>
+	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://volgach.ru/b/" target="_blank">volgach.ru</td>
-	<td>4392</td>
-	<td></td>
+	<td>4397</td>
+	<td>Не отправляется второй пост - защита от спама.</td>
 	<td>Kusaba X 0.9</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://boards.haruhiism.net/abe/wakaba.html" target="_blank">haruhiism.net</td>
-	<td>4145</td>
+	<td>4149</td>
 	<td></td>
 	<td>Wakaba 3.0.8</td>
+	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://10ch.ru/b/" target="_blank">10ch.ru</td>
-	<td>3176</td>
-	<td>Не определяет youtube</td>
+	<td>3220</td>
+	<td>Не определяет встроенный youtube. Не скрывается поле goto.</td>
 	<td>Kusaba x 0.9.3</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://mechachan.com/hei/" target="_blank">mechachan.com</td>
-	<td>2665</td>
-	<td>Не удаляются посты</td>
+	<td>2670</td>
+	<td>Не удаляются посты.</td>
 	<td>Kusaba x 0.9</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://klinchan.net/" target="_blank">klinchan.net</td>
-	<td>2379</td>
-	<td>Не удаляются посты</td>
+	<td>2380</td>
+	<td>Не удаляются посты.</td>
 	<td>TinyIB</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
-	<td><a href="http://obu4an.com/b/" target="_blank">obu4an.com</td>
-	<td>Недоступен</td>
-	<td>Встроенный древний куклоскрипт</td>
-	<td>Kusaba + Куклоскрипт</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://30ch.ru/b/" target="_blank">30ch.ru</td>
-	<td>1729</td>
-	<td>Не раскрываются картинки в оп-постах, не удаляются посты</td>
-	<td>Tinyboard</td>
+	<td>1734</td>
+	<td>Не раскрываются скриптом картинки в оп-постах. Не удаляются посты.</td>
+	<td>Модиф. Tinyboard</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://board.d3w.org/b/" target="_blank">board.d3w.org</td>
-	<td>1646</td>
-	<td>Ошибка постинга</td>
+	<td>1711</td>
+	<td>Ошибка при отправке поста. Не автообновляется капча.</td>
 	<td>Tinyboard</td>
+	<td>Рекапча</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="http://lampach.net/r/" target="_blank">lampach.net</td>
+	<td>1576 </td>
+	<td>Ошибка при инициализации.</td>
+	<td>TinyIB</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
 	<td><a href="http://9ch.ru/" target="_blank">9ch.ru</td>
-	<td>1447</td>
-	<td>Движок не поддерживается</td>
+	<td>1452</td>
+	<td>Ошибка парсера.</td>
 	<td>Самописный</td>
+	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://py-chat.so/board/b/" target="_blank">py-chat.so</td>
-	<td>1399</td>
-	<td>Не удаляются посты</td>
+	<td>1405</td>
+	<td>Не удаляются посты.</td>
 	<td>Kusaba</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
-	<td><a href="http://reptila.ch/b/" target="_blank">reptila.ch</td>
-	<td>Недоступен</td>
-	<td>Не раскрываются картинки</td>
-	<td>TinyIB</td>
+	<td><a href="http://rollach.ru/b/" target="_blank">rollach.ru</td>
+	<td>1234</td>
+	<td>Некорректно разворачиваются треды.</td>
+	<td>Kusaba x 0.9.3</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="http://imageboard.holmesduck.com/hsg/index.html" target="_blank">holmesduck.com</td>
+	<td>812</td>
+	<td>Ошибка парсера в треде.</td>
+	<td>Tinyboard + Vichan</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
-	<td><a href="http://rollach.ru/b/" target="_blank">rollach.ru</td>
-	<td>1231</td>
+	<td><a href="https://chaos.cyberpunk.us/b" target="_blank">chaos.cyberpunk.us</td>
+	<td>592</td>
 	<td></td>
-	<td>Kusaba x 0.9.3</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
-	<td><a href="http://imageboard.holmesduck.com/hsg/index.html" target="_blank">holmesduck.com</td>
-	<td>812</td>
-	<td>Ошибка парсера</td>
-	<td>Tinyboard</td>
+	<td>Самописный (Monaba)</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="https://02ch.in/b/" target="_blank">02ch.in</td>
-	<td>711</td>
+	<td>715</td>
 	<td></td>
 	<td>Phutaba</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="https://touhouchan.org/hs/" target="_blank">touhouchan.org</td>
-	<td>Недоступен</td>
-	<td>Ошибка youtube</td>
+	<td>334</td>
+	<td>Не удаляется встроенный youtube. Не скрывается поле goto.</td>
 	<td>Модиф. Wakaba</td>
-</tr>
-<tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
-	<td><a href="http://2ch.yzi.me/b/" target="_blank">2ch.yzi.me</td>
-	<td>Недоступен</td>
-	<td>Встроенный куклоскрипт. Ошибка при постинге</td>
-	<td>Wakaba + Куклоскрипт</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
-	<td><a href="http://aib.katab.asia/x/" target="_blank">aib.katab.asia</td>
-	<td>Недоступен</td>
+	<td><a href="http://zenchan.tk/z/" target="_blank">zenchan.tk</td>
+	<td>260</td>
 	<td></td>
 	<td>Kusaba x 0.9.3</td>
+	<td>Рекапча</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://23ch.ru/b/" target="_blank">23ch.ru, http://23ch.eu</td>
+	<td>186</td>
+	<td>Неправильная карта ответов. Некорректно позиционируются превью. Не удаляются посты. Не раскрываются спойлеры</td>
+	<td>Модиф. Tinyboard</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://dva-ch.net/b/" target="_blank">dva-ch.net</td>
-	<td>122</td>
+	<td>128</td>
 	<td></td>
 	<td>Модиф. Wakaba</td>
+	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
 	<td><a href="http://www.shepel.site90.com/forum/b/" target="_blank">shepel.site90.com</td>
-	<td>113</td>
-	<td>Не удаляются посты</td>
+	<td>116</td>
+	<td>Не удаляются посты.</td>
 	<td>Kusaba x 0.9.3</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
-	<td><a href="http://23ch.ru/b/" target="_blank">23ch.ru</td>
-	<td>177</td>
-	<td>Не удаляются посты</td>
-	<td>Модиф. Tinyboard</td>
+	<td><a href="http://dvach.hut2.ru/b/" target="_blank">dvach.hut2.ru</td>
+	<td>99</td>
+	<td>Не удаляются родные кнопки. Ошибки при отправке постов.</td>
+	<td>Модиф. Wakaba</td>
+	<td></td>
 </tr>
 
 </tbody>
