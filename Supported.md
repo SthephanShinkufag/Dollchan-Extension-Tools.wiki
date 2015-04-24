@@ -207,6 +207,14 @@
 	<td></td>
 </tr>
 <tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://rfch.rocks/rf/" target="_blank">rfch.rocks</td>
+	<td>11730</td>
+	<td>Дублируются посты при отправке.</td>
+	<td>Tinyboard</td>
+	<td></td>
+</tr>
+<tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
 	<td><a href="http://www.2сн.рф/b/" target="_blank">2сн.рф</td>
 	<td>11033</td>
@@ -223,11 +231,11 @@
 	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
-	<td><a href="https://lainchan.org/layer/index.html" target="_blank">lainchan.org</td>
-	<td>910</td>
-	<td>Ошибка инициализации.</td>
-	<td>Tinyboard + Vichan</td>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="http://a-chan.org/b/" target="_blank">a-chan.org</td>
+	<td>6346</td>
+	<td></td>
+	<td>Kusaba x 0.9.3</td>
 	<td></td>
 </tr>
 <tr>
@@ -307,7 +315,7 @@
 	<td><a href="http://9ch.ru/" target="_blank">9ch.ru</td>
 	<td>1452</td>
 	<td>Ошибка инициализации.</td>
-	<td>Самописный</td>
+	<td>Claire</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -316,6 +324,14 @@
 	<td>1405</td>
 	<td>Не удаляются посты.</td>
 	<td>Kusaba</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
+	<td><a href="https://rechan.net/b/" target="_blank">rechan.net</td>
+	<td>1393</td>
+	<td></td>
+	<td>Tinyboard</td>
 	<td></td>
 </tr>
 <tr>
@@ -333,6 +349,14 @@
 	<td></td>
 	<td>Kusaba</td>
 	<td>+</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="https://lainchan.org/layer/index.html" target="_blank">lainchan.org</td>
+	<td>910</td>
+	<td>Ошибка инициализации.</td>
+	<td>Tinyboard + Vichan</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
@@ -391,6 +415,14 @@
 	<td></td>
 </tr>
 <tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://kurisu.ru/?do=page&p=0" target="_blank">kurisu.ru</td>
+	<td>174</td>
+	<td>Некорректно раскрываются картинки.</td>
+	<td>Claire</td>
+	<td></td>
+</tr>
+<tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
 	<td><a href="http://sal0-chan.cf/b/" target="_blank">sal0-chan.cf</td>
 	<td>150</td>
@@ -413,6 +445,14 @@
 	<td>Сломана капча. Не отправляются посты.</td>
 	<td>Kusaba x 0.9.3</td>
 	<td>+</td>
+</tr>
+<tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/No.gif"></td>
+	<td><a href="http://форчан.рф/b/" target="_blank">форчан.рф</td>
+	<td>117</td>
+	<td>Ошибка инициализации.</td>
+	<td>Yotsuba</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
@@ -439,6 +479,14 @@
 	<td></td>
 </tr>
 <tr>
+	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Warn.gif"></td>
+	<td><a href="http://rchan.ru/b/?do=page&p=0" target="_blank">rchan.ru</td>
+	<td>44</td>
+	<td>Некорректно раскрываются картинки.</td>
+	<td>Claire</td>
+	<td></td>
+</tr>
+<tr>
 	<td><img src="https://sites.google.com/a/freedollchan.org/public/scripts/Ok.gif"></td>
 	<td><a href="http://netstalking.ru/b/" target="_blank">netstalking.ru</td>
 	<td>26</td>
@@ -446,7 +494,6 @@
 	<td>Wakaba 3.0.9</td>
 	<td></td>
 </tr>
-
 </tbody>
 </table>
 
