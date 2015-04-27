@@ -4,7 +4,7 @@
 
 <h3 id="Firefox">Mozilla Firefox</h3>
 
-**Requirements**: version 17 and higher.
+**Requirements**: version 19 and higher.
 
 1. Install Greasemonkey extension for:
 >
