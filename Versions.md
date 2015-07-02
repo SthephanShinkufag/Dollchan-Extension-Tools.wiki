@@ -2,6 +2,8 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
 
+[2015.7.2](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1141b7e82df6c848fd1d8bb8020076ab56d944cd/Dollchan_Extension_Tools.user.js)
+
 >
 * Исправлено отображение картинок в уведомлениях рабочего стола.
 * Убран прогрессбар при отправке постов без картинок.
