@@ -3,6 +3,9 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
 
 >
+* `Избранное` теперь ссылается на последний пост при предыдущем посещении треда.
+* Исправлен апдейтер тредов на `dobrochan.org`.
+* Исправлена опция `Растягивать посты по ширине экрана` на `krautchan.net`.
 * Изменена опция `Картинки` > `Скачивать полные версии картинок*` на селектор. Варианты выбора: `Откл.`, `Все подряд`, `Только GIF`, `Кроме GIF`.
 
 [2015.7.2](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1141b7e82df6c848fd1d8bb8020076ab56d944cd/Dollchan_Extension_Tools.user.js)
