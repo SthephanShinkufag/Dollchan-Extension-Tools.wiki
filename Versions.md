@@ -3,7 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
 
 >
-* Хоткей `Alt + V` для кнопки "Видео" на панели скрипта.
+* Хоткей `Alt+V` для кнопки "Видео" на панели скрипта.
 * Исправлен `ponychan.net`.
 * Принудительное отключение "бесконечной прокрутки" страниц на `2ch.hk`.
 * Исправлены webm-тамбнейлы при сохранении треда через панель скрипта.
