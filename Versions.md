@@ -3,6 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
 
 >
+* Новая опция `Посты` > `Кнопки получения новых постов в списке тредов`.
 * Хоткей `Alt+V` для кнопки "Видео" на панели скрипта.
 * Исправлен `ponychan.net`.
 * Принудительное отключение "бесконечной прокрутки" страниц на `2ch.hk`.
