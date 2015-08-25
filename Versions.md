@@ -3,6 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
 
 >
+* При открытии новой вкладки с избранным тредом, новые посты теперь подсвечиваются синим.
 * Исправлена загрузка на tinyboard-досках (`latchan.lv`, `lainchan.org` и пр.).
 * `iichan.hk`: исправлено положение кнопки `[Назад]`, исправлена подсветка постов по хеш-адресу #xxxxxxx.
 * `syn-ch.ru`: исправлено отображение времени.
