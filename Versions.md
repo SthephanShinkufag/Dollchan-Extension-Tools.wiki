@@ -3,6 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
 
 >
+* В заголовке окон Настроек/Избранного/Скрытого/Видео появляются кнопки "Прикрепить/Открепить", как с формой быстрого ответа. После нажатия можно перетаскивать окна.
 * Добавлена кнопка закрытия для Настроек/Избранного/Скрытого/Видео.
 
 [2015.8.27](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6359368ee43bedd11fed86b5dab674c954a2e3d8/Dollchan_Extension_Tools.user.js)
