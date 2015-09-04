@@ -52,7 +52,7 @@
 
 <h3 id="Opera">Opera</h3>
 
-**Requirements**: version 11.6 and higher.
+**Requirements**: version 12.1 and higher.
 
 **Method 1**:
 
@@ -60,7 +60,7 @@
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
-**Method 2** (for 11.6-12.17 versions):
+**Method 2**:
 
 1. Save the script file into your hard disk.
 
