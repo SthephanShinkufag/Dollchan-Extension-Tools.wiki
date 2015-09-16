@@ -3,6 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
 
 >
+* Новый стиль: `Настройки` > `Общее` > `[Transparent blue] Стиль скрипта`.
 * В `Избранном` надписи `HTTP [404] Not Found` и `Closed` заменены иконками.
 * Окно `Избранное` теперь можно ресайзить по ширине.
 * Изменена красная кнопка в центре тамбнейла видео.
