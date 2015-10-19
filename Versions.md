@@ -1,9 +1,10 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)
 
-[Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox 36 и выше!)
+[Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox Nightly!)
 
 >
-* Возможность импортировать/экспортировать настройки через файл. Окно `Настройки` > кнопка `Файл`.
+* На `2ch.hk` исправлено отображение капчи.
+* Возможность импортировать/экспортировать настройки через `.json` файл. Окно `Настройки` > кнопка `Файл`.
 * Новый стиль: `Настройки` > `Общее` > `[Transparent blue] Стиль скрипта`.
 * В `Избранном` надписи `HTTP [404] Not Found` и `Closed` заменены иконками.
 * Окно `Избранное` теперь можно ресайзить по ширине.
