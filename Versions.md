@@ -5,7 +5,7 @@
 >
 * 
 
-[2015.10.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7cde9175963c72f678317ff751756d56ebd3ba4e/Dollchan_Extension_Tools.user.js)
+[2015.10.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2b4e50f868d1a9a333705808aa757f5a6bf361a5/Dollchan_Extension_Tools.user.js)
 
 >
 * В меню раскрытия треда добавляется опция `Показать еще 10`. Подгружает 10 постов из глубины треда и новые посты в конце.
