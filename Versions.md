@@ -3,6 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox Nightly!)
 
 >
+* Для `iichan.hk` добавлена кнопка `Каталог` на панели скрипта.
 * На `2ch.hk` исправлено отображение капчи.
 * Возможность импортировать/экспортировать настройки через `.json` файл. Окно `Настройки` > кнопка `Файл`.
 * Новый стиль: `Настройки` > `Общее` > `[Transparent blue] Стиль скрипта`.
