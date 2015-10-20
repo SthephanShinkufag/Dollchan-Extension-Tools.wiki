@@ -3,6 +3,11 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) (только для Firefox Nightly!)
 
 >
+* 
+
+[2015.10.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7cde9175963c72f678317ff751756d56ebd3ba4e/Dollchan_Extension_Tools.user.js)
+
+>
 * В меню раскрытия треда добавляется опция `Показать еще 10`. Подгружает 10 постов из глубины треда и новые посты в конце.
 * Для `iichan.hk` добавлена кнопка `Каталог` на панели скрипта.
 * На `2ch.hk` исправлено отображение капчи.
