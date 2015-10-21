@@ -3,7 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js)  &mdash;  пока только для `Firefox Nightly`!
 
 >
-* 
+* Новая опция: `Настройки` > `Посты` > `Показывать только оп-посты в списке тредов*`. Теперь все посты на странице кроме оп-постов скрываются, а под каждым тредом появляется кнопка `[Показать посты]`, позволяющая вернуть тред в первоначальный вид.
 
 [2015.10.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2b4e50f868d1a9a333705808aa757f5a6bf361a5/Dollchan_Extension_Tools.user.js)
 
