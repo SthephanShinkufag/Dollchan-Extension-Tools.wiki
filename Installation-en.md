@@ -56,7 +56,7 @@
 
 **Method 1 &mdash; Opera 33 and higher**:
 
-1. Install [Tampermonkey Beta](https://addons.opera.com/ru/extensions/details/tampermonkey-beta/) extension.
+1. Install [Tampermonkey Beta](https://addons.opera.com/en/extensions/details/tampermonkey-beta/) extension.
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
