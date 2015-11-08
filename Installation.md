@@ -54,13 +54,19 @@
 
 **Требования**: версия 12.1 и выше.
 
-**Способ 1**:
+**Способ 1 - Opera 33 и выше**:
+
+1. Установите расширение [Tampermonkey Beta](https://addons.opera.com/ru/extensions/details/tampermonkey-beta/)
+
+2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+
+**Способ 2 - Opera 12 и выше**:
 
 1. Установите расширение [Violentmonkey](https://addons.opera.com/ru/extensions/details/violent-monkey/).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
-**Способ 2**:
+**Способ 3 - для Opera 12**:
 
 1. Сохраните файл скрипта на жесткий диск.
 
