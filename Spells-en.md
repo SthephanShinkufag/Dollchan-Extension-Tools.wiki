@@ -68,7 +68,7 @@ In case of several spells they must be combined into a logical expression that a
 * `!` &mdash; logic "NOT", `!#spell_1`
 * `)` and `(` &mdash; brackets for logical combinations, `(#spell_1 & #spell_2) | #spell_3`
 
-**Important!** Each closing bracket `)` in an argument of spells `#words`, `#name` and `#trip`, as well as in replacement string of spells `#rep` and `#outrep`, must be escaped like this: `\)`.
+**Important!** Each closing bracket `)` and symbol `\` in an argument of spells `#words`, `#name` and `#trip`, as well as in replacement string of spells `#rep` and `#outrep`, must be escaped like this: `\)`, `\\`.
 
 **Important!** All hiding spells must be joined by logical operators. Replace spells must be written separately, without logical operators. Here is an example of proper notation:
 
@@ -105,6 +105,7 @@ Returns `true`, if text or theme in a post contains a string specified in the ar
 * `#words[b,32767](fag)` &mdash; hides any post in thread `№32767` on `/b/` containing "fag". Posts are hidden only if you're in this thread.
 * `#words[b,](fag)` &mdash; similarly as above, but posts are hidden only when you view threads list of `/b/` board.
 * `#words(123\)\)\))` &mdash; hide any post that contains "123)))". Please note that all close brackets `\)` are escaped.
+* `#words(X\\Y)` &mdash; hide any post that contains "X\Y". Please note that symbols `\` is escaped.
 
 ***
 
