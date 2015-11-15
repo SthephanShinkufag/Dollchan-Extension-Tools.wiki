@@ -84,6 +84,28 @@ body { margin: auto; width: 1000px; }
 #de-panel-expimg { background-image: url(data:image/gif;base64,R0lGODlhGQAZAIAAAPDw8P///yH5BAEAAAEALAAAAAAZABkAQAI9jI+pGwDn4GPL2Wep3rxXFEFel42mBE6kcYXqFqYnVc72jTPtS/KNr5OJOJMdq4diAXWvS065NNVwseehAAA7); background-repeat: no-repeat; background-position: center; }
 ```
 
+**Как вручную перекрасить кнопки постов?**
+
+```css
+.ID { color: yellow; fill: red; }
+```
+
+где `color` - цвет содержимого кнопки, `fill` - цвет фона кнопки,
+ID = 
+
+* "Скрыть пост" &mdash; `de-btn-hide`
+* "Раскрыть пост" &mdash; `de-btn-unhide`
+* "Скрыть пост", если пост был раскрыт пользователем &mdash; `de-btn-hide-user`
+* "Раскрыть пост", если пост был скрыт пользователем &mdash; `de-btn-unhide-user`
+* "Быстрый ответ" &mdash; `de-btn-rep`
+* "Развернуть тред" &mdash; `de-btn-expthr`
+* "Добавить тред Избранное" &mdash; `de-btn-fav`
+* "Добавить тред Избранное", если тред уже в Избранном &mdash; `de-btn-fav-sel`
+* "Поиск картинки" &mdash; `de-btn-src`
+* "Закрепить превью" &mdash; `de-btn-stick`
+* "Закрепить превью", если превью поста уже закреплено &mdash; `de-btn-stick-on`
+* "Индикатор сажи" &mdash; `de-btn-sage`
+
 
 ***
 
