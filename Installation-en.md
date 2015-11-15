@@ -52,7 +52,7 @@
 
 <h3 id="Opera">Opera</h3>
 
-**Requirements**: version 12.1 and higher.
+**Requirements**: version 12.10 and higher.
 
 **Method 1 &mdash; Opera 33 and higher**:
 
