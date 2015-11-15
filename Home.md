@@ -10,6 +10,7 @@
 * [Руководство по спеллам (новый формат)](wiki/spells-ru)
 * [Руководство по спеллам (старый формат)](wiki/spells)
 * [Руководство по корректировке времени](wiki/settings-time-ru)
+* [CSS трюки](wiki/css-tricks)
 
 Текущее обсуждение скрипта доступно на <a href="http://iichan.hk/b/res/3724558.html" rel="noreferrer">iichan.hk</a>.
 
