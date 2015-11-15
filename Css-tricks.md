@@ -85,6 +85,8 @@ body { margin: auto; width: 1000px; }
 ```
 
 
+***
+
 ## iichan.hk
 
 **Как убрать ">>" перед постами?**
@@ -105,6 +107,8 @@ code, pre { white-space: pre-wrap; }
 pre { max-width: 960px; overflow: auto; background: #d4d4ff; }
 ```
 
+
+***
 
 ## 2ch.hk
 
