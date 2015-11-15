@@ -1,0 +1,112 @@
+Некоторые из хотелок пользователей могут быть решены при помощи CSS.
+Здесь указаны некоторые CSS-выражения, которые могут быть вам полезны.
+
+## Общее
+
+**Как скрыть кнопки на панели?**
+
+```css
+#ID { display: none; }
+```
+
+где ID =
+
+* "Скрытое" &mdash; `de-panel-hid`
+* "Видео" &mdash; `de-panel-vid`
+* "Предыдущая страница" &mdash; `de-panel-goback`
+* "Следующая страница" &mdash; `de-panel-gonext`
+* "В начало сраницы" &mdash; `de-panel-goup`
+* "В конец страницы" &mdash; `de-panel-godown`
+* "Раскрыть все картинки" &mdash; `de-panel-expimg`
+* "Маскировать картинки" &mdash; `de-panel-maskimg`
+* "Предзагрузка картинок" &mdash; `de-panel-preimg`
+* "Сохранить на диск" &mdash; `de-panel-savethr`
+* "Звуковое оповещение" &mdash; `de-panel-audio-off`
+* "Каталог" &mdash; `de-panel-catalog`
+* "Выключение скрипта" &mdash; `de-panel-enable`
+* "Счетчик постов/картинок" &mdash; `de-panel-info`
+
+**Как разместить весь тред по центру страницы?**
+
+```css
+body { margin: auto; width: 1000px; }
+```
+
+**Как разместить панель скрипта по центру окна браузера?**
+ 
+```css
+#de-panel { right: 50%; transform: translateX(50%); }
+```
+
+**Как закрепить панель скрипта наверху, как это было до выпила функции "Прикрепить главную панель"?**
+
+```css
+#de-main { margin-top: 0; }
+#de-panel { position: static; width: auto; float: left; }
+```
+
+**Как отключить приставку (OP) к >>ссылкам на оп-пост?**
+
+```css
+.de-ref-op::after { content: ""; }
+```
+
+**Как убрать рамку вокруг >>ссылок при наведении?**
+
+```css
+.de-link-parent { outline: none !important; }
+```
+
+**Как убрать ">>" перед кнопкой ">> [Получить новые посты]"?**
+
+```css
+.de-thread-updater:before { content: ">> " }
+```
+
+**Как сделать поворот на 90º раскрытых по центру картинок/вебм?**
+
+```css
+.de-img-center { transform: rotate(90deg); }
+```
+
+**Как убрать кнопку "edit" на доброчане?**
+
+```css
+.edit_.icon { display: none; }
+```
+
+
+## iichan.hk
+
+**Как убрать ">>" перед постами?**
+
+```css
+.doubledash { display: none; }
+```
+
+**Как сделать, чтобы код в тексте и блочный код не вылезали за посты?**
+
+```css
+code, pre { white-space: pre-wrap; }
+```
+
+**Как сделать, чтобы блоки кода не занимали много места по ширине?**
+
+```css
+pre { max-width: 960px; overflow: auto; background: #d4d4ff; }
+```
+
+
+## 2ch.hk
+
+**Как сделать, чтобы длинные сообщения разворачивались полностью, без скролла?**
+
+```css
+.post.reply .post-message { max-height: initial !important; }
+```
+
+**Как сделать, чтобы новые посты подкрашивались оранжевым, а не синим?**
+
+```css
+.de-new-post { box-shadow: 6px 0px 2px -2px #F60, -6px 0px 2px -2px #F60 !important; }
+```
