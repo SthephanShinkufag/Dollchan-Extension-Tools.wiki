@@ -76,6 +76,14 @@ body { margin: auto; width: 1000px; }
 .edit_.icon { display: none; }
 ```
 
+**Как вернуть старую иконку раскрытия всех картинок ("Лупа") на панели скрипта?**
+
+```css
+#de-panel-expimg > .de-panel-svg { display: none; }
+
+#de-panel-expimg { background-image: url(data:image/gif;base64,R0lGODlhGQAZAIAAAPDw8P///yH5BAEAAAEALAAAAAAZABkAQAI9jI+pGwDn4GPL2Wep3rxXFEFel42mBE6kcYXqFqYnVc72jTPtS/KNr5OJOJMdq4diAXWvS065NNVwseehAAA7); background-repeat: no-repeat; background-position: center; }
+```
+
 
 ## iichan.hk
 
