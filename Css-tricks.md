@@ -104,7 +104,7 @@ code, pre { white-space: pre-wrap; }
 **Как сделать, чтобы блоки кода не занимали много места по ширине?**
 
 ```css
-pre { max-width: 960px; overflow: auto; background: #d4d4ff; }
+pre { max-width: 960px; overflow: auto; background: #FFF2E6; }
 ```
 
 
