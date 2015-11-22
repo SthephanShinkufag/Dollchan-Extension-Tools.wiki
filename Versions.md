@@ -3,7 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js)  &mdash;  пока только для `Firefox Nightly`!
 
 >
-* Исправлены многие мелкоборды. `2--ch.ru`, `0chan.su`, `uchan.to`, и т.д.
+* Исправлены многие мелкоборды. `2--ch.ru`, `0chan.su`, `uchan.to`, `02ch.su` и т.д.
 * Улучшена работа с капчей почти на всех бордах. Автообновление капчи раз в 5 минут. Исправлен быстрый ввод (eng/ru).
 * На `dobrochan.com` исправлены проблемы с постингом.
 * В меню кнопки скрытия появился пункт `Скрывать с ответами`. Скрывает пост и все дерево ответов от него.
