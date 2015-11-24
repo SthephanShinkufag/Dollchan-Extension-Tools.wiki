@@ -43,7 +43,7 @@
 	<td><a href="http://syn-ch.com/b/" target="_blank">syn-ch.com</a></td>
 	<td>2184051</td>
 	<td>Некорректно удаляются посты.</td>
-	<td>Модиф. Tinyboard</td>
+	<td>Модиф. Tinyboard v5.0.1</td>
 	<td></td>
 </tr>
 <tr>
@@ -498,10 +498,31 @@
 	<td>Custom</td>
 </tr>
 <tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
+	<td><a href="http://8ch.net/b/" target="_blank">8ch.net</a></td>
+	<td></td>
+	<td></td>
+	<td>Tinyboard + vichan</td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
+	<td><a href="http://www.diochan.com/b/" target="_blank">diochan.com</a></td>
+	<td></td>
+	<td></td>
+	<td>Модиф. Kusaba</td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
+	<td><a href="http://niuchan.org/rd/" target="_blank">niuchan.org</a></td>
+	<td></td>
+	<td></td>
+	<td>Kusaba X</td>
+</tr>
+<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
 	<td><a href="http://dat.2chan.net/b/" target="_blank">2chan.net</a></td>
 	<td></td>
-	<td>Не отображаются кнопки панели в треде. Некорректно раскрываются картинки. Не работает инфинитискролл.</td>
+	<td>Некорректно раскрываются кртинки. Не работает инфинитискролл.</td>
 	<td>GazouBBS (модиф. Futaba)</td>
 </tr>
 <tr>
