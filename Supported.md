@@ -433,7 +433,7 @@
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/no.gif"></td>
 	<td><a href="http://2so.ch/b" target="_blank">2so.ch</a></td>
-	<td>299</td>
+	<td>265</td>
 	<td>Несовместимый движок.</td>
 	<td>Bakaba (on Ruby!)</td>
 	<td>Recap</td>
@@ -457,7 +457,7 @@
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
 	<td><a href="http://midorichan.ru/b/" target="_blank">midorichan.ru</a></td>
-	<td>118</td>
+	<td>83</td>
 	<td>Несовместимый движок.</td>
 	<td>Midori (on PHP)</td>
 	<td>+</td>
