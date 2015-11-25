@@ -114,7 +114,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
 	<td><a href="https://legacy.ronery.me/b/" target="_blank">legacy.ronery.me (n0l.ch)</a></td>
 	<td>123370</td>
-	<td>Не отправляются посты - "Your request looks automated". Проблемы с CSS.</td>
+	<td>Проблемы с CSS.</td>
 	<td>Модиф. Tinyboard</td>
 	<td></td>
 </tr>
@@ -175,10 +175,10 @@
 	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/no.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
 	<td><a href="http://rfch.rocks/rf/" target="_blank">rfch.rocks</a></td>
 	<td>18332</td>
-	<td>Скрыта форма ответа. "Request automated" при `HTML5` отправке. Дублируются посты при `Iframe` отправке.</td>
+	<td>Скрыта форма ответа. Проблема с удалением постов.</td>
 	<td>Tinyboard v0.9.6-dev-22</td>
 	<td>Old Recap</td>
 </tr>
@@ -311,10 +311,10 @@
 	<td></td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
 	<td><a href="https://lainchan.org/layer/index.html" target="_blank">lainchan.org</a></td>
 	<td>2963</td>
-	<td>Ругается при постинге, посты проходят. Троян на сайте!!!</td>
+	<td>Троян на сайте!!!</td>
 	<td>Tinyboard + vichan + 4.9.93</td>
 	<td></td>
 </tr>
@@ -484,10 +484,10 @@
 	<td>Yotsuba (модиф. Futaba)</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
-	<td><a href="http://www.ponychan.net/chan/pony" target="_blank">ponychan.net</a></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
+	<td><a href="http://www.ponychan.net/pony" target="_blank">ponychan.net</a></td>
 	<td></td>
-	<td></td>
+	<td>Встроенный апдейтер дублирует посты</td>
 	<td>Модиф. Tinyboard</td>
 </tr>
 <tr>
@@ -498,10 +498,10 @@
 	<td>Custom</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
 	<td><a href="http://8ch.net/b/" target="_blank">8ch.net</a></td>
 	<td></td>
-	<td></td>
+	<td>Некорректно удаляются посты.</td>
 	<td>Tinyboard + vichan</td>
 </tr>
 <tr>
@@ -526,10 +526,10 @@
 	<td>GazouBBS (модиф. Futaba)</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
 	<td><a href="http://mlpg.co/co" target="_blank">mlpg.co</a></td>
 	<td></td>
-	<td>Постинг с ошибкой &mdash; "Your request looks automated".</td>
+	<td></td>
 	<td>Tinyboard + vichan</td>
 </tr>
 <tr>
