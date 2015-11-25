@@ -74,7 +74,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
 	<td><a href="http://board.everypony.ru/pony/" target="_blank">everypony.ru</a></td>
 	<td>292949</td>
-	<td>Постинг с ошибкой. Не работает инфинитискролл.</td>
+	<td>Постинг с ошибкой.</td>
 	<td>Kusaba</td>
 	<td>Old Recap</td>
 </tr>
