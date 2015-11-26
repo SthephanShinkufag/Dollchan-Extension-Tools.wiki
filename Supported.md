@@ -122,7 +122,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
 	<td><a href="http://0chan.cc/b/" target="_blank">0chan.cc</a></td>
 	<td>91498</td>
-	<td>Не видит встроенный youtube.</td>
+	<td></td>
 	<td>Модиф. Kusaba (0chan)</td>
 	<td>+</td>
 </tr>
