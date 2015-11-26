@@ -63,10 +63,10 @@
 	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
 	<td><a href="http://2--ch.ru/b/0.memhtml" target="_blank">2--ch.ru</a></td>
 	<td>480585</td>
-	<td>Не удаляются посты.</td>
+	<td></td>
 	<td>Модиф. Wakaba</td>
 	<td>+</td>
 </tr>
