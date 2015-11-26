@@ -2,6 +2,8 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js)  &mdash;  пока только для `Firefox Nightly`!
 
+[2015.11.26](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7b2d9405604c9df6534af998f8bf359e0745c63b/Dollchan_Extension_Tools.user.js)
+
 >
 * Детект своих постов там, где это реализовано в движке: `2ch.hk`, `4chan.org`, `2--ch.ru`, Tinyboard-доски. >>Ссылки на ваши посты помечаются как `(You)`.
 * Исправлен постинг в тредах на Tinyboard-досках, ошибка "You like a bot" больше не мешает. Исправлены проблемы с кешированием.
