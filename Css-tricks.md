@@ -58,6 +58,11 @@ body { margin: auto; width: 1000px; }
 .de-page-num { display: none; }
 ```
 
+**Как отключить панель слева при разворачивании треда?**
+```css
+#de-thr-navpanel { display: none !important; }
+```
+
 **Как убрать рамку вокруг >>ссылок при наведении?**
 
 ```css
