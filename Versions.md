@@ -3,7 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js)  &mdash;  пока только для `Firefox Nightly`!
 
 
-[2015.11.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/cf0d3f4e50460a1107a3f531b00c05dc781fa851/Dollchan_Extension_Tools.user.js)
+[2015.11.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/0231d99f7aef44de5e5129ecfd55d83e4bc986ea/Dollchan_Extension_Tools.user.js)
 
 >
 * Исправлена утечка памяти, связанная с ajax-загрузкой.
