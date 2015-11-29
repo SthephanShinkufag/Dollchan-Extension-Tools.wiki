@@ -2,6 +2,15 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js)  &mdash;  пока только для `Firefox Nightly`!
 
+
+[2015.11.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/cf0d3f4e50460a1107a3f531b00c05dc781fa851/Dollchan_Extension_Tools.user.js)
+
+>
+* Исправлена утечка памяти, связанная с ajax-загрузкой.
+* Сообщения о причинах скрытия теперь хранятся в sessionStorage и всегда отображаются в заголовках постов.
+* Исправлены проблемы с постингом и обновлением Избранного.
+* Исправлена загрузка страниц в хроморасширении.
+
 [2015.11.26](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7b2d9405604c9df6534af998f8bf359e0745c63b/Dollchan_Extension_Tools.user.js)
 
 >
