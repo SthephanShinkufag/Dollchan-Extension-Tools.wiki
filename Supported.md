@@ -533,10 +533,10 @@
 	<td>Tinyboard + vichan</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
 	<td><a href="http://ernstchan.com/b" target="_blank">ernstchan.com</a></td>
 	<td>77539</td>
-	<td>Не работают кнопки на панели.</td>
+	<td></td>
 	<td>Phutaba</td>
 </tr>
 </tbody>
