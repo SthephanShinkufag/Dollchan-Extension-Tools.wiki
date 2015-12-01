@@ -2,7 +2,7 @@
 
 Скрипт работает на имиджбордах, основанных на двух популярных движках - [Wakaba](http://lurkmore.to/Wakaba) и [Kusaba](http://kusabax.cultnet.net/), а также их производных ([Tinyboard](http://tinyboard.org/)), и прочих движках, генерирующих схожий html код, распознаваемый парсером скрипта, без критических изменений и модификаций со стороны администрации. В остальных случаях скрипт будет самостоятельно блокироваться, либо будет работать некорректно.
 
-Состояние работы скрипта для отечественных имиджбордов на **2015.11.26**:
+Состояние работы скрипта для отечественных имиджбордов на **2015.12.01**:
 
 <table>
 <tbody>
@@ -484,10 +484,10 @@
 	<td>Yotsuba (модиф. Futaba)</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
 	<td><a href="http://dat.2chan.net/b/" target="_blank">2chan.net</a></td>
 	<td>71279856</td>
-	<td>Нет размеров картинок.</td>
+	<td></td>
 	<td>GazouBBS (модиф. Futaba)</td>
 </tr>
 <tr>
