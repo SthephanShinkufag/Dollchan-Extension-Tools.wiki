@@ -3,7 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js)  &mdash;  пока только для `Firefox Nightly`!
 
 >
-* Скоро! Разрабатывается [Firefox-расширение](4750e24ae70d6897b0f9072dc7350ff581d17ec2).
+* Скоро! Разрабатывается [Firefox-расширение](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/commit/4750e24ae70d6897b0f9072dc7350ff581d17ec2).
 * Исправлено раскрытие картинок на бордах, где не указан их размер (напр. [2chan](http://dat.2chan.net/b)). Картинки при раскрытии сначала загружаются полностью, а потом корректно разворачиваются.
 
 [2015.11.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/0231d99f7aef44de5e5129ecfd55d83e4bc986ea/Dollchan_Extension_Tools.user.js)
