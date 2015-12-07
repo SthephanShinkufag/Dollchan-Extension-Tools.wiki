@@ -157,6 +157,12 @@ pre { max-width: 960px; overflow: auto; background: #FFF2E6; }
 .post.reply .post-message { max-height: initial !important; }
 ```
 
+**Надоело скроллить вайп-посты! Как вернуть скроллы в длинных сообщениях?**
+
+```css
+.post.reply .post-message { max-height: 600px !important; }
+```
+
 **Как сделать, чтобы новые посты подкрашивались оранжевым, а не синим?**
 
 ```css
