@@ -47,10 +47,10 @@
 	<td></td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
 	<td><a href="https://ponyach.ru/b/" target="_blank">ponyach.ru</a></td>
 	<td>1557211</td>
-	<td>Некорректно отображаются кнопки. Не редактируются посты.</td>
+	<td>Не редактируются посты.</td>
 	<td>Модиф. Kusaba + Кукла</td>
 	<td>+</td>
 </tr>
