@@ -2,7 +2,7 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js)  &mdash;  пока только для `Firefox Nightly`!
 
-[2016.3.9](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/0589e4ebb8cef30c5da79817344a813c298f8c72/Dollchan_Extension_Tools.user.js)
+[2016.3.9](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4f933e01d9037791dddea590d8049c147d33677b/Dollchan_Extension_Tools.user.js)
 
 >
 * В закрытых (залоченных) тредах апдейтер тредов теперь отключается.
