@@ -2,6 +2,12 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js)  &mdash;  пока только для `Firefox Nightly`!
 
+>
+* `2ch.hk`: фикс для капчи, исправлены ссылки на картинки.
+* При клике на номер поста в быстрый ответ добавляется перенос строки.
+* Исправлен google-поиск картинок.
+* Исправлены просмотр `.webm` и синхронизация громкости.
+
 [2015.12.16](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e37b8faf976af85cfdc5390bd6e40929fb2a33b8/Dollchan_Extension_Tools.user.js)
 
 >
