@@ -2,6 +2,9 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45 и выше.
 
+>
+* Новая опция: "Общее" > "Всегда скроллить в топ на доске". При отключенной опции скролл запоминается и в треде, и на доске.
+
 [2016.3.9](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4f933e01d9037791dddea590d8049c147d33677b/Dollchan_Extension_Tools.user.js)
 
 >
