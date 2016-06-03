@@ -3,6 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45 и выше.
 
 >
+* Для `2ch.hk` и `4chan.org` в треде теперь показывается количество постеров на панели скрипта.
 * Поддержка `ES6` в `Chrome`.
 * В окне `Избранное` блоки тредов с одной бордой теперь сворачиваются и разворачиваются по клику.
 * Исправлен ввод капчи при украинской раскладке.
