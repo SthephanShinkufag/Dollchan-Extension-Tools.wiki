@@ -2,7 +2,7 @@
 
 Скрипт работает на имиджбордах, основанных на двух популярных движках - [Wakaba](http://lurkmore.to/Wakaba) и [Kusaba](http://kusabax.cultnet.net/), а также их производных ([Tinyboard](http://tinyboard.org/)), и прочих движках, генерирующих схожий html код, распознаваемый парсером скрипта, без критических изменений и модификаций со стороны администрации. В остальных случаях скрипт будет самостоятельно блокироваться, либо будет работать некорректно.
 
-Состояние работы скрипта для отечественных имиджбордов на **2015.12.01**:
+Состояние работы скрипта для отечественных имиджбордов на **2016.06.07**:
 
 <table>
 <tbody>
@@ -83,7 +83,7 @@
 	<td><a href="http://uchan.to/b/" target="_blank">uchan.to</a></td>
 	<td>283534</td>
 	<td></td>
-	<td>Модиф. Wakaba</td>
+	<td>Модиф. Wakaba + кукла</td>
 	<td></td>
 </tr>
 <tr>
@@ -141,6 +141,14 @@
 	<td>Несовместимый движок.</td>
 	<td>Custom</td>
 	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/no.gif"></td>
+	<td><a href="http://allchan.su/b" target="_blank">allchan.su</a></td>
+	<td>38556</td>
+	<td>Несовместимый движок.</td>
+	<td>ololord.js</td>
+	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
@@ -219,7 +227,7 @@
 	<td><a href="http://lampach.net/r/" target="_blank">lampach.net</a></td>
 	<td>6251</td>
 	<td>Ошибка инициализации.</td>
-	<td>TinyIB</td>
+	<td>Модиф. TinyIB</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -271,6 +279,22 @@
 	<td>+</td>
 </tr>
 <tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
+	<td><a href="http://zerochan.ru/b/" target="_blank">zerochan.ru</a></td>
+	<td>3975</td>
+	<td></td>
+	<td>Модиф. Kusaba (0chan)</td>
+	<td>+</td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/no.gif"></td>
+	<td><a href="http://tumba.ch/b/" target="_blank">tumba.ch</a></td>
+	<td>3416</td>
+	<td>Несовместимый движок.</td>
+	<td>Модиф. ololord.js</td>
+	<td>+</td>
+</tr>
+<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
 	<td><a href="http://klinchan.net/" target="_blank">klinchan.net</a></td>
 	<td>2377</td>
@@ -284,6 +308,14 @@
 	<td>2233</td>
 	<td>Несовместимый движок.</td>
 	<td>Monaba 2.4.5 (on Haskell)</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/no.gif"></td>
+	<td><a href="http://ozuchan.ru/ba/" target="_blank">ozuchan.ru</a></td>
+	<td>1327</td>
+	<td>Ошибка инициализации</td>
+	<td>Модиф. TinyIB</td>
 	<td></td>
 </tr>
 <tr>
@@ -340,7 +372,7 @@
 	<td>273</td>
 	<td>Несовместимый движок.</td>
 	<td>Bakaba (on Ruby)</td>
-	<td>Recap</td>
+	<td>Old Recap</td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
@@ -374,7 +406,7 @@
 <table>
 <tbody>
 <tr>
-	<th></th>
+	<th>OK</th>
 	<th>Адрес</th>
 	<th>Постов в /b</th>
 	<th>Особенности</th>
@@ -383,65 +415,58 @@
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
 	<td><a href="http://boards.4chan.org/b/" target="_blank">4chan.org</a></td>
-	<td>653861012</td>
+	<td>688364715</td>
 	<td></td>
 	<td>Yotsuba (модиф. Futaba)</td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
 	<td><a href="http://dat.2chan.net/b/" target="_blank">2chan.net</a></td>
-	<td>71279856</td>
+	<td>71640572</td>
 	<td></td>
 	<td>GazouBBS (модиф. Futaba)</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
-	<td><a href="http://www.ponychan.net/pony" target="_blank">ponychan.net</a></td>
-	<td>36812089</td>
-	<td>Ошибка при постинге: "SyntaxError: JSON.parse:". Встроенный апдейтер дублирует посты.</td>
-	<td>Модиф. Tinyboard</td>
-</tr>
-<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
 	<td><a href="http://krautchan.net/int/" target="_blank">krautchan.net</a></td>
-	<td>31960662</td>
+	<td>35077353</td>
 	<td></td>
 	<td>Custom</td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
 	<td><a href="http://8ch.net/b/" target="_blank">8ch.net</a></td>
-	<td>4818378</td>
+	<td>5843857</td>
 	<td>Некорректно удаляются посты.</td>
 	<td>Tinyboard + vichan</td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
 	<td><a href="http://www.diochan.com/b/" target="_blank">diochan.com</a></td>
-	<td>2695976</td>
+	<td>2771031</td>
 	<td></td>
 	<td>Модиф. Kusaba</td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
 	<td><a href="http://niuchan.org/rd/" target="_blank">niuchan.org</a></td>
-	<td>319796</td>
+	<td>343362</td>
 	<td></td>
 	<td>Kusaba X</td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
-	<td><a href="http://mlpg.co/co" target="_blank">mlpg.co</a></td>
-	<td>12403</td>
+	<td><a href="http://ernstchan.com/b" target="_blank">ernstchan.com</a></td>
+	<td>79611</td>
 	<td></td>
-	<td>Tinyboard + vichan</td>
+	<td>Phutaba</td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
-	<td><a href="http://ernstchan.com/b" target="_blank">ernstchan.com</a></td>
-	<td>77539</td>
+	<td><a href="http://mlpg.co/co" target="_blank">mlpg.co</a></td>
+	<td>12659</td>
 	<td></td>
-	<td>Phutaba</td>
+	<td>Tinyboard + vichan 4.9.93</td>
 </tr>
 </tbody>
 </table>
