@@ -43,7 +43,7 @@
 	<td><a href="http://syn-ch.com/b/" target="_blank">syn-ch.com</a></td>
 	<td>3399587</td>
 	<td>Некорректно удаляются посты.</td>
-	<td>Модиф. Tinyboard v5.0.1</td>
+	<td>Мод. Tinyboard v5.0.1</td>
 	<td></td>
 </tr>
 <tr>
@@ -51,7 +51,7 @@
 	<td><a href="https://ponyach.ru/b/" target="_blank">ponyach.ru</a></td>
 	<td>1688332</td>
 	<td>Не редактируются посты.</td>
-	<td>Модиф. Kusaba + Кукла</td>
+	<td>Мод. Kusaba + Кукла</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@
 	<td><a href="http://2chru.net/b" target="_blank">2chru.net</a></td>
 	<td>1639088</td>
 	<td></td>
-	<td>Модиф. Wakaba</td>
+	<td>Мод. Wakaba</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@
 	<td><a href="http://2--ch.ru/b/0.memhtml" target="_blank">2--ch.ru</a></td>
 	<td>534393</td>
 	<td></td>
-	<td>Модиф. Wakaba</td>
+	<td>Мод. Wakaba</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -83,7 +83,7 @@
 	<td><a href="http://uchan.to/b/" target="_blank">uchan.to</a></td>
 	<td>283534</td>
 	<td></td>
-	<td>Модиф. Wakaba + кукла</td>
+	<td>Мод. Wakaba + кукла</td>
 	<td></td>
 </tr>
 <tr>
@@ -107,7 +107,7 @@
 	<td><a href="http://www.0-chan.ru/b/" target="_blank">0-chan.ru</a></td>
 	<td>99003</td>
 	<td></td>
-	<td>Модиф. Kusaba (0chan)</td>
+	<td>Мод. Kusaba (0chan)</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -115,7 +115,7 @@
 	<td><a href="http://410chan.org/b/" target="_blank">410chan.org</a></td>
 	<td>90812</td>
 	<td></td>
-	<td>Модиф. Kusaba</td>
+	<td>Мод. Kusaba</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -123,7 +123,7 @@
 	<td><a href="http://02ch.net/b/" target="_blank">02ch.net</a></td>
 	<td>65158</td>
 	<td></td>
-	<td>Модиф. Wakaba 3.0.9</td>
+	<td>Мод. Wakaba 3.0.9</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -155,7 +155,7 @@
 	<td><a href="http://dva-ch.net/b/" target="_blank">dva-ch.net</a></td>
 	<td>29416</td>
 	<td></td>
-	<td>Модиф. Wakaba</td>
+	<td>Мод. Wakaba</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -164,6 +164,14 @@
 	<td>22859</td>
 	<td>Скрыта форма ответа. Проблема с удалением постов.</td>
 	<td>Tinyboard v0.9.6-dev-22</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
+	<td><a href="https://chaos.fm/b/wakaba.html" target="_blank">chaos.fm</a></td>
+	<td>23079</td>
+	<td></td>
+	<td>wakaba 3.0.9</td>
 	<td></td>
 </tr>
 <tr>
@@ -195,7 +203,7 @@
 	<td><a href="http://sibirchan.ru/b/" target="_blank">sibirchan.ru</a></td>
 	<td>12292</td>
 	<td>Ошибка инициализации.</td>
-	<td>Модиф. Kusaba</td>
+	<td>Мод. Kusaba</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -203,7 +211,7 @@
 	<td><a href="http://a-chan.org/b/" target="_blank">a-chan.org</a></td>
 	<td>12212</td>
 	<td>Ошибка инициализации на доске.</td>
-	<td>Модиф. Kusaba X 0.9.3</td>
+	<td>Мод. Kusaba X 0.9.3</td>
 	<td></td>
 </tr>
 <tr>
@@ -223,11 +231,11 @@
 	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/no.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
 	<td><a href="http://lampach.net/r/" target="_blank">lampach.net</a></td>
 	<td>6251</td>
-	<td>Ошибка инициализации.</td>
-	<td>Модиф. TinyIB</td>
+	<td>Не раскрываются картинки в оп-постах.</td>
+	<td>TinyIB</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -283,7 +291,7 @@
 	<td><a href="http://zerochan.ru/b/" target="_blank">zerochan.ru</a></td>
 	<td>3975</td>
 	<td></td>
-	<td>Модиф. Kusaba (0chan)</td>
+	<td>Мод. Kusaba (0chan)</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -291,7 +299,7 @@
 	<td><a href="http://tumba.ch/b/" target="_blank">tumba.ch</a></td>
 	<td>3416</td>
 	<td>Несовместимый движок.</td>
-	<td>Модиф. ololord.js</td>
+	<td>Мод. ololord.js</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -311,12 +319,12 @@
 	<td></td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/no.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
 	<td><a href="http://ozuchan.ru/ba/" target="_blank">ozuchan.ru</a></td>
 	<td>1327</td>
-	<td>Ошибка инициализации</td>
-	<td>Модиф. TinyIB</td>
-	<td></td>
+	<td>Не раскрываются картинки.</td>
+	<td>TinyIB</td>
+	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
@@ -327,11 +335,19 @@
 	<td></td>
 </tr>
 <tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/no.gif"></td>
+	<td><a href="http://0nyan.ml/b/" target="_blank">0nyan.ml</a></td>
+	<td>806</td>
+	<td>Несовместимый движок.</td>
+	<td>Мод. TinyIb</td>
+	<td></td>
+</tr>
+<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
 	<td><a href="http://23ch.ru/b/" target="_blank">23ch.ru</a></td>
 	<td>446</td>
-	<td>Некорректно отправляются посты. Дублируется карта ответов. Некорректно позиционируются превью. Ошидбки в форме. Не удаляются посты.</td>
-	<td>Модиф. Tinyboard</td>
+	<td>Некорректно отправляются посты. Дублируется карта ответов. Некорректно позиционируются превью. Ошибки в форме. Не удаляются посты.</td>
+	<td>Мод. Tinyboard</td>
 	<td></td>
 </tr>
 <tr>
@@ -339,7 +355,7 @@
 	<td><a href="http://www.2chan.su/b/" target="_blank">www.2chan.su</a></td>
 	<td>436</td>
 	<td>Борда закрыта для постинга.</td>
-	<td>Модиф. Kusaba (0chan)</td>
+	<td>Мод. Kusaba (0chan)</td>
 	<td></td>
 </tr>
 <tr>
@@ -355,7 +371,7 @@
 	<td><a href="https://touhouchan.org/hs/" target="_blank">touhouchan.org</a></td>
 	<td>387</td>
 	<td>Не детектируются поля формы. Не удаляется встроенный youtube.</td>
-	<td>Модиф. Wakaba</td>
+	<td>Мод. Wakaba</td>
 	<td></td>
 </tr>
 <tr>
@@ -375,11 +391,19 @@
 	<td>Old Recap</td>
 </tr>
 <tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/no.gif"></td>
+	<td><a href="https://ech.su/b/" target="_blank">ech.su</a></td>
+	<td>186</td>
+	<td>Ошибка инициализации</td>
+	<td>Kusaba</td>
+	<td>Recap</td>
+</tr>
+<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
 	<td><a href="http://dvach.hut2.ru/b/" target="_blank">dvach.hut2.ru</a></td>
 	<td>158</td>
 	<td>Не скрываются родные кнопки. Не детектируются поля формы.</td>
-	<td>Модиф. Wakaba</td>
+	<td>Мод. Wakaba</td>
 	<td></td>
 </tr>
 <tr>
@@ -417,14 +441,14 @@
 	<td><a href="http://boards.4chan.org/b/" target="_blank">4chan.org</a></td>
 	<td>688364715</td>
 	<td></td>
-	<td>Yotsuba (модиф. Futaba)</td>
+	<td>Yotsuba (мод. Futaba)</td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
 	<td><a href="http://dat.2chan.net/b/" target="_blank">2chan.net</a></td>
 	<td>71640572</td>
 	<td></td>
-	<td>GazouBBS (модиф. Futaba)</td>
+	<td>GazouBBS (мод. Futaba)</td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
@@ -445,7 +469,7 @@
 	<td><a href="http://www.diochan.com/b/" target="_blank">diochan.com</a></td>
 	<td>2771031</td>
 	<td></td>
-	<td>Модиф. Kusaba</td>
+	<td>Мод. Kusaba</td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
