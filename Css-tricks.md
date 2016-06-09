@@ -69,16 +69,43 @@ body { margin: auto; width: 1000px; }
 .de-link-parent { outline: none !important; }
 ```
 
+**Как убрать причины скрытия постов? _autohide #blabla(...)_**
+
+```css
+.de-post-note { display: none; }
+```
+
 **Как убрать ">>" перед кнопкой ">> [Получить новые посты]"?**
 
 ```css
 .de-thread-updater:before { content: ">> " }
 ```
 
+**Как сделать квадратные скобки в ссылках на оп-посты? >>123456[OP]**
+
+```css
+.de-ref-op::after { content: " [OP]"; }
+.de-ref-op.de-ref-my::after { content: " [OP](You)"; }
+```
+
+**Как убрать пометку (You) у ссылок на ваши посты?**
+
+```css
+.de-ref-my::after { content: none; }
+.de-ref-del.de-ref-my::after { content: " (Del)"; }
+.de-ref-op.de-ref-my::after { content: " (OP)"; }
+```
+
 **Как сделать поворот на 90º раскрытых по центру картинок/вебм?**
 
 ```css
 .de-img-center { transform: rotate(90deg); }
+```
+
+**Как убрать со страницы удаленные модератором (или кем-то) посты?**
+
+```css
+.de-wrap-removed { display: none; }
 ```
 
 **Как убрать кнопку "edit" на доброчане?**
