@@ -2,7 +2,7 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
-[2016.3.9](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4fa6676a80abdcc340a0e3b1b610094be40551b0/Dollchan_Extension_Tools.user.js)
+[2016.6.9](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4fa6676a80abdcc340a0e3b1b610094be40551b0/Dollchan_Extension_Tools.user.js)
 
 >
 * На досках, позволяющих идентифицировать ваши посты, они теперь помечаются зеленой рамкой. Новая опция: `"Посты"` > `"Выделять зеленым мои посты"`.
