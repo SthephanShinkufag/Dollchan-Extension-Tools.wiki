@@ -12,7 +12,7 @@
 * [Руководство по корректировке времени](wiki/settings-time-ru)
 * [CSS трюки](wiki/css-tricks)
 
-Текущее обсуждение скрипта доступно на <a href="http://iichan.hk/b/res/3776131.html" rel="noreferrer">iichan.hk</a>.
+Текущее обсуждение скрипта доступно на <a href="http://iichan.hk/b/res/4065720.html" rel="noreferrer">iichan.hk</a>.
 
 Сообщения об ошибках в работе и прочие пожелания желательно оставлять в [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Пожалуйста! Прежде чем написать обращение, прочитайте [руководство по написанию](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Issue-writing-guidelines) обращения, и определитесь с его [типом](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/How_to_use_issue_tags).
 
