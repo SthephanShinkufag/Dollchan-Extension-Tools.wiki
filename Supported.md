@@ -343,6 +343,14 @@
 	<td></td>
 </tr>
 <tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
+	<td><a href="http://0chan.eu/b/" target="_blank">0chan.eu</a></td>
+	<td>729</td>
+	<td></td>
+	<td>Мод. Kusaba (0chan)</td>
+	<td>Мята</td>
+</tr>
+<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
 	<td><a href="http://23ch.ru/b/" target="_blank">23ch.ru</a></td>
 	<td>446</td>
