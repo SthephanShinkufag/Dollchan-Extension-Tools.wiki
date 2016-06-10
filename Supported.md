@@ -119,20 +119,20 @@
 	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
-	<td><a href="http://02ch.net/b/" target="_blank">02ch.net</a></td>
-	<td>65158</td>
-	<td></td>
-	<td>Мод. Wakaba 3.0.9</td>
-	<td>+</td>
-</tr>
-<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/no.gif"></td>
 	<td><a href="http://horochan.ru/b" target="_blank">horochan.ru</a></td>
 	<td>75025</td>
 	<td>Несовместимый движок.</td>
 	<td>Harmony</td>
 	<td>Recap</td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
+	<td><a href="http://02ch.net/b/" target="_blank">02ch.net</a></td>
+	<td>65158</td>
+	<td></td>
+	<td>Мод. Wakaba 3.0.9</td>
+	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/no.gif"></td>
@@ -159,19 +159,19 @@
 	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
-	<td><a href="http://rfch.rocks/rf/" target="_blank">rfch.rocks</a></td>
-	<td>22859</td>
-	<td>Скрыта форма ответа. Проблема с удалением постов.</td>
-	<td>Tinyboard v0.9.6-dev-22</td>
-	<td></td>
-</tr>
-<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
 	<td><a href="https://chaos.fm/b/wakaba.html" target="_blank">chaos.fm</a></td>
 	<td>23079</td>
 	<td></td>
 	<td>wakaba 3.0.9</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
+	<td><a href="http://rfch.rocks/rf/" target="_blank">rfch.rocks</a></td>
+	<td>22859</td>
+	<td>Скрыта форма ответа. Проблема с удалением постов.</td>
+	<td>Tinyboard v0.9.6-dev-22</td>
 	<td></td>
 </tr>
 <tr>
@@ -196,6 +196,14 @@
 	<td>15393</td>
 	<td>Ошибка инициализации.</td>
 	<td>Kusaba X 0.9</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
+	<td><a href="http://owlchan.ru/b/" target="_blank">owlchan.ru</a></td>
+	<td>13095</td>
+	<td></td>
+	<td>Мод. Kusaba</td>
 	<td></td>
 </tr>
 <tr>
@@ -321,7 +329,7 @@
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
 	<td><a href="http://ozuchan.ru/ba/" target="_blank">ozuchan.ru</a></td>
-	<td>1327</td>
+	<td>1808</td>
 	<td>Не раскрываются картинки.</td>
 	<td>TinyIB</td>
 	<td>+</td>
@@ -329,7 +337,7 @@
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
 	<td><a href="https://02ch.in/b/" target="_blank">02ch.in</a></td>
-	<td>1327</td>
+	<td>1330</td>
 	<td>Дублируется крата ответов.</td>
 	<td>Phutaba</td>
 	<td></td>
@@ -349,6 +357,14 @@
 	<td></td>
 	<td>Мод. Kusaba (0chan)</td>
 	<td>Мята</td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
+	<td><a href="http://openchannel.tk/b/" target="_blank">openchannel.tk</a></td>
+	<td>501</td>
+	<td></td>
+	<td>Kusaba x 0.9.3</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/warn.gif"></td>
@@ -391,6 +407,14 @@
 	<td>+</td>
 </tr>
 <tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
+	<td><a href="http://zenchan.hk/z/" target="_blank">zenchan.hk</a></td>
+	<td>309</td>
+	<td></td>
+	<td>Kusaba x 0.9.3</td>
+	<td>Old Recap</td>
+</tr>
+<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/no.gif"></td>
 	<td><a href="http://2so.ch/b" target="_blank">2so.ch</a></td>
 	<td>273</td>
@@ -427,7 +451,7 @@
 	<td><a href="http://2watch.in/b/" target="_blank">2watch.in</a></td>
 	<td>109</td>
 	<td></td>
-	<td>kusaba x 0.9 + Кукла</td>
+	<td>Kusaba x 0.9 + Кукла</td>
 	<td>+</td>
 </tr>
 </tbody>
