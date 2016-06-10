@@ -2,6 +2,9 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
+>
+* На `4chan.org` теперь используется альтернативная капча (с номерами домов).
+
 [2016.6.9](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4fa6676a80abdcc340a0e3b1b610094be40551b0/Dollchan_Extension_Tools.user.js)
 
 >
