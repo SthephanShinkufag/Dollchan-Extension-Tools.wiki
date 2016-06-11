@@ -39,17 +39,32 @@
 body { margin: auto; width: 1000px; }
 ```
 
-**Как закрепить панель скрипта наверху, как это было до выпила функции "Прикрепить главную панель"?**
+**Как закрепить панель скрипта наверху, как это было до выпила функции `"Прикрепить главную панель"`?**
 
 ```css
 #de-main { margin-top: 0; }
 #de-panel { position: static; width: auto; float: left; }
 ```
 
-**Как отключить приставку (OP) к >>ссылкам на оп-пост?**
+**Как отключить пометку `(OP)` у `>>ссылок` на оп-пост?**
 
 ```css
-.de-ref-op::after { content: ""; }
+.de-ref-op::after { content: none; }
+```
+
+**Как сделать квадратные скобки в `>>ссылках` на оп-пост`? `>>123456[OP]**
+
+```css
+.de-ref-op::after { content: " [OP]"; }
+.de-ref-op.de-ref-my::after { content: " [OP](You)"; }
+```
+
+**Как убрать пометку `(You)` у `>>ссылок` на ваши посты?**
+
+```css
+.de-ref-my::after { content: none; }
+.de-ref-del.de-ref-my::after { content: " (Del)"; }
+.de-ref-op.de-ref-my::after { content: " (OP)"; }
 ```
 
 **Как убрать надпись "Страница 1" при бесконечной прокрутке?**
@@ -58,30 +73,30 @@ body { margin: auto; width: 1000px; }
 .de-page-num { display: none; }
 ```
 
-**Как отключить панель слева при разворачивании треда?**
+**Как отключить панель навигации слева при разворачивании треда?**
 ```css
 #de-thr-navpanel { display: none !important; }
 ```
 
-**Как убрать рамку вокруг >>ссылок при наведении?**
+**Как убрать рамку вокруг `>>ссылок` при наведении?**
 
 ```css
 .de-link-parent { outline: none !important; }
 ```
 
-**Как убрать причины скрытия постов? _autohide #blabla(...)_**
+**Как убрать причины скрытия постов? `autohide #blabla(...)`**
 
 ```css
 .de-post-note { display: none; }
 ```
 
-**Как убрать ">>" перед кнопкой ">> [Получить новые посты]"?**
+**Как убрать `">>"` перед кнопкой `">> [Получить новые посты]"`?**
 
 ```css
-.de-thread-updater:before { content: ">> " }
+.de-thread-buttons::before { content: none; }
 ```
 
-**Как вернуть квадратные скобки вокруг счетчиков постов в `Избранном`?**
+**Как вернуть квадратные скобки `[123]` вокруг счетчиков постов в `Избранном`?**
 
 ```css
 .de-fav-inf-old::before {
@@ -96,21 +111,6 @@ body { margin: auto; width: 1000px; }
 
 Вместо `black` подставьте свой цвет, например `#800000` для `iichan.hk`.
 
-**Как сделать квадратные скобки в ссылках на оп-посты? >>123456[OP]**
-
-```css
-.de-ref-op::after { content: " [OP]"; }
-.de-ref-op.de-ref-my::after { content: " [OP](You)"; }
-```
-
-**Как убрать пометку (You) у ссылок на ваши посты?**
-
-```css
-.de-ref-my::after { content: none; }
-.de-ref-del.de-ref-my::after { content: " (Del)"; }
-.de-ref-op.de-ref-my::after { content: " (OP)"; }
-```
-
 **Как сделать поворот на 90º раскрытых по центру картинок/вебм?**
 
 ```css
@@ -123,7 +123,7 @@ body { margin: auto; width: 1000px; }
 .de-wrap-removed { display: none; }
 ```
 
-**Как убрать кнопку "edit" на доброчане?**
+**Как убрать кнопку `"edit"` на доброчане?**
 
 ```css
 .edit_.icon { display: none; }
@@ -170,7 +170,7 @@ ID =
 
 ## iichan.hk
 
-**Как убрать ">>" перед постами?**
+**Как убрать `">>"` перед постами?**
 
 ```css
 .doubledash { display: none; }
