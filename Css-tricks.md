@@ -81,6 +81,21 @@ body { margin: auto; width: 1000px; }
 .de-thread-updater:before { content: ">> " }
 ```
 
+**Как добавить квадратные скобки вокруг счетчиков постов в `Избранном`?
+
+```css
+.de-fav-inf-old::before {
+    content: "[";
+    color: black;
+}
+.de-fav-inf-old::after {
+    content: "]";
+    color: black;
+}
+```
+
+Вместо `black` подставьте свой цвет, например `#800000` для `iichan.hk`.
+
 **Как сделать квадратные скобки в ссылках на оп-посты? >>123456[OP]**
 
 ```css
