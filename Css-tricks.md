@@ -205,7 +205,7 @@ pre { max-width: 960px; overflow: auto; background: #FFF2E6; }
 .post.reply .post-message { max-height: 600px !important; }
 ```
 
-**Как сделать, чтобы новые посты подкрашивались оранжевым, а не синим?**
+**Как сделать, чтобы новые посты подкрашивались оранжевым?**
 
 ```css
 .de-new-post { box-shadow: 6px 0px 2px -2px #F60, -6px 0px 2px -2px #F60 !important; }
