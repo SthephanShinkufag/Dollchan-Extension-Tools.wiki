@@ -52,7 +52,7 @@ body { margin: auto; width: 1000px; }
 .de-ref-op::after { content: none; }
 ```
 
-**Как сделать квадратные скобки в `>>ссылках` на оп-пост`? `>>123456[OP]`**
+**Как сделать квадратные скобки в `>>ссылках` на оп-пост? `>>123456[OP]`**
 
 ```css
 .de-ref-op::after { content: " [OP]"; }
@@ -67,7 +67,7 @@ body { margin: auto; width: 1000px; }
 .de-ref-op.de-ref-my::after { content: " (OP)"; }
 ```
 
-**Как убрать надпись "Страница 1" при бесконечной прокрутке?**
+**Как убрать надпись `"Страница 1"` при бесконечной прокрутке?**
 
 ```css
 .de-page-num { display: none; }
@@ -90,7 +90,7 @@ body { margin: auto; width: 1000px; }
 .de-post-note { display: none; }
 ```
 
-**Как убрать `">>"` перед кнопкой `">> [Получить новые посты]"`?**
+**Как убрать `>>` перед кнопкой `">> [Получить новые посты]"`?**
 
 ```css
 .de-thread-buttons::before { content: none; }
