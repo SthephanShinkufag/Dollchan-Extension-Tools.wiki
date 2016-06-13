@@ -3,6 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
 >
+* При навигации по картинкам теперь происходит прокрутка к их постам.
 * Добавлена опция `"Картинки"` > `"Получать заголовки webm из метаданных"`. По умолчанию отключена.
 * Убраны квадратные скобки у счетчиков постов `Избранном`. Как вернуть - см. [css-трюки](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/css-tricks).
 * На `4chan.org` исправлен фавикон при мигании.
