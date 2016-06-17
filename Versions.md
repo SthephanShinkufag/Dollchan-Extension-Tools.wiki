@@ -2,8 +2,11 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
+[2016.6.17](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/c37b51b132f84831c002720567922ba1f76a7aa1/Dollchan_Extension_Tools.user.js)
+
 >
 * При навигации по картинкам теперь происходит прокрутка к их постам.
+* При переходе в избранный тред к последнему посту из окна `Избранного`, при переходе по кнопке `>` к посту ютуб-ссылки в окне `Видео`, при навигации по картинкам, при клике по `>>ссылкам` &mdash; искомый пост оказывается по центру экрана, как при клавиатурной навигации.
 * Добавлена опция `"Картинки"` > `"Получать заголовки webm из метаданных"`. По умолчанию отключена.
 * Убраны квадратные скобки у счетчиков постов `Избранном`. Как вернуть - см. [css-трюки](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/css-tricks).
 * Теперь новые посты помечаются зеленым цветом, а посты пользователя синим.
