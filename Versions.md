@@ -2,6 +2,9 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
+>
+* Теперь, если отключить обе опции `"Выделять цветом мои посты"` и `"Помечать ссылки на мои посты как (You)"`, то история ваших постов стирается и больше не ведется.
+
 [2016.6.17](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/c37b51b132f84831c002720567922ba1f76a7aa1/Dollchan_Extension_Tools.user.js)
 
 >
