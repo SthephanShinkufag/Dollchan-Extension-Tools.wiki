@@ -3,6 +3,8 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
 >
+* Исправлено создание rarjpeg'ов.
+* Вкладка в окне Настроек теперь запоминается.
 * `410chan.org`: добавлена кнопка каталога.
 * `krautchan.net`: исправлена работа на страницах вида http://krautchan.net/board/int.
 * `dobrochan.ru`: исправлено удаление постов, загрузка постов с темой.
