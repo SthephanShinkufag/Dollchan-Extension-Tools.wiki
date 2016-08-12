@@ -46,6 +46,12 @@ body { margin: auto; width: 1000px; }
 #de-panel { position: static; width: auto; float: left; }
 ```
 
+**Как отключить счетчик постящих на панели скрипта, не трогая остальные счетчики?**
+
+```css
+#de-panel-info-acount { display: none; }
+```
+
 **Как отключить пометку `(OP)` у `>>ссылок` на оп-пост?**
 
 ```css
