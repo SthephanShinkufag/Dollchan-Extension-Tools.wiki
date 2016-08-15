@@ -1,18 +1,17 @@
+[[Read in russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/CSS-tricks)]
+
 # CSS tricks
 
 Some of users' wishes can be fullfilled with CSS.
 Here are some CSS tricks that you may find useful.<br>
-To apply them, open Settings (Alt+S) -> Common, enable "User CSS" and press Edit, paste the desired CSS and click Save.
+To apply them, open `"Settings"` `(Alt+S)` > `"Common"`, enable `"User CSS"` and press `"Edit"`, paste the desired CSS and click `"Save"`.
 
 **How to hide buttons on the panel?**
-
 ```css
 #ID { display: none; }
 ```
 
 where ID is:
-
-
 * "Hidden" &mdash; `de-panel-hid`
 * "Video links" &mdash; `de-panel-vid`
 * "Return to board" or "Go to previous page" &mdash; `de-panel-goback`
@@ -27,91 +26,72 @@ where ID is:
 * "Go to catalog" &mdash; `de-panel-catalog`
 * "Turn on\off the script" &mdash; `de-panel-enable`
 * "List of posts\images\posters in thread" (the whole thing) &mdash; `de-panel-info`
-* "List of posts in thread" &mdash; `de-panel-info-pcount`
-* "List of images in thread" &mdash; `de-panel-info-icount`
-* "List of posters in thread" &mdash; `de-panel-info-acount`
-	
 
 *Example CSS that hides all of them*<br>
-**!!NOTE**: if you closed the settings window and can't open it again because you disabled the button (#de-panel-cfg) with the CSS below, press Alt+S to open the settings window.
+**!!NOTE**: if you closed the settings window and can't open it again because you disabled the button (#de-panel-cfg) with the CSS below, press `Alt+S` to open the `"Settings"` window.
 ```css
-#de-panel-cfg, #de-panel-fav, #de-panel-hid, #de-panel-refresh, #de-panel-vid, #de-panel-goback, #de-panel-gonext, #de-panel-goup, #de-panel-godown, #de-panel-expimg, #de-panel-maskimg, #de-panel-preimg, #de-panel-savethr, #de-panel-audio-off, #de-panel-catalog, #de-panel-info, #de-panel-info-pcount, #de-panel-info-icount, #de-panel-info-acount, #de-panel-enable {display:none!important;}
+#de-panel-cfg, #de-panel-fav, #de-panel-hid, #de-panel-refresh, #de-panel-vid, #de-panel-goback, #de-panel-gonext, #de-panel-goup, #de-panel-godown, #de-panel-expimg, #de-panel-maskimg, #de-panel-preimg, #de-panel-savethr, #de-panel-upd-on, #de-panel-upd-off, #de-panel-audio-off, #de-panel-catalog, #de-panel-info, #de-panel-enable { display: none !important; }
 ```
 
+**How to disable the counter of posts\images\posters separately?**
 
+For posts:
+```css
+#de-panel-info-pcount { display: none; }
+#de-panel-info-icount::before { content: none; }
+```
 
+For images:
+```css
+#de-panel-info-icount { display: none; }
+#de-panel-info-acount:not(:empty)::before { content: none; }
+```
 
-**How to position the panel in the center of the browser window?**
- 
+For posters:
+```css
+#de-panel-info-acount { display: none; }
+```
+
+**How to place the panel in center of a browser window?**
 ```css
 #de-panel { right: 50%; transform: translateX(50%); border-radius: 15px 15px 0px 0px; }
 ```
 
-**How to position the thread in the center of the browser window?**
-
+**How to place the thread in center of a browser window?**
 ```css
 body { margin: auto; width: 1000px; }
 ```
 
 **How to lock the panel on top of the thread above the OP?**
-
 ```css
 #de-main { margin-top: 0; }
 #de-panel { position: static; width: auto; float: left; }
 ```
 
-**How to disable the counter of posts/images/posters in a thread?**
-
-For posts:
-```css
-#de-panel-info-pcount { display: none; }
-```
-For images:
-```css
-#de-panel-info-icount { display: none; }
-```
-For posters:
-```css
-#de-panel-info-acount { display: none; }
-```
-Note: to remove the slashes (/) in the list of posts/images/posters in the thread, use:
-```css
-#de-panel-info-icount:not(:empty)::before {
-    content: none;}
-```
-```css
-	#de-panel-info-acount:not(:empty)::before {
-    content: none;}
-```
-
 **How to remove the `(OP)` tag from `>>links` to the OP?**
-
 ```css
 .de-ref-op::after { content: none; }
 ```
 
 **How to make squared brackets in `>>links` to the OP? `>>123456[OP]`**
-
 ```css
 .de-ref-op::after { content: " [OP]"; }
 .de-ref-op.de-ref-my::after { content: " [OP](You)"; }
 ```
 
 **How to remove the `(You)` tag from `>>links` to my posts?**
-
 ```css
 .de-ref-my::after { content: none; }
 .de-ref-del.de-ref-my::after { content: " (Del)"; }
 .de-ref-op.de-ref-my::after { content: " (OP)"; }
 ```
 
-**How to remove the page number (`"Page 1"`) when infinite scrolling is on?**
-
+**How to remove the page number `"Page 1"` when infinite scrolling is enabled?**
 ```css
 .de-page-num { display: none; }
 ```
 
-**How to disable the navigation panel which shows up on expanding a thread?**
+**How to disable the navigation panel which shows up when thread is expanded?**
 ```css
 #de-thr-navpanel { display: none !important; }
 ```
@@ -131,7 +111,7 @@ Note: to remove the slashes (/) in the list of posts/images/posters in the threa
 .de-thread-buttons::before { content: none; }
 ```
 
-**How to restore the squared brackets `[123]` around post counters in `Favorites`?**
+**How to make the squared brackets `[123]` around post counters in `Favorites`?**
 ```css
 .de-fav-inf-old::before {
     content: "[";
@@ -144,7 +124,6 @@ Note: to remove the slashes (/) in the list of posts/images/posters in the threa
 ```
 Replace `black` with color of your choice, for example, `#800000` for `iichan.hk`.
 
-
 **How to rotate opened images\webms by 90º?**
 ```css
 .de-img-center { transform: rotate(90deg); }
@@ -155,20 +134,13 @@ Replace `black` with color of your choice, for example, `#800000` for `iichan.hk
 .de-wrap-removed { display: none; }
 ```
 
-**How to remove the `"edit"` button from dobrochan?**
-```css
-.edit_.icon { display: none; }
-```
-
 **How to restore the old "Magnifier" icon for the "Expand all images" button?**
 ```css
 #de-panel-expimg > .de-panel-svg { display: none; }
-
 #de-panel-expimg { background-image: url(data:image/gif;base64,R0lGODlhGQAZAIAAAPDw8P///yH5BAEAAAEALAAAAAAZABkAQAI9jI+pGwDn4GPL2Wep3rxXFEFel42mBE6kcYXqFqYnVc72jTPtS/KNr5OJOJMdq4diAXWvS065NNVwseehAAA7); background-repeat: no-repeat; background-position: center; }
 ```
 
 **How to customize post buttons' colours?**
-
 ```css
 .ID { color: yellow; fill: red; }
 ```
@@ -195,9 +167,7 @@ The following example changes all buttons' background to the flag of Ukraine:
 
 ***
 
-# Site-specific tricks
-
-
+# Site-specific CSS tricks
 
 ## iichan.hk and 4chan.org
 
@@ -219,19 +189,23 @@ pre { max-width: 960px; overflow: auto; background: #FFF2E6; }
 ## 2ch.hk
 
 **How to expand long posts without a scrollbar?**
-
 ```css
 .post.reply .post-message { max-height: initial !important; }
 ```
 
 **Tired of scrolling wipe posts! How to add a scrollbar for long posts?**
-
 ```css
 .post.reply .post-message { max-height: 600px !important; }
 ```
 
 **How to highlight new posts with an orange shadow?**
-
 ```css
 .de-new-post { box-shadow: 6px 0px 2px -2px #F60, -6px 0px 2px -2px #F60 !important; }
+```
+
+## dobrochan.com
+
+**How to remove the `"edit images"` button?**
+```css
+.edit_.icon { display: none; }
 ```
