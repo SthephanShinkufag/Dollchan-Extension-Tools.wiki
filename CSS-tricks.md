@@ -1,3 +1,5 @@
+[[Read in english](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/CSS-tricks-english)]
+
 # CSS трюки
 
 Некоторые из хотелок пользователей могут быть решены при помощи CSS.
