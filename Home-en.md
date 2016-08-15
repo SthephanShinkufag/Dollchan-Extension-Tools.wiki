@@ -7,7 +7,7 @@ Userscript has cross-browser and cross-board working scope. List of supported si
 * [Script installation](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/installation-en)
 * [Spells guide](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/spells-en)
 * [Time correction guide](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Settings-time-en)
-* [CSS tricks](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/CSS-tricks)
+* [CSS tricks](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/CSS-tricks-en)
 
 The current discussion about the script is going on [iichan.hk](http://iichan.hk/b/res/4065720.html). Don't hesitate to ask in English.
 
