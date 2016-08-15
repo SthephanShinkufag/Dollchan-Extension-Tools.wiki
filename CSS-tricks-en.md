@@ -1,4 +1,4 @@
-# CSS tricks english
+# CSS tricks
 
 Some of users' wishes can be fullfilled with CSS.
 Here are some CSS tricks that you may find useful.<br>
