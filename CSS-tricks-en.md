@@ -173,8 +173,13 @@ The following example changes all buttons' background to the flag of Ukraine:
 
 **How to remove the `">>"` before replies to the thread?**
 
+iichan:
 ```css
 .doubledash { display: none; }
+```
+4chan:
+```css
+.sideArrows { display: none; }
 ```
 
 **How to prevent the <nowiki>[code]</nowiki> blocks from streching the page and being wider than the post?**
