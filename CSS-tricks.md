@@ -172,8 +172,13 @@ body { margin: auto; width: 1000px; }
 ## iichan.hk и 4chan.org
 
 **Как убрать `">>"` перед постами?**
+iichan:
 ```css
 .doubledash { display: none; }
+```
+4chan:
+```css
+.sideArrows { display: none; }
 ```
 
 **Как сделать, чтобы код в тексте и блочный код не вылезали за посты?**
