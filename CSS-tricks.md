@@ -171,7 +171,7 @@ body { margin: auto; width: 1000px; }
 
 ## iichan.hk и 4chan.org
 
-**Как убрать `">>"` перед постами?**
+**Как убрать `">>"` перед постами?**<br>
 iichan:
 ```css
 .doubledash { display: none; }
