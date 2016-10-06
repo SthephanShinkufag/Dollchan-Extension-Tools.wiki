@@ -7,6 +7,7 @@
 * [Версии и изменения](wiki/versions)
 * [Поддерживаемые имиджборды](wiki/supported)
 * [Установка скрипта](wiki/installation)
+* [Dollchan API](wiki/dollchan-api)
 * [Руководство по спеллам (новый формат)](wiki/spells-ru)
 * [Руководство по спеллам (старый формат)](wiki/spells)
 * [Руководство по корректировке времени](wiki/settings-time-ru)
