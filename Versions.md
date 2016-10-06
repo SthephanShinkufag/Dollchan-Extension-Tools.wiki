@@ -2,6 +2,9 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
+>
+* Корректная подержка `brchan.org`.
+
 [2016.8.17](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/eebd72f97a8cc4135e74f0e5fd853d310a06f11f/Dollchan_Extension_Tools.user.js)
 
 >
