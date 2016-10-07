@@ -3,6 +3,8 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
 >
+* `iichan.hk`: корректная работа с архивными тредами. Если вы находитесь в живом треде, и автообновление обнаружило редирект в `/arch`, то оно автоматически отключается. Также, при заходе в архивный тред, автообновление отключено. Избранное при обновлении также детектирует архивные треды, и перемещает их в `/arch` с пометкой о закрытии.
+* Доступно [Dollchan API](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/dollchan-api) для работы с внешними скриптами. Пока содержит только событие появления новых постов: `newpost`.
 * Корректная подержка `brchan.org`.
 
 [2016.8.17](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/eebd72f97a8cc4135e74f0e5fd853d310a06f11f/Dollchan_Extension_Tools.user.js)
