@@ -3,6 +3,12 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
 >
+* 
+
+[2016.11.14](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/b4462414a9c6f082b2a25b624752fee0f8fb2d25/Dollchan_Extension_Tools.user.js)
+
+>
+* `2ch.hk`: исправлено отображение картинок и построение загруженных постов.
 * Исправлена ошибка, когда превью постов бесконечно загружалось, если пост или тред был удалён.
 * `iichan.hk`: корректная работа с архивными тредами. Если вы находитесь в живом треде, и автообновление обнаружило редирект в `/arch`, то оно автоматически отключается. Также, при заходе в архивный тред, автообновление отключено. Избранное при обновлении также детектирует архивные треды, и перемещает их в `/arch` с пометкой о закрытии.
 * Доступно [Dollchan API](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/dollchan-api) для работы с внешними скриптами. Пока содержит только событие появления новых постов: `newpost`.
