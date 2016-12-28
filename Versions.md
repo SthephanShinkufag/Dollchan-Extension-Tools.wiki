@@ -2,6 +2,8 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
+[2016.12.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3a05f45e9c5fdc1fcf51c590672ac13889001e85/Dollchan_Extension_Tools.user.js)
+
 >
 * Теперь `webm'`ки не грузятся в фоне, если их быстро закрывать или пролистывать. Их загрузка сразу прекращается.
 * При отключённой опции `"Кнопки для поиска картинок"`, они больше не появляются в постах, которые не видны с доски.
