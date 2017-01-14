@@ -2,6 +2,13 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
+>
+* Новая опция: `"Форма"` > `"4chan: альтернативная капча*"`. Позволяет выбирать тип капчи. Только для `4chan.org`.
+* Новая опция: `"Ссылки"` > `"Декодировать %D0%A5%D1 в ссылках*"`. Преобразовывает http://site.com/%D1%82%D0%B5%D1%81%D1%82/ в http://site.com/тест/.
+* `brchan.org`: теперь сажа детектируется правильно, убран родной счетчик постов, переименована кнопка "Создать тред" в списке тредов.
+* Новая опция: `"Картинки"` > `"Минимальная ширина webm (px)"`.
+* Исправлено хранение данных в chrome-расширении.
+
 [2016.12.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3a05f45e9c5fdc1fcf51c590672ac13889001e85/Dollchan_Extension_Tools.user.js)
 
 >
