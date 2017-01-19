@@ -428,6 +428,7 @@
 * `#exph[int](/src="\/images\/balls\/fi.png"/)` &mdash; скрыть на krautchan.net/int/ посты из Финляндии.
 * `#exph[po](/src="\/icons\/logos\/sion.png"/)` &mdash; скрыть на 2ch.hk посты со значком "Сионизм".
 * `(!#op & #exph(/# OP/))` &mdash; скрыть на 2ch.hk посты опа, не скрывая оп-пост.
+* `#exph(/title=".*?"> *Стикер/ig)` &mdash; скрывать посты со стикерами на `2ch.hk`.
 
 ***
 
