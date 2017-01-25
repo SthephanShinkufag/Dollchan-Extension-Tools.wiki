@@ -3,6 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
 >
+* New! В `Избранном` по кнопке `"Обновить"` теперь отображается количество ответов на ваши посты.
 * Иконка новых постов теперь в виде зеленого крестика вместо желтого.
 * `4chan`: исправлено сохранение тредов.
 * `2ch.hk`: исправлен переход в поле ввода капчи по нажатию `Tab`.
