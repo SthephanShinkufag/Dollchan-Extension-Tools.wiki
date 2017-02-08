@@ -111,6 +111,6 @@
 
 <h3 id="PaleMoon">Pale Moon</h3>
 
-1. Установите расширение [Greasemonkey v1.15](https://addons.mozilla.org/firefox/downloads/file/243212/greasemonkey-1.15-fx.xpi).
+1. Установите расширение [Greasemonkey](https://addons.mozilla.org/firefox/downloads/file/477129/greasemonkey-3.9beta2-fx.xpi) (ставьте по этой ссылке, а не с официальной страницы).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
