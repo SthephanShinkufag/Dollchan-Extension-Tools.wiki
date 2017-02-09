@@ -83,23 +83,10 @@
 
 <h3 id="Safari">Safari</h3>
 
-**Способ 1**:
-
 1. Установите расширение [Tampermonkey](https://safari.tampermonkey.net/tampermonkey.safariextz).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
-**Способ 2**:
-
-1. Установите расширение [NinjaKit](http://ss-o.net/safari/extension/NinjaKit.safariextz).
-
-2. Нажмите на появившуюся кнопку на панели инструментов.
-
-3. Выберите `Scripts` > `Dollchan Extension Tools` если у вас уже есть старая версия скрипта, либо `Scripts` > `Add new script`.
-
-4. Скопируйте содержимое скрипта в появившееся текстовое поле ввода, при необходимости заменив предыдущее содержимое.
-
-5. Нажмите кнопку `Save`.
 <hr>
 
 <h3 id="Maxthon">Maxthon</h3>
