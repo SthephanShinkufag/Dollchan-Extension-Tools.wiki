@@ -3,6 +3,8 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
 >
+* Исправлена работа в старых Safari (проверено в Safari 8, 9).
+* Исправлена работа в Palemoon/Firefox 27 (скрипт вешал браузер).
 * Поддержка `55chan.org`.
 * Расширенная опция `"Фильтры"` > `"Удалять скрытое"`: `['Откл.', 'Всё', 'Только посты', 'Только треды']`
 * `8ch.net`: исправлена ошибка с капчей. Теперь, если надо ввести капчу, она выводится в попапе.
