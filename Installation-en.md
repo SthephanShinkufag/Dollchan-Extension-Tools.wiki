@@ -83,23 +83,10 @@
 
 <h3 id="Safari">Safari</h3>
 
-**Method 1**:
-
 1. Install [Tampermonkey](https://safari.tampermonkey.net/tampermonkey.safariextz) extension.
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
-**Method 2**:
-
-1. Install [NinjaKit](http://ss-o.net/safari/extension/NinjaKit.safariextz) extension.
-
-2. Click the button that appears on the toolbar.
-
-3. Set `Scripts` > `Dollchan Extension Tools` if you already have an older script version, or `Scripts` > `Add new script`.
-
-4. Copy the script file contents into the text field. If necessary, replace the previous contents.
-
-5. Click `Save`.
 <hr>
 
 <h3 id="Maxthon">Maxthon</h3>
