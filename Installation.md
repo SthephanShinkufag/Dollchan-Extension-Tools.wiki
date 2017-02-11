@@ -86,7 +86,15 @@
 1. Установите расширение [Tampermonkey](https://safari.tampermonkey.net/tampermonkey.safariextz).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+<hr>
 
+<h3 id="Edge">Microsoft Edge</h3>
+
+**Требования**: версия 14 и выше.
+
+1. Установите расширение [Tampermonkey](https://www.microsoft.com/store/apps/9NBLGGH5162S).
+
+2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
 
 <h3 id="Maxthon">Maxthon</h3>
