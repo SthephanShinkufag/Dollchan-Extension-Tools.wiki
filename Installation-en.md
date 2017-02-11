@@ -81,12 +81,20 @@
 6. Paste `opera:config#UserPrefs|UserJavaScriptonHTTPS` into the address bar, enable `User JavaScript on HTTPS` and save your settings.
 <hr>
 
+<h3 id="Edge">Microsoft Edge</h3>
+
+**Requirements**: version 14 and higher.
+
+1. Install [Tampermonkey](https://www.microsoft.com/store/apps/9NBLGGH5162S).
+
+2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+<hr>
+
 <h3 id="Safari">Safari</h3>
 
 1. Install [Tampermonkey](https://safari.tampermonkey.net/tampermonkey.safariextz) extension.
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
-
 <hr>
 
 <h3 id="Maxthon">Maxthon</h3>
