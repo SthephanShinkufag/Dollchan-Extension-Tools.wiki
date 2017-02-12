@@ -91,9 +91,9 @@ API newpost зарегистрирован.
 					const src = data.data;
 					const ext = src.match(/\.([^&\.]+)(?:&|$)/i)[1];
 					console.log(ext + ' открыт:', src);
-					if(ext === 'webm') {
+					// if(ext === 'webm') {
 					/* your code */
-					}
+					// }
 					break;
 ```
 
