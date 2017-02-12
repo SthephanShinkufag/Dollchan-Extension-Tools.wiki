@@ -90,7 +90,7 @@ API newpost зарегистрирован.
 ```js
 	case 'expandmedia':
 		const src = data.data;
-		const ext = src.match(/\.([^&\.]+)(?:&|$)/i)[1];
+		const ext = src.split('.').pop();
 		console.log(ext + ' открыт:', src);
 		/* ваш код */
 		break;
