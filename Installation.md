@@ -1,4 +1,4 @@
-[[Read in english](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/installation-en)]
+[[Read in English](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/installation-en)]
 
 ## Поддерживаемые браузеры
 
