@@ -1,18 +1,18 @@
-[[Read in russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Settings-time-ru)]
+[[Read in Russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Settings-time-ru)]
 
 ## Time correction
 
-Allows to adjust imageboard time to your local time zone. These settings are located in the `Posts` tab.
+Allows adjusting the imageboard's time to your local time zone. These settings are located in the `Posts` tab.
 
 ### `Correct time in posts*` checkbox
 
-Enables/disables time correction. Changes are applied after page refresh.
+Enables/disables the time correction. Changes are applied after a page refresh.
 
 ### `Time difference` field
 
-Contains a difference in hours between time of posts on an imageboard and your local time. Examples:
-* `+2` &mdash; adds two hours to time of posts.
-* `-1` &mdash; subtracts one hour from time of posts.
+Contains a difference in hours between the time of posts on an imageboard and your local time. Examples:
+* `+2` &mdash; adds two hours to the time of posts.
+* `-1` &mdash; subtracts one hour from the time of posts.
 
 ### `Find pattern` field
 
@@ -32,11 +32,11 @@ Contains an expression to detect a time pattern on an imageboard. Elements of a 
 
 Find pattern examples:
 
-* If posts have date and time in `Fri 31 May 2013 11:22:26` format, then the corresponding expression will be `w+dd+m+yyyy+hh+ii+ss` to match `day of week` `space` `2 digits for date` `space` `month name` `space` `4 digits for year` `space` `2 digits for hours` `colon` `2 digits for minutes` `colon` `2 digits for seconds` pattern.
+* If posts have the date and time in a `Fri 31 May 2013 11:22:26` format, then the corresponding expression would be `w+dd+m+yyyy+hh+ii+ss` to match a `day of week` `space` `2 digits for date` `space` `month name` `space` `4 digits for year` `space` `2 digits for hours` `colon` `2 digits for minutes` `colon` `2 digits for seconds` pattern.
 
-* `05/31/13(Fri)03:41:35` corresponds to `nn+dd+yy+w+hh+ii+ss`. If seconds are omitted on some, but not all, boards, then the expression must be `nn+dd+yy+w+hh+ii+?s?s?`.
+* `05/31/13(Fri)03:41:35` corresponds to `nn+dd+yy+w+hh+ii+ss`. If seconds are omitted on some, but not all, boards, then the expression should be `nn+dd+yy+w+hh+ii+?s?s?`.
 
-* `2013-05-31 06:15:27` corresponds to `yyyy+nn+dd+hh+ii+ss`. If some boards also have microseconds value (which is not needed), e.g. `2013-05-31 06:15:27.295345`, the expression must be adjusted as follows: `yyyy+nn+dd+hh+ii+ss+?-?-?-?-?-?-?`.
+* `2013-05-31 06:15:27` corresponds to `yyyy+nn+dd+hh+ii+ss`. If some boards also have microseconds value (which is not needed), e.g. `2013-05-31 06:15:27.295345`, the expression should be adjusted as follows: `yyyy+nn+dd+hh+ii+ss+?-?-?-?-?-?-?`.
 
 Examples for some imageboards:
 
@@ -50,7 +50,7 @@ Examples for some imageboards:
 
 ### `Replace pattern` field
 
-This field is optional. It defines your preferred format for displaying date and time. May contain any symbols and pattern's elements, which will be replaced by corresponding values:
+This field is optional. It defines your preferred format for displaying the date and time. May contain any symbols and pattern elements, which will be replaced by corresponding values:
 
 * `_s` &mdash; seconds;
 * `_i` &mdash; minutes;
@@ -66,13 +66,13 @@ This field is optional. It defines your preferred format for displaying date and
 
 Replace pattern examples:
 
-* `_w _d _M _Y _h:_i:_s` will display date and time as `Mon 08 July 2013 09:52:50`
+* `_w _d _M _Y _h:_i:_s` displays the date and time as `Mon 08 July 2013 09:52:50`
 
-* `_Y-_n-_d _h:_i:_s` will display date and time as `2013-07-08 09:52:50`
+* `_Y-_n-_d _h:_i:_s` displays the date and time as `2013-07-08 09:52:50`
 
-* `_n/_d/_y(_w)_h:_i:_s` will display date and time as `07/08/13(Mon)09:52:50`
+* `_n/_d/_y(_w)_h:_i:_s` displays the date and time as `07/08/13(Mon)09:52:50`
 
-Examples of date and time display for some imageboards:
+Examples of the date and time display for some imageboards:
 
 * `0chan.hk` &mdash; `_w _Y _m _d _h:_i:_s`
 * `2ch.hk` &mdash; `_w _d _m _Y _h:_i:_s`
