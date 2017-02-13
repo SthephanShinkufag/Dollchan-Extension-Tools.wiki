@@ -1,0 +1,116 @@
+[[Read in Russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Dollchan-API)]
+
+This script provides an API for external scripts and applications.<br>
+To register an API consumer, you need to add the following code to your script:
+
+```js
+function getDollchanAPI() {
+	return new Promise((resolve, reject) => {
+		const dw = document.defaultView;
+		const onmessage = ({ data, ports }) => {
+			if(ports && ports.length === 1 && data === 'de-answer-api-message') {
+				clearTimeout(to);
+				dw.removeEventListener('message', onmessage);
+				resolve(ports[0]);
+			}
+		};
+		dw.addEventListener('message', onmessage);
+		dw.postMessage('de-request-api-message', '*');
+		const to = setTimeout(() => {
+			dw.removeEventListener('message', onmessage);
+			reject();
+		}, 5e3);
+	});
+}
+
+function runAPI() {
+	getDollchanAPI().then(port => {
+		port.onmessage = ({ data }) => {
+			switch(data.name) {
+				case 'registerapi':
+					for(let key in data.data) {
+						console.log(`API ${ key } ${
+							data.data[key] ? 'registered' : 'unavailable' }.`);
+					}
+					break;
+				case 'newpost':
+					console.log('New posts: ', data.data);
+					break;
+			 /* case '...': */
+			}
+		};
+		port.postMessage({ name: 'registerapi', data: ['newpost'] });
+	 /* port.postMessage({ name: 'registerapi', data: ['...'] }); */
+	}).catch(() => console.log('Old version of dollscript without API support.'));
+}
+
+setTimeout(runAPI, 0);
+```
+
+An `onmessage` event in the `runAPI` function will return a `data` object with the following properties:
+
+* `data.name` &mdash; event name,
+* `data.data` &mdash; data passed by an event.
+
+If the dollscript is installed, after execution you would see a list of supported APIs in the console. For example,
+
+```
+API newpost registered.
+```
+
+If you have an old version of the dollscript or it is disabled, you would see:
+
+```
+Old version of dollscript without API support.
+```
+
+## List of APIs
+
+### 1. `newpost` &mdash; new posts
+
+This event allows your application to monitor new posts added by the dollscript. API returns a `data` property with an array of new posts' numbers. For example:
+
+```js
+	case 'newpost':
+		console.log('New posts: ', data.data);
+		/* your code */
+		break;
+```
+
+When new posts arrive, you would see something like this in the console:
+
+```
+New posts:  Array [ 18649619, 18649619 ]
+```
+
+In place of `console.log` add your own code to process `data.data` array.
+
+### 2. `expandmedia` &mdash; image/webm expansion
+
+This event monitors jpg/png/gif/webm/mp4 expansion in post or by center. API returns a `data` property with a `src` attribute of an expanded picture/video. Example:
+
+```js
+	case 'expandmedia':
+		const src = data.data;
+		const ext = src.split('.').pop();
+		console.log(ext + ' expanded:', src);
+		/* your code */
+		break;
+```
+
+When an image/webm is expanded, you would see something like this in the console:
+
+```
+jpg expanded: /b/src/146459420/14869184607150.jpg
+png expanded: /b/src/146574543/14869060587720.png
+webm expanded: /b/src/146584803/14869150047100.webm
+```
+
+You can process selected content only by analyzing file extensions, for example:
+
+```js
+	if(ext === 'webm') {
+		const webmEl = document.querySelector(`video[src="${ src }"]`);
+		/* process webm file */
+	}
+```
