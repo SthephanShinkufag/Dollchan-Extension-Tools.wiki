@@ -1,4 +1,4 @@
-[[Read in english](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/CSS-tricks-en)]
+[[Read in English](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/CSS-tricks-en)]
 
 # CSS трюки
 
@@ -25,7 +25,7 @@
 * "Звуковое оповещение" &mdash; `de-panel-audio-off`
 * "Каталог" &mdash; `de-panel-catalog`
 * "Выключение скрипта" &mdash; `de-panel-enable`
-* "Счетчик постов\картинок\постящих" (целиком) &mdash; `de-panel-info`
+* "Счетчик постов/картинок/постящих" (целиком) &mdash; `de-panel-info`
 
 *Пример CSS, который скроет все кнопки*<br>
 **!!ВНИМАНИЕ**: если вы закрыли окно настроек и не можете их снова открыть из-за того, что код ниже скрыл кнопку `#de-panel-cfg`, нажмите `Alt+S`, чтобы открыть окно `"Настройки"`.
@@ -33,7 +33,7 @@
 #de-panel-cfg, #de-panel-fav, #de-panel-hid, #de-panel-refresh, #de-panel-vid, #de-panel-goback, #de-panel-gonext, #de-panel-goup, #de-panel-godown, #de-panel-expimg, #de-panel-maskimg, #de-panel-preimg, #de-panel-savethr, #de-panel-upd-on, #de-panel-upd-off, #de-panel-audio-off, #de-panel-catalog, #de-panel-info, #de-panel-enable { display: none !important; }
 ```
 
-**Как отдельно отключить счетчики постов\картинок\постящих?**
+**Как отдельно отключить счетчики постов/картинок/постящих?**
 
 Счетчик постов:
 ```css
@@ -124,7 +124,7 @@ body { margin: auto; width: 1000px; }
 ```
 Вместо `black` подставьте свой цвет, например `#800000` для `iichan.hk`.
 
-**Как сделать поворот на 90º раскрытых по центру картинок\вебм?**
+**Как сделать поворот на 90º раскрытых по центру картинок/вебм?**
 ```css
 .de-img-center { transform: rotate(90deg); }
 ```
