@@ -6,7 +6,7 @@
 
 **Требования**: версия 19 и выше.
 
-1. Установите расширение Greasemonkey для:
+1. Установите дополнение Greasemonkey для:
 >
 [Firefox 29 и выше](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/)<br>
 [Firefox 28 и ниже](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)<br>
@@ -31,7 +31,7 @@
 
 1. Создайте папку `Chrome`.
 
-2. Сохраните туда ваш файл [скрипта](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) (расширение имени должно быть `.user.js`).
+2. Сохраните туда ваш файл [скрипта](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) (расширение должно быть `.user.js`).
 
 3. Сохраните туда файлы [manifest.json](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/manifest.json), [16.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/16.png), [32.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/32.png), [48.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/48.png), [128.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/128.png).
 
@@ -43,7 +43,7 @@
 
 1. Зайдите в `chrome://flags`.
 
-2. Нажмите `ctrl+F`.
+2. Нажмите `Ctrl+F`.
 
 3. Введите в поиск `#ignore-gpu-blacklist`.
 
@@ -72,7 +72,7 @@
 
 2. Измените расширение скрипта с `.user.js` на `.js`.
 
-3. Если вы еще не настроили папку с юзерскриптами: зайдите в настройки `(Ctrl + F12)` > `Расширенные` > `Содержимое` > выберите `Включить JavaScript` > `Настроить JavaScript`, укажите путь к папке.
+3. Если вы еще не настроили папку с юзерскриптами: зайдите в настройки `(Ctrl+F12)` > `Расширенные` > `Содержимое` > выберите `Включить JavaScript` > `Настроить JavaScript`, укажите путь к папке.
 
 4. Переместите файл со скриптом в эту папку.
 
@@ -106,6 +106,6 @@
 
 <h3 id="PaleMoon">Pale Moon</h3>
 
-1. Установите расширение [Greasemonkey](https://addons.mozilla.org/firefox/downloads/file/477129/greasemonkey-3.9beta2-fx.xpi) (ставьте по этой ссылке, а не с официальной страницы).
+1. Установите дополнение [Greasemonkey](https://addons.mozilla.org/firefox/downloads/file/477129/greasemonkey-3.9beta2-fx.xpi) (ставьте по этой ссылке, а не с официальной страницы).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
