@@ -24,8 +24,8 @@ where ID is:
 * "Save to disk" &mdash; `de-panel-savethr`
 * "Sound notification about new posts" &mdash; `de-panel-audio-off`
 * "Go to catalog" &mdash; `de-panel-catalog`
-* "Turn on\off the script" &mdash; `de-panel-enable`
-* "List of posts\images\posters in thread" (the whole thing) &mdash; `de-panel-info`
+* "Turn on/off the script" &mdash; `de-panel-enable`
+* "List of posts/images/posters in thread" (the whole thing) &mdash; `de-panel-info`
 
 *Example CSS that hides all of them*<br>
 **!!NOTE**: if you closed the settings window and can't open it again because you disabled the button (#de-panel-cfg) with the CSS below, press `Alt+S` to open the `"Settings"` window.
@@ -33,7 +33,7 @@ where ID is:
 #de-panel-cfg, #de-panel-fav, #de-panel-hid, #de-panel-refresh, #de-panel-vid, #de-panel-goback, #de-panel-gonext, #de-panel-goup, #de-panel-godown, #de-panel-expimg, #de-panel-maskimg, #de-panel-preimg, #de-panel-savethr, #de-panel-upd-on, #de-panel-upd-off, #de-panel-audio-off, #de-panel-catalog, #de-panel-info, #de-panel-enable { display: none !important; }
 ```
 
-**How to disable the counter of posts\images\posters separately?**
+**How to disable the counter of posts/images/posters separately?**
 
 For posts:
 ```css
@@ -124,7 +124,7 @@ body { margin: auto; width: 1000px; }
 ```
 Replace `black` with a desired color, for example `#800000` for `iichan.hk`.
 
-**How to rotate opened images\webms by 90º?**
+**How to rotate opened images/webms by 90º?**
 ```css
 .de-img-center { transform: rotate(90deg); }
 ```
