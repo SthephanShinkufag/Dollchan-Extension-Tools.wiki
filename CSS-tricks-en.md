@@ -1,8 +1,8 @@
-[[Read in russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/CSS-tricks)]
+[[Read in Russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/CSS-tricks)]
 
 # CSS tricks
 
-Some of users' wishes can be fullfilled with CSS.
+Some of users' wishes can be fulfilled with CSS.
 Here are some CSS tricks that you may find useful.<br>
 To apply them, open `"Settings"` `(Alt+S)` > `"Common"`, enable `"User CSS"` and press `"Edit"`, paste the desired CSS and click `"Save"`.
 
@@ -52,17 +52,17 @@ For posters:
 #de-panel-info-acount { display: none; }
 ```
 
-**How to place the panel in center of a browser window?**
+**How to place the panel at the center of a browser window?**
 ```css
 #de-panel { right: 50%; transform: translateX(50%); border-radius: 15px 15px 0px 0px; }
 ```
 
-**How to place the thread in center of a browser window?**
+**How to place the thread at the center of a browser window?**
 ```css
 body { margin: auto; width: 1000px; }
 ```
 
-**How to lock the panel on top of the thread above the OP?**
+**How to lock the panel at the top of the thread above the OP?**
 ```css
 #de-main { margin-top: 0; }
 #de-panel { position: static; width: auto; float: left; }
@@ -73,7 +73,7 @@ body { margin: auto; width: 1000px; }
 .de-ref-op::after { content: none; }
 ```
 
-**How to make squared brackets in `>>links` to the OP? `>>123456[OP]`**
+**How to add square brackets around `>>links` to the OP? `>>123456[OP]`**
 ```css
 .de-ref-op::after { content: " [OP]"; }
 .de-ref-op.de-ref-my::after { content: " [OP](You)"; }
@@ -86,12 +86,12 @@ body { margin: auto; width: 1000px; }
 .de-ref-op.de-ref-my::after { content: " (OP)"; }
 ```
 
-**How to remove the page number `"Page 1"` when infinite scrolling is enabled?**
+**How to remove the page numbering `"Page 1"` when infinite scrolling is enabled?**
 ```css
 .de-page-num { display: none; }
 ```
 
-**How to disable the navigation panel which shows up when thread is expanded?**
+**How to disable the navigation panel which shows up when a thread is expanded?**
 ```css
 #de-thr-navpanel { display: none !important; }
 ```
@@ -111,7 +111,7 @@ body { margin: auto; width: 1000px; }
 .de-thread-buttons::before { content: none; }
 ```
 
-**How to make the squared brackets `[123]` around post counters in `Favorites`?**
+**How to add square brackets `[123]` around post counters in `Favorites`?**
 ```css
 .de-fav-inf-old::before {
     content: "[";
@@ -122,7 +122,7 @@ body { margin: auto; width: 1000px; }
     color: black;
 }
 ```
-Replace `black` with color of your choice, for example, `#800000` for `iichan.hk`.
+Replace `black` with a desired color, for example `#800000` for `iichan.hk`.
 
 **How to rotate opened images\webms by 90º?**
 ```css
@@ -140,12 +140,12 @@ Replace `black` with color of your choice, for example, `#800000` for `iichan.hk
 #de-panel-expimg { background-image: url(data:image/gif;base64,R0lGODlhGQAZAIAAAPDw8P///yH5BAEAAAEALAAAAAAZABkAQAI9jI+pGwDn4GPL2Wep3rxXFEFel42mBE6kcYXqFqYnVc72jTPtS/KNr5OJOJMdq4diAXWvS065NNVwseehAAA7); background-repeat: no-repeat; background-position: center; }
 ```
 
-**How to customize post buttons' colours?**
+**How to customize post buttons' colors?**
 ```css
 .ID { color: yellow; fill: red; }
 ```
 
-where `color` is the button's colour and `fill` is its filling colour, and ID is... 
+where `color` is the button's color and `fill` is its filling color, and ID is... 
 
 * "Hide post" &mdash; `de-btn-hide`
 * "Unhide post" &mdash; `de-btn-unhide`
@@ -171,7 +171,7 @@ The following example changes all buttons' background to the flag of Ukraine:
 
 ## iichan.hk and 4chan.org
 
-**How to remove the `">>"` before replies to the thread?**
+**How to remove the `">>"` before posts in a thread?**
 
 iichan:
 ```css
@@ -182,7 +182,7 @@ iichan:
 .sideArrows { display: none; }
 ```
 
-**How to prevent the <nowiki>[code]</nowiki> blocks from streching the page and being wider than the post?**
+**How to prevent the <nowiki>[code]</nowiki> blocks from stretching a page when being wider than a post?**
 
 ```css
 code, pre { white-space: pre-wrap; }
