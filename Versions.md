@@ -4,6 +4,7 @@
 
 >
 * `410chan.org`: исправлены алерты "OK", статус адаптивной капчи, прочие исправления.
+* Автоматический поворот изображений, снятых в портретном режиме.
 
 [2017.2.17](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3a652515eb32701082fa77152602eadea1062a22/Dollchan_Extension_Tools.user.js)
 
