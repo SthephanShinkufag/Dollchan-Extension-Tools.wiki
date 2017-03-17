@@ -2,6 +2,9 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
+>
+* `410chan.org`: исправлены алерты "OK", статус адаптивной капчи, прочие исправления.
+
 [2017.2.17](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3a652515eb32701082fa77152602eadea1062a22/Dollchan_Extension_Tools.user.js)
 
 >
