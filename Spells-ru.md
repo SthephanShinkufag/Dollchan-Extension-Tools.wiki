@@ -429,6 +429,7 @@
 * `#exph[po](/src="\/icons\/logos\/sion.png"/)` &mdash; скрыть на 2ch.hk посты со значком "Сионизм".
 * `(!#op & #exph(/# OP/))` &mdash; скрыть на 2ch.hk посты опа, не скрывая оп-пост.
 * `#exph(/title=".*?"> *Стикер/ig)` &mdash; скрывать посты со стикерами на `2ch.hk`.
+* `#exph(/<img src="/flags/ua.png"/ig)` &mdash; скрывать посты из Украины на `2ch.hk`.
 
 ***
 
