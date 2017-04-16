@@ -3,6 +3,7 @@
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
 >
+* `0chan.hk`: Базовая поддержка. Возможно множество багов!
 * `2ch.hk`: исправлено дублирование постов в chrome из-за встроенной автоподгрузки, исправлен спелл `#imgn`.
 * `brchan.org`: картинки теперь скачиваются с оригинальными именами.
 * `410chan.org`: исправлены алерты "OK", статус адаптивной капчи, прочие исправления.
