@@ -64,6 +64,9 @@ API newpost зарегистрирован.
 Старая версия куклы без поддержки API.
 ```
 
+Вы можете ознакомиться с работой API, скачав и установив тестовый скрипт:
+[DollchanAPI_Test.user.js](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/blob/master/DollchanAPI_Test.user.js)
+
 ## Список API
 
 ### 1. `newpost` &mdash; новые посты
