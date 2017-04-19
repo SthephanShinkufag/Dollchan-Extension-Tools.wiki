@@ -30,7 +30,8 @@ function runAPI() {
 			switch(data.name) {
 			case 'registerapi':
 				for(let key in result) {
-					console.log(`API ${ key } ${ result[key] ? 'зарегистрирован' : 'недоступен' }.`);
+					console.log(`API ${ key } ${
+						result[key] ? 'зарегистрирован' : 'недоступен' }.`);
 				}
 				break;
 			case 'newpost':
@@ -136,7 +137,8 @@ webm открыт: /b/src/146584803/14869150047100.webm
 	const result = data.data;
 	switch(data.name) {
 	case 'submitform':
-		console.log(data.data)
+		console.log(result);
+		/* ваш код */
 		break;
 ```
 
