@@ -26,22 +26,22 @@ function getDollchanAPI() {
 function runAPI() {
 	getDollchanAPI().then(port => {
 		port.onmessage = ({ data }) => {
+			const result = data.data;
 			switch(data.name) {
-				case 'registerapi':
-					for(let key in data.data) {
-						console.log(`API ${ key } ${
-							data.data[key] ? 'зарегистрирован' : 'недоступен' }.`);
-					}
-					break;
-				case 'newpost':
-					console.log('Новые посты: ', data.data);
-					break;
-			 /* case '...': */
+			case 'registerapi':
+				for(let key in result) {
+					console.log(`API ${ key } ${ result[key] ? 'зарегистрирован' : 'недоступен' }.`);
+				}
+				break;
+			case 'newpost':
+				console.log('Новые посты: ', result);
+				break;
+			/* case '...': */
 			}
 		};
 		port.postMessage({ name: 'registerapi', data: ['newpost'] });
-	 /* port.postMessage({ name: 'registerapi', data: ['...'] }); */
-	}).catch(() => console.log('Старая версия куклы без поддержки API.'));
+		/* port.postMessage({ name: 'registerapi', data: ['...'] }); */
+	}).catch(() => console.log('Dollchan API не обнаружен!'));
 }
 
 setTimeout(runAPI, 0);
@@ -61,7 +61,7 @@ API newpost зарегистрирован.
 Если у вас стоит куклоскрипт старой версии, либо он отключен, то в консоли вы увидите:
 
 ```
-Старая версия куклы без поддержки API.
+Dollchan API не обнаружен!
 ```
 
 Вы можете ознакомиться с работой API, скачав и установив тестовый скрипт:
@@ -74,8 +74,10 @@ API newpost зарегистрирован.
 Событие с этим именем позволит вашему приложению отслеживать появление новых постов, которые добавляет на страницу куклоскрипт. API возвратит поле `data` с массивом номеров новых постов. Пример:
 
 ```js
+	const result = data.data;
+	switch(data.name) {
 	case 'newpost':
-		console.log('Новые посты: ', data.data);
+		console.log('Новые посты: ', result);
 		/* ваш код */
 		break;
 ```
@@ -93,6 +95,8 @@ API newpost зарегистрирован.
 Это событие отслеживает момент разворачивания jpg/png/gif/webm/mp4 по центру или в посте. API возвратит поле `data` с атрибутом `src` картинки/видео. Пример:
 
 ```js
+	const result = data.data;
+	switch(data.name) {
 	case 'expandmedia':
 		const src = data.data;
 		const ext = src.split('.').pop();
@@ -129,6 +133,8 @@ webm открыт: /b/src/146584803/14869150047100.webm
 Пример:
 
 ```js
+	const result = data.data;
+	switch(data.name) {
 	case 'submitform':
 		console.log(data.data)
 		break;
