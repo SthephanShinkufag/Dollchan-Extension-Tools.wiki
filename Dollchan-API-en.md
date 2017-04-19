@@ -1,6 +1,6 @@
 [[Read in Russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Dollchan-API)]
 
-This script provides an API for external scripts and applications.<br>
+This script provides several APIs for external scripts and applications.<br>
 To register an API consumer, you need to add the following code to your script:
 
 ```js
@@ -113,4 +113,32 @@ You can process selected content only by analyzing file extensions, for example:
 		const webmEl = document.querySelector(`video[src="${ src }"]`);
 		/* process webm file */
 	}
+```
+
+### 3. `submitform` &mdash; Attempt to post a reply or create a thread
+
+This event reports the result of attempting to post a replay or create a thread. The API will return a `data` field with an Object containing the results. It may contain the following:
+
+* `success` &mdash; equals `true` on successful send, or `false` otherwise,
+* `num` &mdash; post number (only on success and only if the image board engine supports tracking your posts),
+* `error` &mdash; error response upon failure
+
+Example:
+
+```js
+	const result = data.data;
+	switch(data.name) {
+	case 'submitform':
+		console.log(result);
+		/* your code here */
+		break;
+```
+
+Possible results:
+
+```
+Object { success: true, num: 22098360 }
+Object { success: true, num: null }
+Object { success: false, error: "Error: wrong CAPTCHA." }
+Object { success: false, error: "Error: You must type a message or attach a file." }
 ```
