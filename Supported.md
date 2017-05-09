@@ -57,7 +57,7 @@
 	<td>1921228</td>
 	<td></td>
 	<td>Мод. Kusaba + Кукла</td>
-	<td>Recaptcha</td>
+	<td>Recap v2</td>
 	<td>+</td>
 </tr>
 <tr>
@@ -75,7 +75,7 @@
 	<td>293667</td>
 	<td>Борда закрыта.</td>
 	<td>Kusaba</td>
-	<td>Old Recap</td>
+	<td>Recap v1</td>
 	<td></td>
 </tr>
 <tr>
@@ -129,7 +129,7 @@
 	<td>102508</td>
 	<td>Несовместимый движок.</td>
 	<td>Harmony</td>
-	<td>Recap</td>
+	<td>Recap v2</td>
 	<td></td>
 </tr>
 <tr>
@@ -287,7 +287,7 @@
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/no.gif"></td>
-	<td><a href="https://chaos.cyberpunk.us/b" target="_blank">chaos.cyberpunk.us</a></td>
+	<td><a href="https://chaos.cyberpunk.us/b" target="_blank">cyberpunk.us</a></td>
 	<td>3671</td>
 	<td>Борда временно недоступна. Несовместимый движок.</td>
 	<td>Monaba (on Haskell)</td>
@@ -363,7 +363,7 @@
 	<td>325</td>
 	<td></td>
 	<td>Kusaba x 0.9.3</td>
-	<td>Old Recap</td>
+	<td>Recap v1</td>
 	<td></td>
 </tr>
 <tr>
@@ -372,7 +372,7 @@
 	<td>101</td>
 	<td>Несовместимый движок.</td>
 	<td>Bakaba (on Ruby)</td>
-	<td>Old Recap</td>
+	<td>Recap v1</td>
 	<td></td>
 </tr>
 <tr>
