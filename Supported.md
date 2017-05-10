@@ -179,6 +179,15 @@
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
+	<td><a href="https://kropyva.ch/b/" target="_blank">kropyva.ch</a></td>
+	<td>26220</td>
+	<td></td>
+	<td>Vichan + Кукла</td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Images/ok.gif"></td>
 	<td><a href="http://owlchan.ru/b/" target="_blank">owlchan.ru</a></td>
 	<td>23866</td>
 	<td></td>
