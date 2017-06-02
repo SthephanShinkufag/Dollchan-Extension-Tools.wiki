@@ -2,7 +2,7 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
-[2017.6.2](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/db3632937e91450e5130581f423ffbd661a212eb/Dollchan_Extension_Tools.user.js)
+[2017.6.2](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/5fb2e0604d161c18e8e5478e75b45e94af086ba4/Dollchan_Extension_Tools.user.js)
 
 >
 * Можно прикреплять несколько файлов перетаскиванием. [Пример](https://cloud.githubusercontent.com/assets/1059874/26700790/66c71830-4727-11e7-8798-a343bf13d22d.gif).
