@@ -2,6 +2,8 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
+[2017.6.2](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/db3632937e91450e5130581f423ffbd661a212eb/Dollchan_Extension_Tools.user.js)
+
 >
 * Можно прикреплять несколько файлов перетаскиванием. [Пример](https://cloud.githubusercontent.com/assets/1059874/26700790/66c71830-4727-11e7-8798-a343bf13d22d.gif).
 * Новая фича: возможность прикреплять файлы, перетягивая картинки или ссылки на них прямо со страницы или других сайтов. Можно прикреплять файлы, вводя ссылки на них вручную. Опция `"Область превью файлов вместо кнопки 'Файл'"` переделана в селектор `"Улучшенное поле добавления файлов"` с вариантами выбора `'Откл.'`, `'Упрощ.'`, `'Превью'`.
