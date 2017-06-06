@@ -52,13 +52,13 @@ An `onmessage` event in the `runAPI` function will return a `data` object with t
 * `data.name` &mdash; event name,
 * `data.data` &mdash; data passed by an event.
 
-If the dollscript is installed, after execution you would see a list of supported APIs in the console. For example,
+If the dollscript is installed, you would see a list of supported APIs in the console after an execution. For example,
 
 ```
 API newpost registered.
 ```
 
-If you have an old version of the dollscript or it is disabled, you would see:
+If you had an old version of the dollscript or it is disabled, you would see:
 
 ```
 Old version of dollscript without API support.
@@ -68,7 +68,7 @@ Old version of dollscript without API support.
 
 ### 1. `newpost` &mdash; new posts
 
-This event allows your application to monitor new posts added by the dollscript. API returns a `data` property with an array of new posts' numbers. For example:
+This event allows your application to monitor new posts fetched by the dollscript. The API returns a `data` property with an Array of new posts' numbers. Example:
 
 ```js
 	case 'newpost':
@@ -77,7 +77,7 @@ This event allows your application to monitor new posts added by the dollscript.
 		break;
 ```
 
-When new posts arrive, you would see something like this in the console:
+When new posts have arrived, you would see something like this in the console:
 
 ```
 New posts:  Array [ 18649619, 18649619 ]
@@ -87,7 +87,7 @@ In place of `console.log` add your own code to process `data.data` array.
 
 ### 2. `expandmedia` &mdash; image/webm expansion
 
-This event monitors jpg/png/gif/webm/mp4 expansion in post or by center. API returns a `data` property with a `src` attribute of an expanded picture/video. Example:
+This event monitors jpg/png/gif/webm/mp4 expansion in post or by center. The API returns a `data` property with a `src` attribute of the expanded picture/video. Example:
 
 ```js
 	case 'expandmedia':
@@ -98,7 +98,7 @@ This event monitors jpg/png/gif/webm/mp4 expansion in post or by center. API ret
 		break;
 ```
 
-When an image/webm is expanded, you would see something like this in the console:
+When an image/webm was expanded, you would see something like this in the console:
 
 ```
 jpg expanded: /b/src/146459420/14869184607150.jpg
@@ -115,13 +115,13 @@ You can process selected content only by analyzing file extensions, for example:
 	}
 ```
 
-### 3. `submitform` &mdash; Attempt to post a reply or create a thread
+### 3. `submitform` &mdash; an attempt to post a reply or create a thread
 
-This event reports the result of attempting to post a replay or create a thread. The API will return a `data` field with an Object containing the results. It may contain the following:
+This event reports the result of attempting to post a reply or create a thread. The API returns a `data` property with an Object containing the result. It may contain the following:
 
-* `success` &mdash; equals `true` on successful send, or `false` otherwise,
-* `num` &mdash; post number (only on success and only if the image board engine supports tracking your posts),
-* `error` &mdash; error response upon failure
+* `success` &mdash; `true` on successful sending or `false` otherwise,
+* `num` &mdash; post number (only on success and only if an imageboard engine supports tracking your posts),
+* `error` &mdash; error response string upon a failure.
 
 Example:
 
@@ -130,7 +130,7 @@ Example:
 	switch(data.name) {
 	case 'submitform':
 		console.log(result);
-		/* your code here */
+		/* your code */
 		break;
 ```
 
@@ -139,6 +139,6 @@ Possible results:
 ```
 Object { success: true, num: 22098360 }
 Object { success: true, num: null }
-Object { success: false, error: "Error: wrong CAPTCHA." }
+Object { success: false, error: "Error: Wrong CAPTCHA." }
 Object { success: false, error: "Error: You must type a message or attach a file." }
 ```
