@@ -4,15 +4,15 @@
 
 Allows adjusting the imageboard's time to your local time zone. These settings are located in the `Posts` tab.
 
-### `Correct time in posts*` checkbox
+### `Time correction in posts*` checkbox
 
 Enables/disables the time correction. Changes are applied after a page refresh.
 
-### `Time difference` field
+### `time offset (h)` field
 
-Contains a difference in hours between the time of posts on an imageboard and your local time. Examples:
-* `+2` &mdash; adds two hours to the time of posts.
-* `-1` &mdash; subtracts one hour from the time of posts.
+Contains the difference in hours between your local time and posts' timestamps on an imageboard. Examples:
+* `+2` &mdash; adds two hours to posts' timestamps.
+* `-1` &mdash; subtracts one hour from posts' timestamps.
 
 ### `Find pattern` field
 
@@ -32,7 +32,7 @@ Contains an expression to detect a time pattern on an imageboard. Elements of a 
 
 Find pattern examples:
 
-* If posts have the date and time in a `Fri 31 May 2013 11:22:26` format, then the corresponding expression would be `w+dd+m+yyyy+hh+ii+ss` to match a `day of week` `space` `2 digits for date` `space` `month name` `space` `4 digits for year` `space` `2 digits for hours` `colon` `2 digits for minutes` `colon` `2 digits for seconds` pattern.
+* If posts have the date and time in a `Fri 31 May 2013 11:22:26` format, then the corresponding expression should be `w+dd+m+yyyy+hh+ii+ss` to match the `day of week` `space` `2 digits for date` `space` `month name` `space` `4 digits for year` `space` `2 digits for hours` `colon` `2 digits for minutes` `colon` `2 digits for seconds` pattern.
 
 * `05/31/13(Fri)03:41:35` corresponds to `nn+dd+yy+w+hh+ii+ss`. If seconds are omitted on some, but not all, boards, then the expression should be `nn+dd+yy+w+hh+ii+?s?s?`.
 
@@ -50,7 +50,7 @@ Examples for some imageboards:
 
 ### `Replace pattern` field
 
-This field is optional. It defines your preferred format for displaying the date and time. May contain any symbols and pattern elements, which will be replaced by corresponding values:
+This field is optional. It defines your preferred format for displaying the date and time. May contain any set of symbols and pattern elements, which would be replaced by corresponding values:
 
 * `_s` &mdash; seconds;
 * `_i` &mdash; minutes;
