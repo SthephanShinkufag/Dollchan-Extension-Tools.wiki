@@ -347,7 +347,7 @@ Below are examples of specifying the range as a parameter. Please note that `>` 
 * `#img(<200-300)` &mdash; equal to `#img(<200)`.
 * `#img(>@800-1000x600)` &mdash; equal to `#img(>@800x600)`.
 
-If you don't want to enter image parameters and calculate file sizes, you can select the menu item `"Hide same images"` in a post hiding button, and the corresponding `#img` spell would be added to the spells list automatically. Then you would just need to adjust conditions. If a post doesn't have images and you select the menu item `"Hide without images"`, the spell `!#img` would be added.
+If you don't want to enter image parameters and calculate file sizes, you can select the menu item `"Hide by image size"` in a post hiding button, and the corresponding `#img` spell would be added to the spells list automatically. Then you would just need to adjust conditions. If a post doesn't have images and you select the menu item `"Hide without images"`, the spell `!#img` would be added.
 
 ***
 
@@ -371,7 +371,7 @@ Returns `true` if the <u>text</u> data of an attached image matches [regex](http
 
 Returns `true` if an attached image corresponds to [hash](http://en.wikipedia.org/wiki/Hash_function) specified in the argument. The argument is required.
 
-This spell allows you to intellectually hide posts with <u>similar</u> images by comparing their hashes obtained by filtering and checksum calculation. You can select the menu item `"Hide similar images"` in a post hiding button, and the `#ihash` spell with a generated hash would be automatically added to the spells list. Examples:
+This spell allows you to intellectually hide posts with <u>similar</u> images by comparing their hashes obtained by filtering and checksum calculation. You can select the menu item `"Hide by similar images"` in a post hiding button, and the `#ihash` spell with a generated hash would be automatically added to the spells list. Examples:
 
 * `#ihash(603323568)` &mdash; hide any post with the specified image hash.
 * `#ihash[b,32767](267050447) & !#tlen` &mdash; hide any post in the thread `№32767` on `/b/` with the specified image hash and without any text.
@@ -417,7 +417,7 @@ This spell allows you to use regular expressions to hide posts by their <u>html 
 
 `#video[board,thread](regex)`
 
-Returns `true` if the video title in a post matches [regex](http://en.wikipedia.org/wiki/Regexp) specified in the argument. If there is no argument, it returns `true` when a post contains any video. If the option `Links` > `Load titles into YouTube-links*` is disabled, this spell always returns `false`.
+Returns `true` if the video title in a post matches [regex](http://en.wikipedia.org/wiki/Regexp) specified in the argument. If there is no argument, it returns `true` when a post contains any video. If the option `Links` > `Load titles for YouTube links*` is disabled, this spell always returns `false`.
 
 This spell allows using regular expressions to hide posts by loaded YouTube videos' titles:
 
@@ -425,7 +425,7 @@ This spell allows using regular expressions to hide posts by loaded YouTube vide
 * `#video(/vocaloid|miku|iosys|nya|neko|japan|touhou|anime/i)` &mdash; hide by corresponding matches.
 * `#video(/rick|skrillex|bieber/i)`
 
-**Important!** To use this spell, enable the option `Links` > `Load titles into YouTube-links*`.
+**Important!** To use this spell, enable the option `Links` > `Load titles for YouTube links*`.
 
 ***
 
@@ -433,14 +433,14 @@ This spell allows using regular expressions to hide posts by loaded YouTube vide
 
 `#vauthor[board,thread](string)`
 
-Returns `true` if the author of a video in a post matches a string specified in the argument. If the option `Links` > `Load titles into YouTube-links*` is disabled, this spell always returns `false`.
+Returns `true` if the author of a video in a post matches a string specified in the argument. If the option `Links` > `Load titles for YouTube links*` is disabled, this spell always returns `false`.
 
 This spell allows you to hide posts by loaded YouTube videos' authors:
 
 * `#vauthor(Sthephan Shi)`
 * `#vauthor[mu](RickAstleyVEVO)`
 
-**Important!** To use this spell, enable the option `Links` > `Load titles into YouTube-links*`.
+**Important!** To use this spell, enable the option `Links` > `Load titles for YouTube links*`.
 
 ***
 
