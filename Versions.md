@@ -2,6 +2,8 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
+[2017.6.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/dcbcf487968d422841e4b0a9a7f4881dc40a74f7/Dollchan_Extension_Tools.user.js)
+
 >
 * `2ch.hk`: исправление критической ошибки.
 * Исправлена отправка постов на `syn-ch.com`, `diochan.com` и некоторых других бордах.
