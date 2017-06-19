@@ -109,3 +109,16 @@
 1. Install the [Greasemonkey](https://addons.mozilla.org/firefox/downloads/file/477129/greasemonkey-3.9beta2-fx.xpi) add-on. Install from this link, not from the official site!
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+<hr>
+
+<h3 id="TorBrowser">Tor Browser</h3>
+
+**Requirements**: version 7 and higher.
+
+1. Install the [Greasemonkey](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/) add-on.
+
+2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+
+3. Go to browser settings by typing `about:config`.
+
+4. Set `browser.privatebrowsing.autostart = false`.
