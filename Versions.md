@@ -2,6 +2,9 @@
 
 [Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
 
+>
+* Исправлена отправка постов на `syn-ch.com` и некоторых других брордах.
+
 [2017.6.2](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/5fb2e0604d161c18e8e5478e75b45e94af086ba4/Dollchan_Extension_Tools.user.js)
 
 >
