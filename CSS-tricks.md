@@ -140,6 +140,11 @@ body { margin: auto; width: 1000px; }
 #de-panel-expimg { background-image: url(data:image/gif;base64,R0lGODlhGQAZAIAAAPDw8P///yH5BAEAAAEALAAAAAAZABkAQAI9jI+pGwDn4GPL2Wep3rxXFEFel42mBE6kcYXqFqYnVc72jTPtS/KNr5OJOJMdq4diAXWvS065NNVwseehAAA7); background-repeat: no-repeat; background-position: center; }
 ```
 
+**Как в форме ответа убрать кнопку добавления файла по ссылке (которая синяя круглая с плюсом)?**
+```css
+.de-file-off > .de-file-utils { opacity: 0; }
+```
+
 **Как вручную перекрасить кнопки постов?**
 ```css
 .ID { color: yellow; fill: red; }
