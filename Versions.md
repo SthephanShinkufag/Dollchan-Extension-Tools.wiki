@@ -1,8 +1,11 @@
 [Разрабатываемая версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)  &mdash; доступна для всех браузеров.
 
-[Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 45+, Chrome 51+.
+[Разрабатываемая ES6 версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
 >
+* Исправлена работа коррекции времени.
+* Кнопки разметки перерисованы в svg.
+* Скрипт переведён на украинский язык. Выберите `[ua]` в окне настроек.
 * New: кнопка `"Очистить форму"` в заголовке окна формы ответа, рядом с кнопками `"Поместить форму под пост"` и `"Закрыть форму"`.
 * Возвращены назад опции `"Растягивать посты по ширине экрана"`, `"Автоматически закрывать уведомления"`, `"Оповещать при наличии трип-кода в поле 'Тема'"`.
 * Исправлено раскрытие картинок на некоторых бордах и в старых версиях Firefox.
