@@ -3,6 +3,8 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
 >
+* Исправлена работа на `ichan.net`.
+* Поддержка Greasemonkey 4.0 и асинхронного хранилища GM.getValue/GM.setValue
 * Исправлена работа коррекции времени.
 * Кнопки разметки перерисованы в svg.
 * Скрипт переведён на украинский язык. Выберите `[ua]` в окне настроек.
