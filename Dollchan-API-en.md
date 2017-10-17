@@ -164,4 +164,4 @@ Files changed: Array [ File, File, File ]
 Files changed: Array [ File, <1 empty element>, File ]
 ```
 
-In the above example the user added thee files one by one, then removed the second one.
+In the above example the user added three files one by one, then removed the second one.
