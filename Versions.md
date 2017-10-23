@@ -2,7 +2,7 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
-[2017.10.23](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/20d1e9813b09d0a6d72f5e5ed7cd1ec94fa6db6b/Dollchan_Extension_Tools.user.js)
+[2017.10.23](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4b68f0d8ea6262cdfc80258438f0d10b2c4051ec/Dollchan_Extension_Tools.user.js)
 
 >
 * Под развернутой картинкой теперь отображается линк с названием и оригинальной ссылкой (полезно при включенной предзагрузке).
