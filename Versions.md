@@ -3,6 +3,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
 >
+* Добавлена опция: `Картинки` > `Имя файла под раскрытой картинкой`.
 * `brchan.org`: исправлена отправка постов.
 * Линк с именем файла и оригинальной ссылкой теперь отображается и под развёрнутыми webm/mp4. Если включена опция `"Картинки"` > `"Получать названия WebM из метаданных"`, там же будет отображаться полученное название. [Пример](https://user-images.githubusercontent.com/1059874/31963235-b2bbaf28-b908-11e7-83fb-725fa5733344.gif).
 
