@@ -2,6 +2,7 @@
 
 ## Поддерживаемые браузеры
 
+
 <h3 id="Firefox">Mozilla Firefox</h3>
 
 **Способ 1 &mdash; версия 19 и выше**:
@@ -16,10 +17,11 @@
 
 **Способ 2 &mdash; версия 46 и выше**:
 
-1. Установите дополнение [Tampermonkey](https://addons.mozilla.org/ru/firefox/addon/tampermonkey/versions/beta)
+1. Установите дополнение [Tampermonkey](https://addons.mozilla.org/ru/firefox/addon/tampermonkey/versions/beta).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
+
 
 <h3 id="Chrome">Google Chrome</h3>
 
@@ -31,8 +33,8 @@
 
 1. Установите расширение Tampermonkey для:
 
-* [Chrome обычных версий](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo).
-* [Chrome  Beta, Dev и Canary](https://chrome.google.com/webstore/detail/tampermonkey-beta/gcalenpjmijncebpfijmoaglllgpjagf)
+* [Chrome обычных релизов](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo).
+* [Chrome Beta/Dev/Canary релизов](https://chrome.google.com/webstore/detail/tampermonkey-beta/gcalenpjmijncebpfijmoaglllgpjagf).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
@@ -58,6 +60,7 @@
 
 4. Нажмите `Enable/Включить`.
 <hr>
+
 
 <h3 id="Opera">Opera</h3>
 
@@ -88,6 +91,7 @@
 6. Введите в адресной строке `opera:config#UserPrefs|UserJavaScriptonHTTPS`, включите `User JavaScript on HTTPS` и сохраните изменения.
 <hr>
 
+
 <h3 id="Edge">Microsoft Edge</h3>
 
 **Требования**: версия 14 и выше.
@@ -97,12 +101,14 @@
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
 
+
 <h3 id="Safari">Safari</h3>
 
 1. Установите расширение [Tampermonkey](https://safari.tampermonkey.net/tampermonkey.safariextz).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
+
 
 <h3 id="Maxthon">Maxthon</h3>
 
@@ -111,12 +117,14 @@
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
 
+
 <h3 id="PaleMoon">Pale Moon</h3>
 
 1. Установите дополнение [Greasemonkey](https://addons.mozilla.org/firefox/downloads/file/477129/greasemonkey-3.9beta2-fx.xpi) (ставьте по этой ссылке, а не с официальной страницы).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
+
 
 <h3 id="TorBrowser">Tor Browser</h3>
 
