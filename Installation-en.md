@@ -2,18 +2,26 @@
 
 ## Supported browsers
 
+
 <h3 id="Firefox">Mozilla Firefox</h3>
 
-**Requirements**: version 19 and higher.
+**Method 1 &mdash; version 19 and higher**:
 
 1. Install the Greasemonkey add-on for:
->
+
 [Firefox Nightly](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/beta)<br>
 [Firefox 29 and newer](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/)<br>
 [Firefox 28 and older](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+
+**Method 2 &mdash; version 46 and higher**:
+
+1. Install the [Tampermonkey](https://addons.mozilla.org/ru/firefox/addon/tampermonkey/versions/beta) add-on.
+
+2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
+
 
 <h3 id="Chrome">Google Chrome</h3>
 
@@ -23,7 +31,10 @@
 
 **Method 2**:
 
-1. Install the [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) extension. For Beta, Dev and Canary Chrome releases, install [Tampermonkey BETA](https://chrome.google.com/webstore/detail/tampermonkey-beta/gcalenpjmijncebpfijmoaglllgpjagf)
+1. Install the Tampermonkey extension for:
+
+* [Stable Chrome releases](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
+* [Beta/Dev/Canary Chrome releases](https://chrome.google.com/webstore/detail/tampermonkey-beta/gcalenpjmijncebpfijmoaglllgpjagf)
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
@@ -49,6 +60,7 @@
 
 4. Press `Enable` button.
 <hr>
+
 
 <h3 id="Opera">Opera</h3>
 
@@ -81,6 +93,7 @@
 6. Paste `opera:config#UserPrefs|UserJavaScriptonHTTPS` into the address bar, enable `User JavaScript on HTTPS` and save your settings.
 <hr>
 
+
 <h3 id="Edge">Microsoft Edge</h3>
 
 **Requirements**: version 14 and higher.
@@ -90,12 +103,14 @@
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
 
+
 <h3 id="Safari">Safari</h3>
 
 1. Install the [Tampermonkey](https://safari.tampermonkey.net/tampermonkey.safariextz) extension.
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
+
 
 <h3 id="Maxthon">Maxthon</h3>
 
@@ -104,12 +119,14 @@
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
 
+
 <h3 id="PaleMoon">Pale Moon</h3>
 
 1. Install the [Greasemonkey](https://addons.mozilla.org/firefox/downloads/file/477129/greasemonkey-3.9beta2-fx.xpi) add-on. Install from this link, not from the official site!
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
+
 
 <h3 id="TorBrowser">Tor Browser</h3>
 
