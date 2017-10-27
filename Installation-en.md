@@ -9,9 +9,9 @@
 
 1. Install the Greasemonkey add-on for:
 
-[Firefox Nightly](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/beta)<br>
-[Firefox 29 and newer](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/)<br>
-[Firefox 28 and older](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)
+* [Firefox Nightly](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/beta)<br>
+* [Firefox 29 and newer](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/)<br>
+* [Firefox 28 and older](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
