@@ -4,13 +4,19 @@
 
 <h3 id="Firefox">Mozilla Firefox</h3>
 
-**Требования**: версия 19 и выше.
+**Способ 1 &mdash; версия 19 и выше**:
 
 1. Установите дополнение Greasemonkey для:
->
-[Firefox Nightly](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/beta)<br>
-[Firefox 29 и выше](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/)<br>
-[Firefox 28 и ниже](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)
+
+* [Firefox Nightly](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/beta)
+* [Firefox 29 и выше](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/)
+* [Firefox 28 и ниже](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)
+
+2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+
+**Способ 2 &mdash; версия 46 и выше**:
+
+1. Установите дополнение [Tampermonkey](https://addons.mozilla.org/ru/firefox/addon/tampermonkey/versions/beta)
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
@@ -23,7 +29,10 @@
 
 **Способ 2**:
 
-1. Установите расширение [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo). Для Beta, Dev и Canary версий Хрома установите [Tampermonkey BETA](https://chrome.google.com/webstore/detail/tampermonkey-beta/gcalenpjmijncebpfijmoaglllgpjagf).
+1. Установите расширение Tampermonkey для:
+
+* [Chrome обычных версий](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo).
+* [Chrome  Beta, Dev и Canary](https://chrome.google.com/webstore/detail/tampermonkey-beta/gcalenpjmijncebpfijmoaglllgpjagf)
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
@@ -51,8 +60,6 @@
 <hr>
 
 <h3 id="Opera">Opera</h3>
-
-**Требования**: версия 12.10 и выше.
 
 **Способ 1 &mdash; Opera 33 и выше**:
 
