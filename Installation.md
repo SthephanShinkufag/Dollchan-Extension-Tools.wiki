@@ -8,9 +8,9 @@
 
 1. Установите дополнение Greasemonkey для:
 >
+[Firefox Nightly](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/beta)<br>
 [Firefox 29 и выше](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/)<br>
-[Firefox 28 и ниже](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)<br>
-[Firefox Nightly](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/beta)
+[Firefox 28 и ниже](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
