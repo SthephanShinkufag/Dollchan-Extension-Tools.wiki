@@ -3,7 +3,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
 >
-* Новая фича: вставка картинок из буфера обмена через `Ctrl+V` (либо `"Вставить"` контекстного меню) в поле ввода текста. Можно прикреплять снятые через `PrintScreen` или `Alt+PrintScreen` скриншоты, выделенные области из Пейнта, и.т.п. [Пример](https://user-images.githubusercontent.com/1059874/32227652-a8cf73fe-be54-11e7-9d92-39ce486feaeb.gif).
+* Новая фича: вставка картинок из буфера обмена через `Ctrl+V` (либо пункт `"Вставить"` контекстного меню) в поле ввода текста. Можно прикреплять снятые через `PrintScreen` или `Alt+PrintScreen` скриншоты, выделенные области из Пейнта, и.т.п. [Пример](https://user-images.githubusercontent.com/1059874/32227652-a8cf73fe-be54-11e7-9d92-39ce486feaeb.gif).
 
 * Добавлена опция: `"Картинки"` > `"Имя файла под раскрытой картинкой"`.
 * `brchan.org`: исправлена отправка постов.
