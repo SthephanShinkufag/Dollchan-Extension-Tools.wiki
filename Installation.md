@@ -15,7 +15,15 @@
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
-**Способ 2 &mdash; версия 46 и выше**:
+**Способ 2 &mdash; версия 48 и выше**:
+
+1. Установите дополнение [Violentmonkey](https://addons.mozilla.org/ru/firefox/addon/violentmonkey/).
+
+2. Кликните по ссыллке со [скриптом](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+
+3. Нажмите "Установить".
+
+**Способ 3 &mdash; версия 46 и выше**:
 
 1. Установите дополнение [Tampermonkey](https://addons.mozilla.org/ru/firefox/addon/tampermonkey/versions/beta).
 
