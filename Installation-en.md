@@ -15,7 +15,15 @@
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
-**Method 2 &mdash; version 46 and higher**:
+**Method 2 &mdash; version 48 and higher**:
+
+1. Install the [Violentmonkey](https://addons.mozilla.org/ru/firefox/addon/violentmonkey/) add-on.
+
+2. Click on the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) link.
+
+3. Press "Install" button.
+
+**Method 3 &mdash; version 46 and higher**:
 
 1. Install the [Tampermonkey](https://addons.mozilla.org/ru/firefox/addon/tampermonkey/versions/beta) add-on.
 
