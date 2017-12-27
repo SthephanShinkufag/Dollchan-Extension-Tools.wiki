@@ -3,6 +3,8 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
 >
+* Исправлено бесконечное ожидание при создании тредов.
+* `syn-ch.com`: исправлено раскрытие картинок в оп-постах.
 * `2ch.hk`: поддержка рекапчи.
 * Исправлено раскрытие картинок и вебмок.
 * Улучшенная поддержка доменов второго уровня. Поддержка `02ch.in`.
