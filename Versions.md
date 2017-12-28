@@ -2,6 +2,8 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
+[2017.12.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7fad8cf8e27fbde80ed9c3ec604159fd76dc9ff2/Dollchan_Extension_Tools.user.js)
+
 >
 * Расширение Chrome: возможность включать/отключать расширение по клику на иконку `dE` на панели инструментов браузера.
 * `2ch.hk`: поддержка рекапчи, исправлена работа лайков/дизлайков.
