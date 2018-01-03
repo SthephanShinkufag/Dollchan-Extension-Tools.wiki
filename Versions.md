@@ -3,10 +3,9 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
 >
-* Исправлены спеллы `#rep` и `#outrep`.
-* Теперь список в окне `"Ссылки на видео"` обновляется с появлением новых постов и при загрузке названий ссылок.
 * `2ch.hk`: совместимость с невидимой рекапчей.
-* Исправлена работа спелла `#ihash`.
+* Теперь список в окне `"Ссылки на видео"` обновляется с появлением новых постов и при загрузке названий ссылок.
+* Исправлена работа спеллов `#ihash`, `#rep` и `#outrep`.
 
 [2017.12.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7fad8cf8e27fbde80ed9c3ec604159fd76dc9ff2/Dollchan_Extension_Tools.user.js)
 
