@@ -3,6 +3,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
 >
+* Теперь список в окне `"Ссылки на видео"` обновляется с появлением новых постов и при загрузке названий ссылок.
 * `2ch.hk`: совместимость с невидимой рекапчей.
 * Исправлена работа спелла `#ihash`.
 
