@@ -70,15 +70,6 @@
 	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
-	<td><a href="http://board.everypony.ru/pony/" target="_blank">everypony.ru</a></td>
-	<td>293667</td>
-	<td>Борда закрыта.</td>
-	<td>Kusaba</td>
-	<td>Recap v1</td>
-	<td></td>
-</tr>
-<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="https://0chan.hk/b" target="_blank">0chan.hk</a></td>
 	<td>540983</td>
@@ -86,6 +77,15 @@
 	<td>Custom</td>
 	<td>+</td>
 	<td>+</td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="http://board.everypony.ru/pony/" target="_blank">everypony.ru</a></td>
+	<td>293667</td>
+	<td>Борда закрыта.</td>
+	<td>Kusaba</td>
+	<td>Recap v1</td>
+	<td></td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
