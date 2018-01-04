@@ -1,4 +1,4 @@
-[[Read in English](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/home-en)]
+[[Read in English](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/home-en)]
 
 **Dollchan Extension Tools** (называемый также "куклоскрипт") - это пользовательский скрипт, совмещающий в себе множество функций, облегчающих и делающих более удобным посещение [имиджбордов](http://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%B8%D0%B4%D0%B6%D0%B1%D0%BE%D1%80%D0%B4).
 
@@ -13,9 +13,9 @@
 * [Руководство по корректировке времени](wiki/settings-time-ru)
 * [CSS трюки](wiki/css-tricks)
 
-Сообщения об ошибках в работе и прочие пожелания оставляйте в [Issues](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/issues/new). Пожалуйста! Прежде чем написать обращение, прочитайте [руководство по написанию](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Issue-writing-guidelines) обращения, и определитесь с его [типом](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/How_to_use_issue_tags).
+Сообщения об ошибках в работе и прочие пожелания оставляйте в [Issues](https://github.com/sthephanshinkufag/dollchan-extension-tools/issues/new). Пожалуйста! Прежде чем написать обращение, прочитайте [руководство по написанию](wiki/Bug-writing-guidelines) обращения, и определитесь с его [типом](wiki/How_to_use_issue_tags).
 
-Скрипт предоставляется с открытым незашифрованным кодом под [лицензией MIT](https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/LICENSE). Пользователь сам несет ответственность за использование скрипта.
+Скрипт предоставляется с открытым незашифрованным кодом под [лицензией MIT](https://raw.githubusercontent.com/sthephanshinkufag/dollchan-extension-tools/master/LICENSE). Пользователь сам несет ответственность за использование скрипта.
 
 По различным вопросам, пишите на почтовый ящик: [sthephan.shi@gmail.com](mailto:sthephan.shi@gmail.com). 
 
@@ -24,4 +24,4 @@
 ***
 
 >
-**[УСТАНОВИТЬ СКРИПТ](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)**
+**[УСТАНОВИТЬ СКРИПТ](https://raw.github.com/sthephanshinkufag/dollchan-extension-tools/master/Dollchan_Extension_Tools.user.js)**
