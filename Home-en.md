@@ -20,4 +20,4 @@ This script is provided with an open source code. You take full responsibility f
 ***
 
 >
-**[INSTALL USERSCRIPT](https://raw.github.com/sthephanshinkufag/dollchan-extension-tools/master/dollchan_extension_tools.user.js)**
+**[INSTALL USERSCRIPT](https://raw.github.com/sthephanshinkufag/dollchan-extension-tools/master/Dollchan_Extension_Tools.user.js)**
