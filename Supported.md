@@ -46,7 +46,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://iichan.hk/b/" target="_blank">iichan.hk</a></td>
 	<td>4637123</td>
-	<td>TODO: детект ориг. имени картинок.</td>
+	<td></td>
 	<td>Wakaba 3.0.7</td>
 	<td>+</td>
 	<td>+</td>
@@ -91,7 +91,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://chuck.dfwk.ru/df/" target="_blank">chuck.dfwk.ru</a></td>
 	<td>152197</td>
-	<td>TODO: починить скрытие по имени и размеру картинок.</td>
+	<td></td>
 	<td>Kusaba</td>
 	<td>+</td>
 	<td></td>
@@ -118,7 +118,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://410chan.org/b/" target="_blank">410chan.org</a></td>
 	<td>123322</td>
-	<td>TODO: детект ориг. имени картинок.</td>
+	<td></td>
 	<td>Мод. Kusaba</td>
 	<td>+</td>
 	<td>+</td>
@@ -199,7 +199,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://rfch.rocks/rf/" target="_blank">rfch.rocks</a></td>
 	<td>38490</td>
-	<td>TODO: детект имени картинок.</td>
+	<td></td>
 	<td>Tinyboard v0.9.6-dev-22</td>
 	<td></td>
 	<td></td>
@@ -226,7 +226,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://owlchan.ru/b/" target="_blank">owlchan.ru</a></td>
 	<td>28894</td>
-	<td>TODO: детект ориг. имени картинок.</td>
+	<td></td>
 	<td>Мод. Kusaba</td>
 	<td></td>
 	<td></td>
@@ -289,7 +289,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://02ch.su/b/" target="_blank">02ch.su</a></td>
 	<td>9632</td>
-	<td>TODO: починить скрытие по имени и размеру картинок.</td>
+	<td></td>
 	<td>Kusaba X 0.9.4</td>
 	<td>+</td>
 	<td>+</td>
@@ -433,7 +433,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://zenchan.hk/z/" target="_blank">zenchan.hk</a></td>
 	<td>372</td>
-	<td>TODO: детект ориг. имени картинок.</td>
+	<td></td>
 	<td>Kusaba x 0.9.3</td>
 	<td></td>
 	<td></td>
@@ -490,15 +490,15 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="https://www.ponychan.net/pony/" target="_blank">ponychan.net</a></td>
 	<td>36827935</td>
-	<td>Постинг с ошибкой JSON.parse. Конфликт с внутренним автообновлением треда. TODO: починить скрытие по имени картинок.</td>
+	<td>Постинг с ошибкой JSON.parse. Конфликт с внутренним автообновлением треда.</td>
 	<td>Мод. Tinyboard</td>
 	<td></td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://55chan.org/b" target="_blank">55chan.org</a></td>
 	<td>23395404</td>
-	<td>Не работает разворот картинок. Постинг с ошибкой.</td>
+	<td></td>
 	<td>Vichan</td>
 	<td></td>
 </tr>
@@ -506,7 +506,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://8ch.net/b/" target="_blank">8ch.net</a></td>
 	<td>7672065</td>
-	<td>TODO: починить скрытие по имени картинок.</td>
+	<td></td>
 	<td>Vichan</td>
 	<td>+</td>
 </tr>
@@ -522,7 +522,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://niuchan.org/rd/" target="_blank">niuchan.org</a></td>
 	<td>395037</td>
-	<td>TODO: детект ориг. имени картинок.</td>
+	<td></td>
 	<td>Kusaba X</td>
 	<td></td>
 </tr>
@@ -535,10 +535,10 @@
 	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://brchan.org/b/" target="_blank">brchan.org</a></td>
 	<td>13417</td>
-	<td>Не работает разворот картинок. TODO: починить скрытие по имени картинок.</td>
+	<td></td>
 	<td>Vichan</td>
 	<td></td>
 </tr>
