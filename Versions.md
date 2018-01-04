@@ -2,6 +2,9 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
+>
+* Исправлен инфинитискролл на Tinyboard и Vichan бордах.
+
 [2018.1.4](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/c90a31bcd0c2e7079abca6b14644bbe80d2cc2be/Dollchan_Extension_Tools.user.js)
 
 >
