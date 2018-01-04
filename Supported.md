@@ -34,10 +34,10 @@
 	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://syn-ch.com/b/" target="_blank">syn-ch.com</a></td>
 	<td>4647778</td>
-	<td>Не работает инфинитискролл.</td>
+	<td></td>
 	<td>Мод. Tinyboard</td>
 	<td></td>
 	<td>+</td>
@@ -196,10 +196,10 @@
 	<td></td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://rfch.rocks/rf/" target="_blank">rfch.rocks</a></td>
 	<td>38490</td>
-	<td>TODO: детект имени картинок. Ошибка при инфинитискролле.</td>
+	<td>TODO: детект имени картинок.</td>
 	<td>Tinyboard v0.9.6-dev-22</td>
 	<td></td>
 	<td></td>
@@ -367,10 +367,10 @@
 	<td></td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://azuchan.cf/b/" target="_blank">azuchan.cf</a></td>
 	<td>1456</td>
-	<td>Не работает инфинитискролл.</td>
+	<td></td>
 	<td>Vichan</td>
 	<td></td>
 	<td></td>
@@ -406,7 +406,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="http://stephanielove.96.lt/b/" target="_blank">stephanielove.96.lt</a></td>
 	<td>471</td>
-	<td>Не работает инфинитискролл. Удаление постов происходит с ошибкой.</td>
+	<td>Удаление постов происходит с ошибкой.</td>
 	<td>Tinyboard v0.9.6-dev-22</td>
 	<td>Recap v1</td>
 	<td></td>
@@ -506,7 +506,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://8ch.net/b/" target="_blank">8ch.net</a></td>
 	<td>7672065</td>
-	<td>Не работает инфинитискролл. TODO: починить скрытие по имени картинок.</td>
+	<td>TODO: починить скрытие по имени картинок.</td>
 	<td>Vichan</td>
 	<td>+</td>
 </tr>
