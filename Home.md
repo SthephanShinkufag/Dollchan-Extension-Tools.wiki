@@ -13,7 +13,7 @@
 * [Руководство по корректировке времени](wiki/settings-time-ru)
 * [CSS трюки](wiki/css-tricks)
 
-Сообщения об ошибках в работе и прочие пожелания оставляйте в [Issues](https://github.com/sthephanshinkufag/dollchan-extension-tools/issues/new). Пожалуйста! Прежде чем написать обращение, прочитайте [руководство по написанию](wiki/Bug-writing-guidelines) обращения, и определитесь с его [типом](wiki/How_to_use_issue_tags).
+Сообщения об ошибках в работе и прочие пожелания оставляйте в [Issues](https://github.com/sthephanshinkufag/dollchan-extension-tools/issues/new). Пожалуйста! Прежде чем написать обращение, прочитайте [руководство по написанию](wiki/Bug-writing-guidelines) обращения, и определитесь с его [типом](wiki/How-to-use-issue-tags).
 
 Скрипт предоставляется с открытым незашифрованным кодом под [лицензией MIT](https://raw.githubusercontent.com/sthephanshinkufag/dollchan-extension-tools/master/LICENSE). Пользователь сам несет ответственность за использование скрипта.
 
