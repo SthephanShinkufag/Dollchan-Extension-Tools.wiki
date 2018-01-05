@@ -45,7 +45,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="https://www.ponychan.net/pony/" target="_blank">ponychan.net</a></td>
 	<td>36827935</td>
 	<td>JSON.parse error when reply. Conflict with native thread-updater.</td>
-	<td>Mod. Tinyboard</td>
+	<td>Mod. <a href="https://github.com/savetheinternet/Tinyboard">Tinyboard</a></td>
 	<td></td>
 </tr>
 <tr>
@@ -85,7 +85,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="http://ernstchan.com/b" target="_blank">ernstchan.com</a></td>
 	<td>105787</td>
 	<td></td>
-	<td>Phutaba</td>
+	<td><a href="https://github.com/ernstchan/phutaba">Phutaba</a></td>
 	<td>+</td>
 </tr>
 <tr>
@@ -135,7 +135,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="http://syn-ch.com/b/" target="_blank">syn-ch.com</a></td>
 	<td>4647778</td>
 	<td></td>
-	<td>Mod. Tinyboard</td>
+	<td><a href="https://github.com/twiforce/fukuro">Fukuro</a> (mod. Tinyboard)</td>
 	<td></td>
 	<td>+</td>
 </tr>
@@ -234,7 +234,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="https://neboard.me/" target="_blank">neboard.me</a></td>
 	<td>77976</td>
 	<td>Incompatible engine.</td>
-	<td>Custom</td>
+	<td><a href="https://bitbucket.org/neko259/neboard">Neboard</a> (on Python)</td>
 	<td></td>
 	<td></td>
 </tr>
@@ -249,10 +249,19 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><a href="https://kpop.re/all/" target="_blank">kpop.re</a></td>
+	<td>62190</td>
+	<td>Incompatible engine.</td>
+	<td><a href="https://github.com/cutechan/cutechan">Cutechan</a> (<a href="https://github.com/bakape/meguca">Meguca</a> fork)</td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
 	<td><a href="https://touhouchan.org/to/" target="_blank">touhouchan.org</a></td>
 	<td>60109</td>
 	<td>Incompatible engine.</td>
-	<td>Meguca</td>
+	<td><a href="https://github.com/bakape/meguca">Meguca</a></td>
 	<td></td>
 	<td></td>
 </tr>
@@ -270,7 +279,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="http://allchan.su/b" target="_blank">allchan.su</a></td>
 	<td>50665</td>
 	<td>Incompatible engine.</td>
-	<td>ololord.js</td>
+	<td><a href="https://github.com/ololoepepe/ololord.js">ololord.js</a></td>
 	<td>+</td>
 	<td></td>
 </tr>
@@ -279,7 +288,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="https://02ch.in/b/" target="_blank">02ch.in</a></td>
 	<td>48662</td>
 	<td>Incompatible engine.</td>
-	<td>Meguca</td>
+	<td><a href="https://github.com/bakape/meguca">Meguca</a></td>
 	<td></td>
 	<td></td>
 </tr>
@@ -288,7 +297,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="http://tumba.ch/b/" target="_blank">tumba.ch</a></td>
 	<td>38807</td>
 	<td>Incompatible engine.</td>
-	<td>ololord.js</td>
+	<td><a href="https://github.com/ololoepepe/ololord.js">ololord.js</a></td>
 	<td>+</td>
 	<td></td>
 </tr>
@@ -297,7 +306,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="http://rfch.rocks/rf/" target="_blank">rfch.rocks</a></td>
 	<td>38490</td>
 	<td></td>
-	<td>Tinyboard v0.9.6-dev-22</td>
+	<td><a <a href="https://github.com/savetheinternet/Tinyboard">Tinyboard</a> v0.9.6-dev-22</td>
 	<td></td>
 	<td></td>
 </tr>
@@ -313,7 +322,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://0chan.ru.net/b/" target="_blank">0chan.ru.net</a></td>
-	<td>29448</td>
+	<td>29464</td>
 	<td></td>
 	<td>Mod. Kusaba</td>
 	<td></td>
@@ -334,6 +343,15 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td>26567</td>
 	<td>Incompatible engine.</td>
 	<td>Custom</td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><a href="https://www.nullnyan.net/b" target="_blank">nullnyan.net</a></td>
+	<td>21791</td>
+	<td>Incompatible engine.</td>
+	<td>Katana X v1.2</td>
 	<td></td>
 	<td></td>
 </tr>
@@ -369,7 +387,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="http://haibane.ru/b" target="_blank">haibane.ru</a></td>
 	<td>11320</td>
 	<td>Incompatible engine.</td>
-	<td>Monaba (on Haskell)</td>
+	<td><a href="https://github.com/ahushh/Monaba">Monaba</a> (on Haskell)</td>
 	<td>+</td>
 	<td></td>
 </tr>
@@ -378,7 +396,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="http://lampach.net/r/" target="_blank">lampach.net</a></td>
 	<td>10542</td>
 	<td></td>
-	<td>TinyIB</td>
+	<td><a href="https://github.com/tslocum/TinyIB">TinyIB</a></td>
 	<td>Recap v2</td>
 	<td></td>
 </tr>
@@ -405,7 +423,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="https://chaos.cyberpunk.us/b" target="_blank">cyberpunk.us</a></td>
 	<td>6259</td>
 	<td>Incompatible engine.</td>
-	<td>Monaba (on Haskell)</td>
+	<td><a href="https://github.com/ahushh/Monaba">Monaba</a> (on Haskell)</td>
 	<td>+</td>
 	<td></td>
 </tr>
@@ -423,8 +441,17 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="http://xxu3lso4h2rh6wmrxiou3ax7r7la7x6dhoepnku3jvrlwp35pefq.b32.i2p.xyz/b/" target="_blank">102chan.i2p</a></td>
 	<td>5312</td>
 	<td>Initialization error.</td>
-	<td>TinyIB</td>
+	<td><a href="https://github.com/tslocum/TinyIB">TinyIB</a></td>
 	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="https://boards.haruhiism.net/abe/wakaba.html" target="_blank">haruhiism.net</a></td>
+	<td>4720</td>
+	<td></td>
+	<td>Wakaba 3.0.8</td>
+	<td>+</td>
 	<td></td>
 </tr>
 <tr>
@@ -432,7 +459,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="https://ronery.me/b/" target="_blank">ronery.me</a></td>
 	<td>4653</td>
 	<td>Incompatible engine.</td>
-	<td>LynxChan</td>
+	<td><a href="https://gitgud.io/LynxChan/LynxChan">LynxChan</a></td>
 	<td></td>
 	<td></td>
 </tr>
@@ -450,7 +477,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="http://klinchan.net/" target="_blank">klinchan.net</a></td>
 	<td>2377</td>
 	<td>Abandoned as of 15/04/03 &mdash; posting not allowed.. Initialization error.</td>
-	<td>TinyIB</td>
+	<td><a href="https://github.com/tslocum/TinyIB">TinyIB</a></td>
 	<td></td>
 	<td></td>
 </tr>
@@ -460,6 +487,15 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td>1751</td>
 	<td>Initialization error.</td>
 	<td>Mod. Kusaba</td>
+	<td>+</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="https://m-ch.ml/b/wakaba.html" target="_blank">m-ch.ml</a></td>
+	<td>1690</td>
+	<td>Images expanding not works (no names, no sizes).</td>
+	<td>Wakaba 3.0.9</td>
 	<td>+</td>
 	<td></td>
 </tr>
@@ -477,7 +513,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="http://www.0-chan.ru/b/" target="_blank">0-chan.ru</a></td>
 	<td>1178</td>
 	<td>Incompatible engine.</td>
-	<td>Meguca</td>
+	<td><a href="https://github.com/bakape/meguca">Meguca</a></td>
 	<td></td>
 	<td></td>
 </tr>
@@ -486,7 +522,7 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="http://23ch.ru/b/" target="_blank">23ch.ru</a></td>
 	<td>719</td>
 	<td>Post reply works incorrectly. Misplaced post previews. Errors in the post form. Can't delete posts.</td>
-	<td>Mod. Tinyboard</td>
+	<td>Mod. <a <a href="https://github.com/savetheinternet/Tinyboard">Tinyboard</a></td>
 	<td></td>
 	<td></td>
 </tr>
@@ -504,8 +540,26 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="http://stephanielove.96.lt/b/" target="_blank">stephanielove.96.lt</a></td>
 	<td>471</td>
 	<td>Posts deletion works with error.</td>
-	<td>Tinyboard v0.9.6-dev-22</td>
+	<td><a <a href="https://github.com/savetheinternet/Tinyboard">Tinyboard</a> v0.9.6-dev-22</td>
 	<td>Recap v1</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="https://board.animedebil.ru/a/" target="_blank">animedebil.ru</a></td>
+	<td>441</td>
+	<td>Posts premoderation there.</td>
+	<td><a href="https://github.com/tslocum/TinyIB">TinyIB</a></td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><a href="http://2watch.su/b/" target="_blank">2watch.su</a></td>
+	<td>426</td>
+	<td>The built-in old Dollchan blocks the work.</td>
+	<td>Kusaba x 0.9 + Dollchan</td>
+	<td></td>
 	<td></td>
 </tr>
 <tr>
@@ -513,7 +567,16 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td><a href="http://the-deep.hol.es/b/index.html" target="_blank">the-deep.hol.es</a></td>
 	<td>420</td>
 	<td>Posts deletion works incorrectly.</td>
-	<td>Tinyboard v0.9.6-dev-22</td>
+	<td><a <a href="https://github.com/savetheinternet/Tinyboard">Tinyboard</a> v0.9.6-dev-22</td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><a href="https://crychan.com/b/" target="_blank">crychan.com</a></td>
+	<td>396</td>
+	<td>Incompatible engine.</td>
+	<td>Custom</td>
 	<td></td>
 	<td></td>
 </tr>
@@ -533,6 +596,15 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td></td>
 	<td>Kusaba x 0.9.3</td>
 	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="http://cn.urbanculture.in/b/" target="_blank">cn.urbanculture.in</a></td>
+	<td>113</td>
+	<td></td>
+	<td>Mod. <a <a href="https://github.com/savetheinternet/Tinyboard">Tinyboard</a></td>
+	<td>Recap v2</td>
 	<td></td>
 </tr>
 <tr>
