@@ -3,6 +3,8 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
 >
+* Исправлена работа коррекции времени.
+* Исправлено сохранение настроек на `krautchan.net`.
 * Исправлен детектор настоящих имён картинок на некоторых бордах.
 * Исправлен инфинитискролл на Tinyboard и Vichan бордах.
 
