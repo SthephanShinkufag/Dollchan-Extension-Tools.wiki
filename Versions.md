@@ -3,6 +3,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
 >
+* Исправлена ошибка в сhrome-расширении &mdash; скрипт загружался только в основном фрейме.
 * Поддержка видео-файлов формата `.ogv`. Исправлена предзагрузка и перетягивание `.mp4` файлов.
 * Исправлена работа коррекции времени.
 * Исправлено сохранение настроек на `krautchan.net`.
