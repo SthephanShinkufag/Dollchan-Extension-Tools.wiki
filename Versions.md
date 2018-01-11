@@ -3,6 +3,8 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
 >
+* На бордах со встроенным Dollchan (`lolifox.org`, `kropyva.ch`, `ponyach.ru`, `2watch.su`), если его отключить кнопкой "Включить/выключить Dollchan", то будет запускаться обычный.
+* Множественные исправления для `lolifox.org`
 * Исправлена ошибка в сhrome-расширении &mdash; скрипт загружался только в основном фрейме.
 * Поддержка видео-файлов формата `.ogv`. Исправлена предзагрузка и перетягивание `.mp4` файлов.
 * Исправлена работа коррекции времени.
