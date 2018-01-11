@@ -54,10 +54,10 @@
 	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="https://ponyach.ru/b/" target="_blank">ponyach.ru</a></td>
 	<td>2049087</td>
-	<td></td>
+	<td>Выключите встроенный Dollchan.</td>
 	<td>Мод. Kusaba + Dollchan</td>
 	<td>Recap v2</td>
 	<td>+</td>
@@ -171,10 +171,10 @@
 	<td></td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="https://kropyva.ch/b/" target="_blank">kropyva.ch</a></td>
 	<td>55940</td>
-	<td>Встроенный Dollchan старой версии блокирует работу.</td>
+	<td>Выключите встроенный Dollchan.</td>
 	<td><a href="https://github.com/vichan-devel/vichan">Vichan</a> + Dollchan</td>
 	<td></td>
 	<td>+</td>
@@ -216,10 +216,10 @@
 	<td></td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="https://lolifox.org/b/" target="_blank">lolifox.org</a></td>
 	<td>30880</td>
-	<td>Встроенный Dollchan старой версии блокирует работу.</td>
+	<td>Выключите встроенный Dollchan.</td>
 	<td><a href="https://github.com/vichan-devel/vichan">Vichan</a> + Dollchan</td>
 	<td></td>
 	<td></td>
@@ -459,10 +459,10 @@
 	<td></td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="http://2watch.su/b/" target="_blank">2watch.su</a></td>
 	<td>426</td>
-	<td>Встроенный Dollchan старой версии блокирует работу.</td>
+	<td>Выключите встроенный Dollchan.</td>
 	<td>Kusaba x 0.9 + Dollchan</td>
 	<td></td>
 	<td></td>
