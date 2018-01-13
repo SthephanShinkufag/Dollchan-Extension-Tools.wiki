@@ -3,6 +3,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
 >
+* Добавлена возможность выбора нескольких файлов. [Пример](https://user-images.githubusercontent.com/1059874/34905269-d3bbafb8-f85d-11e7-9c88-f46aaa093aa8.gif).
 * На бордах со встроенным Dollchan (`lolifox.org`, `kropyva.ch`, `ponyach.ru`, `2watch.su`), если его отключить кнопкой "Включить/выключить Dollchan", то будет запускаться обычный.
 * Множественные исправления для `lolifox.org`
 * Исправлена ошибка в сhrome-расширении &mdash; скрипт загружался только в основном фрейме.
