@@ -2,6 +2,8 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
+[2018.1.15](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/f3b40dc27a121c9d7790e540c94dda8422a02985/Dollchan_Extension_Tools.user.js)
+
 >
 * Добавлена возможность выбора нескольких файлов. [Пример](https://user-images.githubusercontent.com/1059874/34905269-d3bbafb8-f85d-11e7-9c88-f46aaa093aa8.gif). Опции `Отправка постов без перезагрузки* ` и `Улучшенное поле добавления файлов` должны быть включены.
 * На бордах со встроенным Dollchan (`lolifox.org`, `kropyva.ch`, `ponyach.ru`, `2watch.su`), если его отключить кнопкой "Включить/выключить Dollchan", то будет запускаться обычный.
