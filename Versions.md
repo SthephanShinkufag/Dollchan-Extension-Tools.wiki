@@ -4,7 +4,7 @@
 
 >
 * Убрана устаревшая опция `"HTML5/Flash"` для YouTube/Vimeo-плеера.
-* Firefox/Nightly 58+ &mdahs; существует баг с закрытием раскрытых webm/mp4/ogv. Специально для них добавлена кнопка с крестиком для закрытия видео.
+* `Firefox/Nightly 58+` &mdash; существует баг с закрытием раскрытых webm/mp4/ogv. Специально для них добавлена кнопка с крестиком для закрытия видео.
 
 [2018.1.15](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/f3b40dc27a121c9d7790e540c94dda8422a02985/Dollchan_Extension_Tools.user.js)
 
