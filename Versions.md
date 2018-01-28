@@ -3,7 +3,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
 >
-* Поддержка имиджбордов на движке [LynxChan](https://gitgud.io/LynxChan/LynxChan). Например http://endchan.xyz, http://ronery.me, http://lynxhub.com, https://mewch.net, http://bunkerchan.xyz, http://spacechan.xyz и т.п.
+* Поддержка имиджбордов на движке [LynxChan](https://gitgud.io/LynxChan/LynxChan). Например http://ronery.me, http://endchan.xyz, http://lynxhub.com, https://mewch.net, http://bunkerchan.xyz, http://spacechan.xyz и т.п.
 * Убрана устаревшая опция `"HTML5/Flash"` для YouTube/Vimeo-плеера.
 * `Firefox/Nightly 58+` &mdash; существует баг с закрытием раскрытых webm/mp4/ogv. Специально для них добавлена кнопка с крестиком для закрытия видео.
 
