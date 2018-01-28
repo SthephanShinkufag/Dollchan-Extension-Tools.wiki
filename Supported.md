@@ -342,6 +342,15 @@
 	<td></td>
 </tr>
 <tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="https://ronery.me/b/" target="_blank">ronery.me</a></td>
+	<td>5716</td>
+	<td></td>
+	<td><a href="https://gitgud.io/LynxChan/LynxChan">LynxChan</a></td>
+	<td>+</td>
+	<td></td>
+</tr>
+<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
 	<td><a href="http://xxu3lso4h2rh6wmrxiou3ax7r7la7x6dhoepnku3jvrlwp35pefq.b32.i2p.xyz/b/" target="_blank">102chan.i2p</a></td>
 	<td>5312</td>
@@ -357,15 +366,6 @@
 	<td></td>
 	<td>Wakaba 3.0.8</td>
 	<td>+</td>
-	<td></td>
-</tr>
-<tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
-	<td><a href="https://ronery.me/b/" target="_blank">ronery.me</a></td>
-	<td>4653</td>
-	<td>Несовместимый движок.</td>
-	<td><a href="https://gitgud.io/LynxChan/LynxChan">LynxChan</a></td>
-	<td></td>
 	<td></td>
 </tr>
 <tr>
@@ -606,6 +606,14 @@
 	<td>105787</td>
 	<td></td>
 	<td><a href="https://github.com/ernstchan/phutaba">Phutaba</a></td>
+	<td>+</td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="http://endchan.xyz/pol/" target="_blank">endchan.xyz</a></td>
+	<td>63483</td>
+	<td></td>
+	<td><a href="https://gitgud.io/LynxChan/LynxChan">LynxChan</a></td>
 	<td>+</td>
 </tr>
 <tr>
