@@ -90,6 +90,14 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="http://endchan.xyz/pol/" target="_blank">endchan.xyz</a></td>
+	<td>63483</td>
+	<td></td>
+	<td><a href="https://gitgud.io/LynxChan/LynxChan">LynxChan</a></td>
+	<td>+</td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://brchan.org/b/" target="_blank">brchan.org</a></td>
 	<td>13417</td>
 	<td></td>
@@ -434,6 +442,15 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td>Initialization error.</td>
 	<td>Kusaba X 0.9</td>
 	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="https://ronery.me/b/" target="_blank">ronery.me</a></td>
+	<td>5716</td>
+	<td></td>
+	<td><a href="https://gitgud.io/LynxChan/LynxChan">LynxChan</a></td>
+	<td>+</td>
 	<td></td>
 </tr>
 <tr>
