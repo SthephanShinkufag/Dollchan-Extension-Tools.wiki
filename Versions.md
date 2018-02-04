@@ -3,6 +3,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
 >
+* `2ch.hk`: `"Настройки"` > `"Форма"` > `"Использовать альтернативную капчу"` &mdash; В качестве альтернативной используется цифровая капча (2chaptcha). Можно переключать опцию на лету, капча автоматически перестраивается.
 * `4chan.org`: исправлена работа с рекапчей. Опция `"Настройки"` - `"Форма"` - `"4chan: альтернативная капча*"` изменена на `"Использовать альтернативную капчу"` (отключена по умолчанию). В качестве альтернативной используется NoScript-рекапча.
 * Поддержка имиджбордов на движке [LynxChan](https://gitgud.io/LynxChan/LynxChan). Например http://ronery.me, http://endchan.xyz, http://lynxhub.com, https://mewch.net, http://bunkerchan.xyz, http://spacechan.xyz и т.п.
 * Убрана устаревшая опция `"HTML5/Flash"` для YouTube/Vimeo-плеера.
