@@ -2,6 +2,8 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
+[2018.2.8](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/199df2feb9cc4c2d9a3868073b310d3cb0a86a17/Dollchan_Extension_Tools.user.js)
+
 >
 * `2ch.hk`: `"Настройки"` > `"Форма"` > `"Использовать альтернативную капчу"` &mdash; В качестве альтернативной используется цифровая капча (2chaptcha). Можно переключать опцию на лету, капча автоматически перестраивается.
 * `4chan.org`: исправлена работа с рекапчей. Опция `"Настройки"` - `"Форма"` - `"4chan: альтернативная капча*"` изменена на `"Использовать альтернативную капчу"` (отключена по умолчанию). В качестве альтернативной используется NoScript-рекапча.
