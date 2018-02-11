@@ -2,6 +2,10 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+.
 
+>
+* Новая фича: кнопка `"Автоматически воспроизводить следующее видео"` ([скриншот](https://user-images.githubusercontent.com/1059874/36074527-9c6b0b50-0f49-11e8-91af-791601a56371.png)). Когда кнопка активирована &mdash; по окончанию проигрывания текущего видео автоматически стартует следующее видео на странице, игнорируя картинки.
+* Кнопки навигации картинок переведены в SVG, также к ним применён стиль панели для общего единообразия.
+
 [2018.2.8](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/199df2feb9cc4c2d9a3868073b310d3cb0a86a17/Dollchan_Extension_Tools.user.js)
 
 >
