@@ -236,7 +236,8 @@
 * Исправлено раскрытие картинок "В посте".
 * Исправлено раскрытие картинок на бордах, где не указан их размер (напр. [2chan](http://dat.2chan.net/b)). Картинки при раскрытии сначала загружаются полностью, а потом корректно разворачиваются.
 
-[2015.11.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/0231d99f7aef44de5e5129ecfd55d83e4bc986ea/Dollchan_Extension_Tools.user.js)
+[2015.11.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/0231d99f7aef44de5e5129ecfd55d83e4bc986ea/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/0231d99f7aef44de5e5129ecfd55d83e4bc986ea/src/Dollchan_Extension_Tools.es6.user.js)
 
 >
 * Исправлена утечка памяти, связанная с ajax-загрузкой.
@@ -244,7 +245,8 @@
 * Исправлены проблемы с постингом и обновлением Избранного.
 * Исправлена загрузка страниц в хроморасширении.
 
-[2015.11.26](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7b2d9405604c9df6534af998f8bf359e0745c63b/Dollchan_Extension_Tools.user.js)
+[2015.11.26](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7b2d9405604c9df6534af998f8bf359e0745c63b/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7b2d9405604c9df6534af998f8bf359e0745c63b/src/Dollchan_Extension_Tools.es6.user.js)
 
 >
 * Детект своих постов там, где это реализовано в движке: `2ch.hk`, `4chan.org`, `2--ch.ru`, Tinyboard-доски. >>Ссылки на ваши посты помечаются как `(You)`.
@@ -270,7 +272,8 @@
 * Исправлена кнопка обновления тредов при отключенном апдейтере.
 * Новая опция: `Настройки` > `Посты` > `Показывать только оп-посты в списке тредов*`. Теперь все посты на странице кроме оп-постов скрываются, а под каждым тредом появляется кнопка `[Показать посты]`, позволяющая вернуть тред в первоначальный вид.
 
-[2015.10.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2b4e50f868d1a9a333705808aa757f5a6bf361a5/Dollchan_Extension_Tools.user.js)
+[2015.10.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2b4e50f868d1a9a333705808aa757f5a6bf361a5/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2b4e50f868d1a9a333705808aa757f5a6bf361a5/src/Dollchan_Extension_Tools.es6.user.js)
 
 >
 * В меню раскрытия треда добавляется опция `Показать еще 10`. Подгружает 10 постов из глубины треда и новые посты в конце.
@@ -289,7 +292,8 @@
 * В заголовке `Настроек`/`Избранного`/`Скрытого`/`Видео` появляются кнопки "Прикрепить/Открепить", как в форме быстрого ответа. После нажатия они становятся полноценными окнами, которые можно перетаскивать.
 * Добавлена кнопка закрытия для `Настроек`/`Избранного`/`Скрытого`/`Видео`.
 
-[2015.8.27](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6359368ee43bedd11fed86b5dab674c954a2e3d8/Dollchan_Extension_Tools.user.js)
+[2015.8.27](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6359368ee43bedd11fed86b5dab674c954a2e3d8/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6359368ee43bedd11fed86b5dab674c954a2e3d8/src/Dollchan_Extension_Tools.es6.user.js)
 
 >
 * Теперь добавленные вручную треды помечаются в `Избранном` звездочкой.
@@ -313,7 +317,8 @@
 * Исправлена опция `Растягивать посты по ширине экрана` на `krautchan.net`.
 * Изменена опция `Картинки` > `Скачивать полные версии картинок*` на селектор. Варианты выбора: `Откл.`, `Все подряд`, `Только GIF`, `Кроме GIF`.
 
-[2015.7.2](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1141b7e82df6c848fd1d8bb8020076ab56d944cd/Dollchan_Extension_Tools.user.js)
+[2015.7.2](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1141b7e82df6c848fd1d8bb8020076ab56d944cd/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1141b7e82df6c848fd1d8bb8020076ab56d944cd/src/Dollchan_Extension_Tools.es6.user.js)
 
 >
 * Исправлено отображение картинок в уведомлениях рабочего стола.
@@ -324,7 +329,8 @@
 * `304` ответы от сервера теперь не обрабатываются парсером.
 * Исправлены командные кнопки macintosh.
 
-[2015.6.10](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/5a02a0e7a9ce64bb3d4cb2f4cb0213ca225d3a28/Dollchan_Extension_Tools.user.js)
+[2015.6.10](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/5a02a0e7a9ce64bb3d4cb2f4cb0213ca225d3a28/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/5a02a0e7a9ce64bb3d4cb2f4cb0213ca225d3a28/src/Dollchan_Extension_Tools.es6.user.js)
 
 >
 * Исправлен постинг на `2ch.hk`.
@@ -343,7 +349,8 @@
 * Новая опция: `Форма` > `Вставлять пробел при цитировании "> "`.
 * Теперь треды не добавляются автоматически в избранное при ошибке отправки поста.
 
-[2015.4.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/647362f87fa76d424d11b34121fa36b101a54610/Dollchan_Extension_Tools.user.js)
+[2015.4.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/647362f87fa76d424d11b34121fa36b101a54610/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/647362f87fa76d424d11b34121fa36b101a54610/src/Dollchan_Extension_Tools.es6.user.js)
 
 >
 * Теперь, при раскрытии картинок из превью, они не исчезают при убирании с них курсора.
