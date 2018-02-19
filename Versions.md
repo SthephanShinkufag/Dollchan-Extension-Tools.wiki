@@ -1,6 +1,6 @@
 [Разрабатываемая ES5 версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)  &mdash; доступна для всех браузеров.
 
-[Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 54+, Chrome 59+, Opera 42+.
+[Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 52+, Chrome 55+, Opera 42+.
 
 [2018.2.19](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bc3963b2e3c5abaf98b658b4c69836aa74591b19/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bc3963b2e3c5abaf98b658b4c69836aa74591b19/src/Dollchan_Extension_Tools.es6.user.js)
