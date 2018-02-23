@@ -2,6 +2,9 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 52+, Chrome 55+, Opera 42+.
 
+>
+* Теперь Dollchan повторно не запускается на локально сохранённых тредах. Скрыты из настроек все опции, которые не имеют смысла в сохранённых тредах. Исправлена работа с embedded-картинками (которые добавляются к .jpg/.png/.gif-ссылкам) в сохранённых тредах.
+
 [2018.2.19](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bc3963b2e3c5abaf98b658b4c69836aa74591b19/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bc3963b2e3c5abaf98b658b4c69836aa74591b19/src/Dollchan_Extension_Tools.es6.user.js)
 
