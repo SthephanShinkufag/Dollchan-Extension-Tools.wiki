@@ -1,6 +1,6 @@
-[Разрабатываемая ES5 версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)  &mdash; доступна для всех браузеров.
+[Разрабатываемая ES5 версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)  &mdash; для всех браузеров (Firefox 23+, Opera 12+).
 
-[Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; для Firefox 52+, Chrome 55+, Opera 42+.
+[Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
 * К `.jpg/.png/.gif`-ссылкам теперь добавляются кнопки поиска. Должны быть включны опции `"Ссылки"` > `"Загружать картинки к jpg/png/gif ссылкам*"` и `"Картинки"` > `"Добавлять кнопки "Поиск" для картинок"`.
