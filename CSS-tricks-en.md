@@ -27,11 +27,12 @@ where ID is:
 * "Turn on/off the script" &mdash; `de-panel-enable`
 * "List of posts/images/posters in thread" (the whole thing) &mdash; `de-panel-info`
 
-*Example CSS that hides all of them*<br>
-**!!NOTE**: if you closed the settings window and can't open it again because you disabled the button (#de-panel-cfg) with the CSS below, press `Alt+S` to open the `"Settings"` window.
+Example CSS that hides all of them except the `"Settings"`:
 ```css
-#de-panel-cfg, #de-panel-fav, #de-panel-hid, #de-panel-refresh, #de-panel-vid, #de-panel-goback, #de-panel-gonext, #de-panel-goup, #de-panel-godown, #de-panel-expimg, #de-panel-maskimg, #de-panel-preimg, #de-panel-savethr, #de-panel-upd-on, #de-panel-upd-off, #de-panel-audio-off, #de-panel-catalog, #de-panel-info, #de-panel-enable { display: none !important; }
+#de-panel-fav, #de-panel-hid, #de-panel-refresh, #de-panel-vid, #de-panel-goback, #de-panel-gonext, #de-panel-goup, #de-panel-godown, #de-panel-expimg, #de-panel-maskimg, #de-panel-preimg, #de-panel-savethr, #de-panel-upd-on, #de-panel-upd-off, #de-panel-audio-off, #de-panel-catalog, #de-panel-info, #de-panel-enable { display: none !important; }
 ```
+
+If you closed the settings window and can't open it again because you disabled the button `#de-panel-cfg`, press `Alt+S` to open the `"Settings"` window.
 
 **How to disable the counter of posts/images/posters separately?**
 
@@ -57,6 +58,11 @@ For posters:
 #de-panel { right: 50%; transform: translateX(50%); border-radius: 15px 15px 0px 0px; }
 ```
 
+Also place in the center `"Settings"` window, `"Favorites"`, etc:
+```css
+.de-win-fixed { right: 50% !important; transform: translateX(50.5%); }
+```
+
 **How to place the thread at the center of a browser window?**
 ```css
 body { margin: auto; width: 1000px; }
@@ -64,8 +70,7 @@ body { margin: auto; width: 1000px; }
 
 **How to lock the panel at the top of the thread above the OP?**
 ```css
-#de-main { margin-top: 0; }
-#de-panel { position: static; width: auto; float: left; }
+#de-panel { position: static; float: right; }
 ```
 
 **How to remove the `(OP)` tag from `>>links` to the OP?**
@@ -126,7 +131,7 @@ Replace `black` with a desired color, for example `#800000` for `iichan.hk`.
 
 **How to rotate opened images/webms by 90º?**
 ```css
-.de-img-center { transform: rotate(90deg); }
+.de-fullimg-center { transform: rotate(90deg); }
 ```
 
 **How to remove deleted posts (posts marked as `"deleted"`)?**
@@ -138,6 +143,11 @@ Replace `black` with a desired color, for example `#800000` for `iichan.hk`.
 ```css
 #de-panel-expimg > .de-panel-svg { display: none; }
 #de-panel-expimg { background-image: url(data:image/gif;base64,R0lGODlhGQAZAIAAAPDw8P///yH5BAEAAAEALAAAAAAZABkAQAI9jI+pGwDn4GPL2Wep3rxXFEFel42mBE6kcYXqFqYnVc72jTPtS/KNr5OJOJMdq4diAXWvS065NNVwseehAAA7); background-repeat: no-repeat; background-position: center; }
+```
+
+**How to disable the "Enter a link to the file" button in the reply form (blue round button with plus)?**
+```css
+.de-file-off > .de-file-utils { opacity: 0; }
 ```
 
 **How to customize post buttons' colors?**
