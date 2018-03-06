@@ -57,6 +57,11 @@
 #de-panel { right: 50%; transform: translateX(50%); border-radius: 15px 15px 0px 0px; }
 ```
 
+Также открывать по центру окна `"Настроек"`, `"Избранного"`, и т.д.:
+```css
+.de-win-fixed { right: 50% !important; transform: translateX(50.5%); }
+```
+
 **Как разместить весь тред по центру страницы?**
 ```css
 body { margin: auto; width: 1000px; }
