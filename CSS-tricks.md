@@ -27,11 +27,12 @@
 * "Выключение скрипта" &mdash; `de-panel-enable`
 * "Счетчик постов/картинок/постящих" (целиком) &mdash; `de-panel-info`
 
-*Пример CSS, который скроет все кнопки*<br>
-**!!ВНИМАНИЕ**: если вы закрыли окно настроек и не можете их снова открыть из-за того, что код ниже скрыл кнопку `#de-panel-cfg`, нажмите `Alt+S`, чтобы открыть окно `"Настройки"`.
+*Пример CSS, который скроет все кнопки, кроме "Настроек"*<br>
 ```css
-#de-panel-cfg, #de-panel-fav, #de-panel-hid, #de-panel-refresh, #de-panel-vid, #de-panel-goback, #de-panel-gonext, #de-panel-goup, #de-panel-godown, #de-panel-expimg, #de-panel-maskimg, #de-panel-preimg, #de-panel-savethr, #de-panel-upd-on, #de-panel-upd-off, #de-panel-audio-off, #de-panel-catalog, #de-panel-info, #de-panel-enable { display: none !important; }
+#de-panel-fav, #de-panel-hid, #de-panel-refresh, #de-panel-vid, #de-panel-goback, #de-panel-gonext, #de-panel-goup, #de-panel-godown, #de-panel-expimg, #de-panel-maskimg, #de-panel-preimg, #de-panel-savethr, #de-panel-upd-on, #de-panel-upd-off, #de-panel-audio-off, #de-panel-catalog, #de-panel-info, #de-panel-enable { display: none !important; }
 ```
+
+Если вы закрыли окно настроек и не можете их снова открыть из-за того, что скрыли кнопку `#de-panel-cfg`, нажмите `Alt+S`, чтобы открыть окно `"Настройки"`.
 
 **Как отдельно отключить счетчики постов/картинок/постящих?**
 
@@ -69,8 +70,7 @@ body { margin: auto; width: 1000px; }
 
 **Как закрепить панель скрипта наверху треда над оп-постом?**
 ```css
-#de-main { margin-top: 0; }
-#de-panel { position: static; width: auto; float: left; }
+#de-panel { position: static; float: right; }
 ```
 
 **Как отключить пометку `(OP)` у `>>ссылок` на оп-пост?**
