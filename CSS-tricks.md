@@ -28,7 +28,6 @@
 * "Счетчик постов/картинок/постящих" (целиком) &mdash; `de-panel-info`
 
 Пример CSS, который скроет все кнопки, кроме `"Настроек"`:
-
 ```css
 #de-panel-fav, #de-panel-hid, #de-panel-refresh, #de-panel-vid, #de-panel-goback, #de-panel-gonext, #de-panel-goup, #de-panel-godown, #de-panel-expimg, #de-panel-maskimg, #de-panel-preimg, #de-panel-savethr, #de-panel-upd-on, #de-panel-upd-off, #de-panel-audio-off, #de-panel-catalog, #de-panel-info, #de-panel-enable { display: none !important; }
 ```
