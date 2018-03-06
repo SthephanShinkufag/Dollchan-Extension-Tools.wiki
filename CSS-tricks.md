@@ -27,7 +27,8 @@
 * "Выключение скрипта" &mdash; `de-panel-enable`
 * "Счетчик постов/картинок/постящих" (целиком) &mdash; `de-panel-info`
 
-*Пример CSS, который скроет все кнопки, кроме "Настроек"*<br>
+Пример CSS, который скроет все кнопки, кроме `"Настроек"`:
+
 ```css
 #de-panel-fav, #de-panel-hid, #de-panel-refresh, #de-panel-vid, #de-panel-goback, #de-panel-gonext, #de-panel-goup, #de-panel-godown, #de-panel-expimg, #de-panel-maskimg, #de-panel-preimg, #de-panel-savethr, #de-panel-upd-on, #de-panel-upd-off, #de-panel-audio-off, #de-panel-catalog, #de-panel-info, #de-panel-enable { display: none !important; }
 ```
@@ -58,7 +59,7 @@
 #de-panel { right: 50%; transform: translateX(50%); border-radius: 15px 15px 0px 0px; }
 ```
 
-Также открывать по центру окна `"Настроек"`, `"Избранного"`, и т.д.:
+Также открывать по центру `"Настройки"`, `"Избранное"`, и т.д.:
 ```css
 .de-win-fixed { right: 50% !important; transform: translateX(50.5%); }
 ```
@@ -131,7 +132,7 @@ body { margin: auto; width: 1000px; }
 
 **Как сделать поворот на 90º раскрытых по центру картинок/вебм?**
 ```css
-.de-img-center { transform: rotate(90deg); }
+.de-fullimg-center { transform: rotate(90deg); }
 ```
 
 **Как убрать удаленные посты (помеченные как `"удалено"`)?**
