@@ -134,6 +134,11 @@ Replace `black` with a desired color, for example `#800000` for `iichan.hk`.
 .de-fullimg-center { transform: rotate(90deg); }
 ```
 
+**How to increase a frame thickness around the images/webm?**
+```css
+.de-fullimg-center { border: 10px solid #444 !important; }
+```
+
 **How to remove deleted posts (posts marked as `"deleted"`)?**
 ```css
 .de-wrap-removed { display: none; }
