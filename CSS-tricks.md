@@ -134,6 +134,12 @@ body { margin: auto; width: 1000px; }
 .de-fullimg-center { transform: rotate(90deg); }
 ```
 
+**Как увеличить рамку вокруг картинок/вебм?**
+
+```css
+.de-fullimg-center { border: 10px solid #444 !important; }
+```
+
 **Как убрать удаленные посты (помеченные как `"удалено"`)?**
 ```css
 .de-wrap-removed { display: none; }
