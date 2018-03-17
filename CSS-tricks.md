@@ -137,7 +137,7 @@ body { margin: auto; width: 1000px; }
 Полезно для Firefox 59 и выше, где есть баг с обработчиком клика по видео.
 Если рамка в 10 пикселей слишком узкая, можно убрать по бокам и снизу, чтобы не мешали, а сделать шапку сверху потолще, как в окошке `"Настроек"` или `"Избранного"` например:
 ```css
-.de-fullimg-center.de-fullimg-video { border-top: 20px solid #444 !important; border-radius: 10px 10px 0 0; cursor: pointer; }
+.de-fullimg-center { border-top: 20px solid #444 !important; border-radius: 10px 10px 0 0; cursor: pointer; }
 ```
 
 **Как убрать удаленные посты (помеченные как `"удалено"`)?**
