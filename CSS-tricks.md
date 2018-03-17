@@ -134,7 +134,7 @@ body { margin: auto; width: 1000px; }
 .de-fullimg-center { transform: rotate(90deg); }
 ```
 
-**Как увеличить рамку вокруг картинок/вебм?**
+**Как увеличить толщину рамки вокруг картинок/вебм?**
 
 ```css
 .de-fullimg-center { border: 10px solid #444 !important; }
