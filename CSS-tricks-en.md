@@ -118,14 +118,8 @@ body { margin: auto; width: 1000px; }
 
 **How to add square brackets `[123]` around post counters in `Favorites`?**
 ```css
-.de-fav-inf-old::before {
-    content: "[";
-    color: black;
-}
-.de-fav-inf-old::after {
-    content: "]";
-    color: black;
-}
+.de-fav-inf-old::before { content: "["; color: black; }
+.de-fav-inf-old::after { content: "]"; color: black; }
 ```
 Replace `black` with a desired color, for example `#800000` for `iichan.hk`.
 
