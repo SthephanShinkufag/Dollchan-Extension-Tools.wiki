@@ -1,3 +1,5 @@
+[[Read in English](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/versions-en)]
+
 [Разрабатываемая ES5 версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)  &mdash; для всех браузеров (Firefox 23+, Opera 12+).
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
