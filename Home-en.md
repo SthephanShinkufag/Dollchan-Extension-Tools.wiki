@@ -4,7 +4,7 @@
 
 The script has both cross-browser and cross-board working scope. A list of supported sites includes all imageboards based on wakaba, kusaba, their derivatives, or any other board engine that generates a html source parsable by the script, implying no critical changes were made by board maintainers. Otherwise, the script will either block itself or will not work correctly.
 
-* [Versions and changelog](wiki/versions-en)
+* [Versions and changelog](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/versions-en)
 * [Supported imageboards](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/supported-en)
 * [Script installation](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/installation-en)
 * [Dollchan API](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/dollchan-api-en)
