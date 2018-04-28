@@ -8,7 +8,7 @@
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3a5f5fb3ae4f6ac513c889082f616813cc5d6dcd/src/Dollchan_Extension_Tools.es6.user.js)
 
 >
-* *Chrome* &mdash; Исправлена ошибка `Cannot read property 'forEach' of undefined` при отправке сообщений.
+* *Chrome* &mdash; Исправлена ошибка `Cannot read property 'forEach' of undefined` при отправке сообщений, исправлена ошибка с применением настроек в хроморасширении.
 * *2ch.hk* &mdash; убрана рекапча и опция `"Использовать альтернативную капчу"`, 2chaptcha оставлена как основная.
 * Реализовано автодобавление в `"Избранное"` при создании треда.
 * Отключено автодобавление в `"Избранное"` при ответе с сажей.
