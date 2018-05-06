@@ -5,6 +5,8 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
+* Прекращена поддержка `krautchan.net`, `0chan.hk`.
+* Поддержка `kohlchan.net`.
 * *2ch.hk* &mdash; увеличен размер капчи. 
 
 [2018.4.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3a5f5fb3ae4f6ac513c889082f616813cc5d6dcd/Dollchan_Extension_Tools.user.js) |
