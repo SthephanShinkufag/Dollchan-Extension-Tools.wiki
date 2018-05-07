@@ -8,7 +8,7 @@
 * Исправлена работа на Kusaba-досках, в том числе и на `410chan.org`.
 * Прекращена поддержка `krautchan.net`, `0chan.hk`.
 * Поддержка `kohlchan.net`.
-* *2ch.hk* &mdash; увеличен размер капчи. 
+* *2ch.hk* &mdash; увеличен размер капчи, исправлено дублирование потстов при автообновлении треда в хроморасширении.
 
 [2018.4.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3a5f5fb3ae4f6ac513c889082f616813cc5d6dcd/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3a5f5fb3ae4f6ac513c889082f616813cc5d6dcd/src/Dollchan_Extension_Tools.es6.user.js)
