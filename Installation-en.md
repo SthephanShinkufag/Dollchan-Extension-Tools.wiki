@@ -1,7 +1,15 @@
 [[Read in Russian](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/installation)]
 
-## Supported browsers
+## ESNext and ES5 versions
 
+What is the difference? Functionally, the ESNext version of Dollchan is no different from ES5.
+
+ESNext means using a new standards of the JavaScript language, in which many useful features were implemented. Dollchan is developed using these new standards and specifications.
+
+The ES5 version of Dollchan is obtained by compiling from ESNext, using [babel](https://babeljs.io/) to support older browsers.
+It is expected that the ESNext version will work a little faster in new browsers because they support new language standards natively, and do not need the babel-emulation that is used in the compiled ES5 version.
+
+## Supported browsers
 
 <h3 id="Firefox">Mozilla Firefox</h3>
 
