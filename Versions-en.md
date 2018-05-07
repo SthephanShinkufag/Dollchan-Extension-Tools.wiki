@@ -5,6 +5,7 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
+* Fixed Kusaba boards, including `410chan.org` and others.
 * Removed support for `krautchan.net`, `0chan.hk`.
 * Added support for `kohlchan.net`.
 * *2ch.hk* &mdash; increased the captcha size.
