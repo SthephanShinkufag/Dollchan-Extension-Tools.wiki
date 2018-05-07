@@ -1,8 +1,8 @@
 [[Read in Russian](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/)]
 
-**Dollchan Extension Tools** (also called "dollscript") is the userscript and extension that combines many various features, making you hang out on [imageboards](http://en.wikipedia.org/wiki/imageboard) in an easier and more convenient way.
+**Dollchan Extension Tools** (also called "dollchan" or "dollscript") is the userscript and extension that combines many various features, making you hang out on [imageboards](http://en.wikipedia.org/wiki/imageboard) in an easier and more convenient way.
 
-Dollchan has both cross-browser and cross-board working scope. A list of supported sites includes all imageboards based on wakaba, kusaba, their derivatives, or any other board engine that generates a html source parsable by the Dollchan, implying no critical changes were made by board maintainers. Otherwise, Dolchan will either block itself or will not work correctly.
+Dollchan has both cross-browser and cross-board working scope. A list of supported sites includes all imageboards based on wakaba, kusaba, their derivatives, or any other board engine that generates a html source parsable by the Dollchan, implying no critical changes were made by board maintainers. Otherwise, Dollchan will either block itself or will not work correctly.
 
 * [Versions and changelog](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/versions-en)
 * [Supported imageboards](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/supported-en)
@@ -19,8 +19,3 @@ Also questions about Dollchan can be left in the discussion thread: http://dscri
 Or you can contact me by email: [sthephan.shi@gmail.com](mailto:sthephan.shi@gmail.com).
 
 This application is provided with an open source code. You take full responsibility for the usage of the application.
-
-***
-
->
-**[INSTALL USERSCRIPT](https://raw.github.com/sthephanshinkufag/dollchan-extension-tools/master/Dollchan_Extension_Tools.user.js)**
