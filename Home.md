@@ -1,17 +1,17 @@
 [[Read in English](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/home-en)]
 
-**Dollchan Extension Tools** (называемый также "куклоскрипт" или "Dollchan") - это пользовательский скрипт и расширение, совмещающие в себе множество функций, облегчающих и делающих более удобным посещение [имиджбордов](http://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%B8%D0%B4%D0%B6%D0%B1%D0%BE%D1%80%D0%B4).
+**Dollchan Extension Tools** (называемый также "куклоскрипт" или "Dollchan") &mdash; это пользовательский скрипт и расширение, совмещающие в себе множество функций, облегчающих и делающих более удобным посещение [имиджбордов](http://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%B8%D0%B4%D0%B6%D0%B1%D0%BE%D1%80%D0%B4).
 
-Dollchan работает на имиджбордах, основанных на двух популярных движках - wakaba и kusaba, а также их производных, и прочих движках, генерирующих схожий html код, распознаваемый парсером скрипта, без критических изменений и модификаций со стороны администрации. В остальных случаях Dollchan будет самостоятельно блокироваться, либо будет работать некорректно.
+Dollchan работает на имиджбордах, основанных на популярных движках &mdash; [wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [kusaba](http://kusabax.cultnet.net/), [tinyib](https://github.com/tslocum/TinyIB), [tinyboard](https://github.com/savetheinternet/Tinyboard), [vichan](https://github.com/vichan-devel/vichan), а также их производных, и прочих движках, генерирующих схожий html код без критических изменений и модификаций со стороны администрации. В остальных случаях Dollchan будет самостоятельно блокироваться, либо будет работать некорректно.
 
 * [Версии и изменения](wiki/versions)
 * [Поддерживаемые имиджборды](wiki/supported)
-* [Установка скрипта](wiki/installation)
-* [Dollchan API](wiki/dollchan-api)
+* [Руководство по установке](wiki/installation)
 * [Руководство по спеллам (новый формат)](wiki/spells-ru)
 * [Руководство по спеллам (старый формат)](wiki/spells)
 * [Руководство по корректировке времени](wiki/settings-time-ru)
 * [CSS трюки](wiki/css-tricks)
+* [Dollchan API](wiki/dollchan-api)
 
 Сообщения об ошибках в работе и прочие пожелания оставляйте в [Issues](https://github.com/sthephanshinkufag/dollchan-extension-tools/issues/new). Пожалуйста! Прежде чем написать обращение, прочитайте [руководство по написанию](wiki/Bug-writing-guidelines) обращения, и определитесь с его [типом](wiki/How-to-use-issue-tags).
 
@@ -22,9 +22,4 @@ http://dscript.me/de/res/1.html.
 
 Приложение предоставляется с открытым незашифрованным кодом под [лицензией MIT](https://raw.githubusercontent.com/sthephanshinkufag/dollchan-extension-tools/master/LICENSE). Пользователь сам несет ответственность за использование приложения.
 
-Желающие пожертвовать на печенье с чаем: wmz – Z100197626370, wmr – R266614957054, wmu – U142375546253, ЯД - 410012122418236. 
-
-***
-
->
-**[УСТАНОВИТЬ СКРИПТ](https://raw.github.com/sthephanshinkufag/dollchan-extension-tools/master/Dollchan_Extension_Tools.user.js)**
+Желающие пожертвовать на печенье с чаем: wmz – Z100197626370, wmr – R266614957054, wmu – U142375546253, ЯД - 410012122418236.
