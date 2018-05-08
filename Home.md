@@ -15,7 +15,8 @@ Dollchan работает на имиджбордах, основанных на
 
 Сообщения об ошибках в работе и прочие пожелания оставляйте в [Issues](https://github.com/sthephanshinkufag/dollchan-extension-tools/issues/new). Пожалуйста! Прежде чем написать обращение, прочитайте [руководство по написанию](wiki/Bug-writing-guidelines) обращения, и определитесь с его [типом](wiki/How-to-use-issue-tags).
 
-Также вопросы касаемо Dollchan можно оставлять в треде с обсуждением: http://dscript.me/de/res/1.html.
+Также вопросы касаемо Dollchan можно оставлять в треде с обсуждением:<br>
+http://dscript.me/de/res/1.html.
 
 Либо пишите на почтовый ящик: [sthephan.shi@gmail.com](mailto:sthephan.shi@gmail.com). 
 
