@@ -2,15 +2,15 @@
 
 **Dollchan Extension Tools** (also called "dollchan" or "dollscript") is the userscript and extension that combines many various features, making you hang out on [imageboards](http://en.wikipedia.org/wiki/imageboard) in an easier and more convenient way.
 
-Dollchan has both cross-browser and cross-board working scope. A list of supported sites includes all imageboards based on wakaba, kusaba, their derivatives, or any other board engine that generates a html source parsable by the Dollchan, implying no critical changes were made by board maintainers. Otherwise, Dollchan will either block itself or will not work correctly.
+Dollchan has both cross-browser and cross-board working scope. A list of supported sites includes all imageboards based on [wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [kusaba](http://kusabax.cultnet.net/), [tinyib](https://github.com/tslocum/TinyIB), [tinyboard](https://github.com/savetheinternet/Tinyboard), [vichan](https://github.com/vichan-devel/vichan), their derivatives, or any other board engine that generates a html source parsable by the Dollchan, implying no critical changes were made by board maintainers. Otherwise, Dollchan will either block itself or will not work correctly.
 
 * [Versions and changelog](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/versions-en)
 * [Supported imageboards](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/supported-en)
-* [Script installation](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/installation-en)
-* [Dollchan API](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/dollchan-api-en)
+* [Istallation guide](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/installation-en)
 * [Spells guide](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/spells-en)
 * [Time correction guide](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/settings-time-en)
 * [CSS tricks](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/css-tricks-en)
+* [Dollchan API](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/dollchan-api-en)
 
 The preferred place for bug reports and general suggestions is [Issues](https://github.com/sthephanshinkufag/dollchan-extension-tools/issues/new).
 
