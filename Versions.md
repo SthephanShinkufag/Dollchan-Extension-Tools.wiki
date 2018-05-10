@@ -5,6 +5,8 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
+* *Opera 12* &mdash; исправлены svg-иконки удаления записей в `"Избранном"`.
+* *Palemoon* &mdash; исправлена работа предварительной загрузки картинок и распознавания rarjpeg.
 * Исправлена работа на Kusaba-досках, в том числе и на `410chan.org`.
 * Прекращена поддержка `krautchan.net`, `0chan.hk`.
 * Поддержка `kohlchan.net`.
