@@ -558,6 +558,14 @@
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="https://kohlchan.net/b/index.html" target="_blank">kohlchan.net</a></td>
+	<td>76057</td>
+	<td></td>
+	<td><a href="https://github.com/vichan-devel/vichan">Vichan</a></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="https://www.ponychan.net/pony/" target="_blank">ponychan.net</a></td>
 	<td>28633</td>
 	<td></td>
