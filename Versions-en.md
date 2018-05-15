@@ -5,6 +5,7 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
+* *2ch.hk* &mdash; support for new experimental engine in `/test/` and `/d/`.
 * *Opera 12* &mdash; fixed svg-icons for deleting entries in `"Favorites"`.
 * *Palemoon* &mdash; fixed preloading images and rarjpeg recognition.
 * Fixed Kusaba boards, including `410chan.org` and others.
