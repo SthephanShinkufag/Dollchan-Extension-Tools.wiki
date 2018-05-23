@@ -5,6 +5,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
+* Возможность постить одинаковые GIF при включённой опции `"Форма"` > `"Возможность отправки одинаковых картинок"`.
 * *2ch.hk* &mdash; поддержка нового экспериментального движка в `/test/` и `/d/`.
 * *Opera 12* &mdash; исправлены svg-иконки удаления записей в `"Избранном"`.
 * *Palemoon* &mdash; исправлена работа предварительной загрузки картинок и распознавания rarjpeg.
