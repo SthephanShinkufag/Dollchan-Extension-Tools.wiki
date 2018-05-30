@@ -533,10 +533,10 @@
 	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="https://www.diochan.com/b/" target="_blank">diochan.com</a></td>
 	<td>3174556</td>
-	<td>Не работает разворот картинок, если их больше одной в посте.</td>
+	<td></td>
 	<td>Мод. Kusaba</td>
 	<td></td>
 </tr>
