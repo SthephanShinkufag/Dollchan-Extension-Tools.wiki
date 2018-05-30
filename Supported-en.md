@@ -49,10 +49,10 @@ The script works on [Wakaba](http://wakaba.c3.cx/s/web/wakaba_kareha.html), [Kus
 	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="https://www.diochan.com/b/" target="_blank">diochan.com</a></td>
 	<td>3174556</td>
-	<td>Image expanding not works if there are more than one image in a post.</td>
+	<td></td>
 	<td>mod. Kusaba</td>
 	<td></td>
 </tr>
