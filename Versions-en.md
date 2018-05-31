@@ -6,6 +6,8 @@
 
 >
 * Fixed sauce search for `webm/mp4`, now it searches by their preview.
+* Removed option `"Images"` > `"Hide filenames"`. New option: `"Images"` > "[Don't change][Original][Hide] filenames"`. `[Don't change]` does not apply any changes. `[Original]` replaces the contents of links with the original (if exists). Too long names are shortened using the ellipsis: `Shinku_Rozen_Ma...png`. `[Original]` Also adds the download attributes with the original filename, so when you download by this link, file will be saved with the original name. `[Hide]` acts the same as the old option `"Hide image names"`, replacing the contents of the link to the image extension without a name, and also adds the download attribute with the original name.
+The ability to post the same GIF when the op is turned on
 * Ability to post same GIFs with `"Form"` > `"Ability to post duplicate images"` enabled.
 * *2ch.hk* &mdash; support for new experimental engine in `/test/` and `/d/`.
 * *Opera 12* &mdash; fixed svg-icons for deleting entries in `"Favorites"`.
