@@ -5,10 +5,10 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
-* `"Form"` > `"Clear file names"` option is replaced with `"Form"` > `"[Don't change][Clear][Unixtime] file names"`. `[Clear]` makes the file name empty. `[Unixtime]` replaces the file name with a timecode like `1527837521516.jpg`.
+* `"Form"` > `"Clear file names"` option is replaced with `"Form"` > `"[Don't change][Clear][Unixtime] file names"`. `"[Clear]"` makes the file name empty. `"[Unixtime]"` replaces the file name with a timecode like `1527837521516.jpg`.
 * The `"deleted"` mark for deleted posts is now textual instead of css-pseudo-element, which makes it possible to search by the "deleted" word on a page.
 * Fixed sauce search for `webm/mp4` files, now it searches by their preview.
-* `"Images"` > `"Hide filenames"` option is replaces with `"Images"` > `"[Don't change][Original][Hide] filenames"`. `[Don't change]` does not apply any changes. `[Original]` replaces the contents of links with the original (if exists). Too long names are shortened using the ellipsis: `Shinku_Rozen_Ma...png`. `[Original]` also adds the `download` attribute with the original file name, so when you download by this link, the file will be saved with the original name. `[Hide]` acts the same as the old `"Hide filenames"` option, replacing the link contents with the file extension without a file name, and also adds the `download` attribute with an original file name.
+* `"Images"` > `"Hide filenames"` option is replaced with `"Images"` > `"[Don't change][Original][Hide] filenames"`. `"[Original]"` replaces the contents of link with original file name (if exists in post). Too long names will be shortened using the ellipsis: `Shinku_Rozen_Ma...png`. `"[Original]"` also adds the `download` attribute, so when you download a file by link, it will be saved with the original name. `"[Hide]"` acts the same as the old `"Hide filenames"` option, replacing the link contents with the file extension without a name, and also adds the `download` attribute with an original file name.
 * Ability to post same GIFs with `"Form"` > `"Ability to post duplicate images"` enabled.
 * *2ch.hk* &mdash; support for new experimental engine in `/test/` and `/d/`.
 * *Opera 12* &mdash; fixed svg-icons for deleting entries in `"Favorites"`.
