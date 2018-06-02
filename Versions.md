@@ -4,6 +4,9 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2018.6.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3012eff64be1c7bf080746c86a355738044f1b27/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3012eff64be1c7bf080746c86a355738044f1b27/src/Dollchan_Extension_Tools.es6.user.js)
+
 >
 * Опция `"Форма"` > `"Очищать имена файлов"` расширена до `"Форма"` > `"[Не изменять][Удалять][Unixtime] имена файлов"`. `"[Удалять]"` &mdash; как и раньше, делает имя файла пустым. `"[Unixtime]"` &mdash; изменяет имя файла на временной код вида `1527837521516.jpg`.
 * Надпись "удалён" для удалённых постов теперь текстовая вместо css-псевдоэлемента, что даёт возможность осуществлять поиск по слову "удалён" на странице.
