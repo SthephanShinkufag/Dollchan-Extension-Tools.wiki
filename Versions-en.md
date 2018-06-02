@@ -4,6 +4,9 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2018.6.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3012eff64be1c7bf080746c86a355738044f1b27/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3012eff64be1c7bf080746c86a355738044f1b27/src/Dollchan_Extension_Tools.es6.user.js)
+
 >
 * `"Form"` > `"Clear file names"` option is replaced with `"Form"` > `"[Don't change][Clear][Unixtime] file names"`. `"[Clear]"` makes the file name empty. `"[Unixtime]"` replaces the file name with a timecode like `1527837521516.jpg`.
 * The `"deleted"` mark for deleted posts is now textual instead of css-pseudo-element, which makes it possible to search by the "deleted" word on a page.
