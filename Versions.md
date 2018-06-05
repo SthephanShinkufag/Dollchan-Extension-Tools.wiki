@@ -5,7 +5,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
-* Исправлен детектор сажи на `2ch.hk`.
+* `2ch.hk` &mdash; исправлен детектор сажи, убран горизонтальный скролл из-за больших постов.
 * Исправлен счётчик ответов на ваши посты в `"Избранном"`.
 * Исправлена работа на `2--ch.ru`.
 
