@@ -5,6 +5,7 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
+* Added a sauce search button under the expanded images.
 * Support for `ernstchan.xyz`.
 * `2ch.hk` &mdash; fix for sage detector, horizontal scroll due to large posts is removed.
 * Fix for counter of replies to your posts in `"Favorites"`.
