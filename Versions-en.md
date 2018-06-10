@@ -5,7 +5,7 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
-* Added a reverse search by frame for `webm/mp4`, ability to save a frame. Search in Google and TinEye is available. [Example] (https://user-images.githubusercontent.com/1059874/41200188-6ef04b1a-6ca8-11e8-9ce4-a0fd49902d60.png).
+* Added a reverse search by frame for `webm/mp4`, ability to save a frame. Search in Google and TinEye is available. [Example](https://user-images.githubusercontent.com/1059874/41200188-6ef04b1a-6ca8-11e8-9ce4-a0fd49902d60.png).
 * Added a sauce search button under the expanded images.
 * Support for `ernstchan.xyz`.
 * `2ch.hk` &mdash; fix for sage detector, horizontal scroll due to large posts is removed.
