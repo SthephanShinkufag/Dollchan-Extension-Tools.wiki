@@ -5,7 +5,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
-* Реализован реверсивный поиск по кадру `webm/mp4`, возможность сохранения кадра. Пока что доступен поиск в Google и TinEye. [Пример](https://user-images.githubusercontent.com/1059874/41200188-6ef04b1a-6ca8-11e8-9ce4-a0fd49902d60.png).
+* Реализован реверсивный поиск по кадру `webm/mp4`, возможность сохранения кадра. [Пример](1059874/41250317-3501f576-6dbf-11e8-8b03-93b5c1cc6956.png).
 * Добавлена кнопка поиска соуса под раскрытыми картинками.
 * Поддержка `ernstchan.xyz`.
 * `2ch.hk` &mdash; исправлен детектор сажи, убран горизонтальный скролл из-за больших постов.
