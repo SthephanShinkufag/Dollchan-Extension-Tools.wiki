@@ -60,7 +60,7 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 2. Save the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) file (with `.user.js` extension) to that directory.
 
-3.  Save [manifest.json](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/manifest.json), [16.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/16.png), [32.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/32.png), [48.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/48.png), [128.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/Chrome/128.png) files to that directory.
+3.  Save [manifest.json](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/extension/manifest.json), [16.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/extension/icons/logo-16.png), [32.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/extension/icons/logo-32.png), [48.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/extension/icons/logo-48.png), [128.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/extension/icons/logo-128.png) files to that directory.
 
 4. Go to the extensions page by typing `chrome://extensions/` in your browser's address bar.
 
