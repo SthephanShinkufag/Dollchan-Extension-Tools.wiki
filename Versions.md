@@ -5,7 +5,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
-* Исправлено расположение инфо-ссылки под раскрытыми картинками.
+* Исправлено расположение инфо-панели под раскрытыми видео.
 * `4chan.org` &mdash; исправлен детектор ошибок отправки поста.
 * Иконки поисковых движков в меню кнопки соуса теперь не грузятся с третьей стороны
 * Реализован реверсивный поиск по кадру `webm/mp4`, возможность сохранения кадра. [Пример](https://user-images.githubusercontent.com/1059874/41250317-3501f576-6dbf-11e8-8b03-93b5c1cc6956.png).
