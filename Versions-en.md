@@ -5,6 +5,7 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
+* Marking of posts that answers to your posts with dotted lines at the sides. [Example](https://user-images.githubusercontent.com/1059874/41380564-05daf97c-6f6e-11e8-8e99-06c37b29b84a.png).
 * Fix for location of the info panel under expanded videos.
 * `4chan.org` &mdash; error detector for posts sending is fixed.
 * Icons of search engines in menu of sauce search button now will not load from the third party side.
