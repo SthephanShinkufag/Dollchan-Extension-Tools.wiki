@@ -5,6 +5,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
+* Выделение постов-ответов на ваши посты пунктиром по бокам. [Пример](https://user-images.githubusercontent.com/1059874/41380564-05daf97c-6f6e-11e8-8e99-06c37b29b84a.png).
 * Исправлено расположение инфо-панели под раскрытыми видео.
 * `4chan.org` &mdash; исправлен детектор ошибок отправки поста.
 * Иконки поисковых движков в меню кнопки соуса теперь не грузятся с третьей стороны
