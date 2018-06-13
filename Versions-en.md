@@ -6,9 +6,9 @@
 
 >
 * Marking of posts that answers to your posts with dotted lines at the sides. [Example](https://user-images.githubusercontent.com/1059874/41380564-05daf97c-6f6e-11e8-8e99-06c37b29b84a.png).
-* Fix for location of the info panel under expanded videos.
-* `4chan.org` &mdash; error detector for posts sending is fixed.
-* Icons of search engines in menu of sauce search button now will not load from the third party side.
+* Fix for info panel under expanded videos.
+* `4chan.org` &mdash; error detection for posts sending is fixed.
+* Icons of search engines in image search menu will not load from the third party side now.
 * Added a reverse search by frame for `webm/mp4`, ability to save a frame. [Example](https://user-images.githubusercontent.com/1059874/41250317-3501f576-6dbf-11e8-8b03-93b5c1cc6956.png).
 * Added a sauce search button under the expanded images.
 * Support for `ernstchan.xyz`.
