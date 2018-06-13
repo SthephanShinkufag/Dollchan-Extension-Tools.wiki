@@ -5,10 +5,13 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
+* Fix for location of the info panel under expanded videos.
+* `4chan.org` &mdash; error detector for posts sending is fixed.
+* Icons of search engines in menu of sauce search button now will not load from the third party side.
 * Added a reverse search by frame for `webm/mp4`, ability to save a frame. [Example](https://user-images.githubusercontent.com/1059874/41250317-3501f576-6dbf-11e8-8b03-93b5c1cc6956.png).
 * Added a sauce search button under the expanded images.
 * Support for `ernstchan.xyz`.
-* `2ch.hk` &mdash; fix for sage detector, horizontal scroll due to large posts is removed.
+* `2ch.hk` &mdash; fix for sage detector, horizontal scroll due to large posts is removed, thread updater is disabled by default in `/arch` threads.
 * Fix for counter of replies to your posts in `"Favorites"`.
 * Fix for running on `2--ch.ru`.
 
