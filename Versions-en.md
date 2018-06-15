@@ -5,16 +5,17 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
-* The "(You)" note for your posts is now textual instead of css-pseudo-element, which makes it possible to search by the "(You)" word on a page. The color is changed to blue. [Example](https://user-images.githubusercontent.com/1059874/41459537-8a5097b4-7092-11e8-9e79-6163b2e73d6f.png).
-* Marking of posts that answers to your posts with dotted lines at the left side. [Example](https://user-images.githubusercontent.com/1059874/41460738-52da1ebe-7096-11e8-9696-c3b680832984.png).
+* The number of replies to Your posts now will be displayed in desktop notifications, for example `"kohlchan.net/int/123456: 5 new posts. 2 replies to You."`. [Example](https://user-images.githubusercontent.com/1059874/41482240-a4dead78-70dd-11e8-9f2f-c71b2d96a098.png). An option `"Posts"` > `"Desktop notifications for new posts"` must be enabled.
+* The `(You)` note for Your posts is now textual instead of css-pseudo-element, which makes it possible to search by the `(You)` word on a page. The color is changed to blue. [Example](https://user-images.githubusercontent.com/1059874/41459537-8a5097b4-7092-11e8-9e79-6163b2e73d6f.png).
+* Marking of posts that answers to Your posts with dotted lines at the left side. [Example](https://user-images.githubusercontent.com/1059874/41460738-52da1ebe-7096-11e8-9696-c3b680832984.png).
 * Fix for info panel under expanded videos.
 * `4chan.org` &mdash; error detection for posts sending is fixed.
-* Icons of search engines in image search menu will not load from the third party side now.
-* Added a reverse search by frame for `webm/mp4`, ability to save a frame. [Example](https://user-images.githubusercontent.com/1059874/41250317-3501f576-6dbf-11e8-8b03-93b5c1cc6956.png).
+* Icons of search engines in image sauce menu now will not load from the third party side.
+* Added a reverse search by frame for `webm/mp4`, ability to save a frame from `webm/mp4`. [Example](https://user-images.githubusercontent.com/1059874/41250317-3501f576-6dbf-11e8-8b03-93b5c1cc6956.png).
 * Added a sauce search button under the expanded images.
 * Support for `ernstchan.xyz`.
 * `2ch.hk` &mdash; fix for sage detector, horizontal scroll due to large posts is removed, thread updater is disabled by default in `/arch` threads.
-* Fix for counter of replies to your posts in `"Favorites"`.
+* Fix for counter of replies to Your posts in `"Favorites"`.
 * Fix for running on `2--ch.ru`.
 
 [2018.6.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3012eff64be1c7bf080746c86a355738044f1b27/Dollchan_Extension_Tools.user.js) |
