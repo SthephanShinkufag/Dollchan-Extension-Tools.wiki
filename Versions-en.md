@@ -5,7 +5,8 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
-* Marking of posts that answers to your posts with dotted lines at the sides. [Example](https://user-images.githubusercontent.com/1059874/41380564-05daf97c-6f6e-11e8-8e99-06c37b29b84a.png).
+* The "(You)" note for your posts is now textual instead of css-pseudo-element, which makes it possible to search by the "(You)" word on a page. The color is changed to blue. [Example](https://user-images.githubusercontent.com/1059874/41459537-8a5097b4-7092-11e8-9e79-6163b2e73d6f.png).
+* Marking of posts that answers to your posts with dotted lines at the left side. [Example](https://user-images.githubusercontent.com/1059874/41460738-52da1ebe-7096-11e8-9696-c3b680832984.png).
 * Fix for info panel under expanded videos.
 * `4chan.org` &mdash; error detection for posts sending is fixed.
 * Icons of search engines in image search menu will not load from the third party side now.
