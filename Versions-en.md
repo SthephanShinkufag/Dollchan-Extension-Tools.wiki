@@ -6,7 +6,7 @@
 
 >
 * The number of replies to Your posts now will be displayed in desktop notifications, for example `"kohlchan.net/int/123456: 5 new posts. 2 replies to You."`. [Example](https://user-images.githubusercontent.com/1059874/41482240-a4dead78-70dd-11e8-9f2f-c71b2d96a098.png). An option `"Posts"` > `"Desktop notifications for new posts"` must be enabled.
-* The `(You)` note for Your posts is now textual instead of css-pseudo-element, which makes it possible to search by the `(You)` word on a page. The color is changed to blue. [Example](https://user-images.githubusercontent.com/1059874/41459537-8a5097b4-7092-11e8-9e79-6163b2e73d6f.png).
+* The `(You)` note for Your posts is now textual instead of css-pseudo-element, which makes it possible to search by the `(You)` word on a page. The color is changed to blue. [Example](https://user-images.githubusercontent.com/1059874/41459537-8a5097b4-7092-11e8-9e79-6163b2e73d6f.png). An option `"Links"` > `"Mark links to my posts with (You)"` must be enabled.
 * Marking of posts that answers to Your posts with dotted lines at the left side. [Example](https://user-images.githubusercontent.com/1059874/41460738-52da1ebe-7096-11e8-9696-c3b680832984.png). An option `"Posts"` > `"Highlight my own posts"` must be enabled.
 * Fix for info panel under expanded videos.
 * `4chan.org` &mdash; error detection for posts sending is fixed.
