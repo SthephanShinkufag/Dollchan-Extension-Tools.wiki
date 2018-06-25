@@ -4,6 +4,9 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2018.6.25](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/41bc6c11c6cee49d0c60c4cdc96a1ca955748f8b/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/41bc6c11c6cee49d0c60c4cdc96a1ca955748f8b/src/Dollchan_Extension_Tools.es6.user.js)
+
 >
 * An option `"Images"` > `"Resize large images to fit screen"` is replaced with `"Images"` > `"[Disable][By width][Width+Height] Fit to screen for expanding in post"`. Images that expanded in post will adjusted to screen only by width, or by width and height, respectively. Images that expanded by center are always adjusted to screen by width and height now.
 * The number of replies to Your posts now will be displayed in desktop notifications, for example `"kohlchan.net/int/123456: 5 new posts. 2 replies to You."`. [Example](https://user-images.githubusercontent.com/1059874/41482240-a4dead78-70dd-11e8-9f2f-c71b2d96a098.png). An option `"Posts"` > `"Desktop notifications for new posts"` must be enabled.
