@@ -4,6 +4,9 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2018.6.25](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/41bc6c11c6cee49d0c60c4cdc96a1ca955748f8b/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/41bc6c11c6cee49d0c60c4cdc96a1ca955748f8b/src/Dollchan_Extension_Tools.es6.user.js)
+
 >
 * Опция `"Картинки"` > `"Умещать большие картинки в экран"` расширена до `"Картинки"` > `"[Откл.][По ширине][Шир.+выс.] Уменьшать при раскрытии в посте"`. Раскрытие в посте теперь подгоняет картинки только по ширине экрана, либо по ширине и высоте экрана, соответственно. При раскрытии по центру, картинки теперь всегда подгоняются по ширине и высоте.
 * Исправлен счётчик постов на панели Dollchan.
