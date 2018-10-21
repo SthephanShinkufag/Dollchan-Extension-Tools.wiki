@@ -7,9 +7,10 @@
 >
 * Новая фича: кнопка поворота раскрытых по центру картинок / видео. [Пример](https://user-images.githubusercontent.com/1059874/47271268-e1c2c100-d57f-11e8-850d-8e22d5b20558.png)
 * Исправлено название треда в заголовке быстрого ответа при вызове из превью.
+* `iichan.hk`: Убран родной счётчик постов.
 * `4chan.org`: Исправлено отображение цвета фона окна `Избранное` при переходе по ссылкам из него.
-* `arhivach.cf`: исправлена работа страницы `/add`.
-* `ponyach.ru`: исправлен детектор картинкок.
+* `arhivach.cf`: Исправлена работа страницы `/add`.
+* `ponyach.ru`: Исправлен детектор картинок.
 
 [2018.8.9](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2970f2709c7ce5a9886591aa5183a6e1353fc189/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2970f2709c7ce5a9886591aa5183a6e1353fc189/src/Dollchan_Extension_Tools.es6.user.js)
