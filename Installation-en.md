@@ -138,7 +138,7 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 <h3 id="PaleMoon">Pale Moon</h3>
 
-1. Install the [Greasemonkey](https://addons.mozilla.org/firefox/downloads/file/477129/greasemonkey-3.9beta2-fx.xpi) add-on. Install from this link, not from the official site!
+1. Install the [Greasemonkey](https://github.com/janekptacijarabaci/greasemonkey/releases) add-on. Install from this link, not from the official site!
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
