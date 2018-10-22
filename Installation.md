@@ -136,7 +136,7 @@ ES5-версия Dollchan получается путем компиляции �
 
 <h3 id="PaleMoon">Pale Moon</h3>
 
-1. Установите дополнение [Greasemonkey](https://addons.mozilla.org/firefox/downloads/file/477129/greasemonkey-3.9beta2-fx.xpi) (ставьте по этой ссылке, а не с официальной страницы).
+1. Установите дополнение [Greasemonkey](https://github.com/janekptacijarabaci/greasemonkey/releases) (ставьте по этой ссылке, а не с официальной страницы).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
