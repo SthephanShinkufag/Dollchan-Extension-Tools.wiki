@@ -5,12 +5,12 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 * `2channel.moe` &mdash; Initial support.
-* New feature & mdash; Button to rotate expanded images / videos. [Example](https://user-images.githubusercontent.com/1059874/47271268-e1c2c100-d57f-11e8-850d-8e22d5b20558.png)
-* Fixed thread title in the header of the quick reply window when calling from a preview.
+* New feature &mdash; Button to rotate expanded images / videos. [Example](https://user-images.githubusercontent.com/1059874/47271268-e1c2c100-d57f-11e8-850d-8e22d5b20558.png)
+* Fix for the thread title in the header of the quick reply window when calling from a preview.
 * `iichan.hk` &mdash; Removed native post counter.
-* `4chan.org` &mdash; Fixed background color of the `Favorites` window.
-* `arhivach.cf` &mdash; Fixed `/add` page.
-* `ponyach.ru` &mdash; Fixed images detector.
+* `4chan.org` &mdash; Fix for background color of the `Favorites` window.
+* `arhivach.cf` &mdash; Fix for `/add` page.
+* `ponyach.ru` &mdash; Fix for images detector.
 
 [2018.8.9](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2970f2709c7ce5a9886591aa5183a6e1353fc189/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2970f2709c7ce5a9886591aa5183a6e1353fc189/src/Dollchan_Extension_Tools.es6.user.js)
