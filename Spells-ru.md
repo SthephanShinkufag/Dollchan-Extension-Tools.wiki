@@ -429,6 +429,7 @@
 * `#exph(/<span[^>]+postertrip/i)` &mdash; аналог спелла #trip.
 * `(#op & #exph[b](/(?:new|old)fags can.*t/i))` &mdash; скрывать на доске `/b/` "Newfags can't triforce" треды.
 * `#exph[int](/src="\/images\/balls\/fi.png"/)` &mdash; скрыть на krautchan.net/int/ посты из Финляндии.
+* `#exph[int](/title="Russian Federation"/)` &mdash; скрыть на 4chan.org/int/ или /pol/ посты из России.
 * `#exph[po](/src="\/icons\/logos\/sion.png"/)` &mdash; скрыть на 2ch.hk посты со значком "Сионизм".
 * `(!#op & #exph(/# OP/))` &mdash; скрыть на 2ch.hk посты опа, не скрывая оп-пост.
 * `#exph(/title=".*?"> *Стикер/ig)` &mdash; скрывать посты со стикерами на `2ch.hk`.
