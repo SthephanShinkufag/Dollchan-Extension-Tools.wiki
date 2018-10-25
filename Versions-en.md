@@ -5,7 +5,7 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
-* `whatanime.ga` images search engine is changed to `trace.moe`.
+* `whatanime.ga` images search service is changed to `trace.moe`.
 * `Firefox Quantum` &mdash; Fix for moving and closing of expanded by center videos.
 * New feature &mdash; Button to rotate expanded images / videos. [Example](https://user-images.githubusercontent.com/1059874/47271268-e1c2c100-d57f-11e8-850d-8e22d5b20558.png)
 * Fix for the thread title in the header of the quick reply window when calling from a preview.
