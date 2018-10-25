@@ -5,7 +5,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
-* `whatanime.ga` изменен на `trace.moe`.
+* `whatanime.ga` (сервис поиска картинок) изменен на `trace.moe`.
 * `Firefox Quantum` &mdash; Теперь раскрытые по центру видео нормально перетаскиваются и закрываются.
 * Новая фича &mdash; кнопка поворота раскрытых по центру картинок / видео. [Пример](https://user-images.githubusercontent.com/1059874/47271268-e1c2c100-d57f-11e8-850d-8e22d5b20558.png)
 * Исправлено название треда в заголовке быстрого ответа при вызове из превью.
