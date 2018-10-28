@@ -5,14 +5,16 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
-* `whatanime.ga` (сервис поиска картинок) изменен на `trace.moe`.
+* `Greasemonkey 4` &mdash; исправлена загрузка во фреймах.
 * `Firefox Quantum` &mdash; Теперь раскрытые по центру видео нормально перетаскиваются и закрываются.
 * Новая фича &mdash; кнопка поворота раскрытых по центру картинок / видео. [Пример](https://user-images.githubusercontent.com/1059874/47271268-e1c2c100-d57f-11e8-850d-8e22d5b20558.png)
 * Исправлено название треда в заголовке быстрого ответа при вызове из превью.
+* `2ch.hk` &mdash; Исправлены лайки/дизлайки.
+* `whatanime.ga` (сервис поиска картинок) изменен на `trace.moe`.
 * `2channel.moe` &mdash; поддержка работы.
 * `iichan.hk` &mdash; Убран родной счётчик постов.
 * `4chan.org` &mdash; Исправлено отображение цвета фона окна `Избранное` при переходе по ссылкам из него.
-* `arhivach.cf` &mdash; Исправлена работа страницы `/add`.
+* `arhivach.cf` &mdash; Исправлена работа страницы `/add`, поддержка `arhivach.tk`.
 * `ponyach.ru` &mdash; Исправлен детектор картинок.
 
 [2018.8.9](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2970f2709c7ce5a9886591aa5183a6e1353fc189/Dollchan_Extension_Tools.user.js) |
