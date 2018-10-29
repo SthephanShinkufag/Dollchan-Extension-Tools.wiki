@@ -5,7 +5,7 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
-* `New feature` &mdash; Number of new posts less than 10 now will be displayed in a favicon as a circle with number, instead of old "plus" icon. [Example](https://user-images.githubusercontent.com/1059874/47675447-a7ca6e00-dbc2-11e8-90c8-4dcad3e14e9e.png)
+* New feature &mdash; Number of new posts less than 10 now will be displayed in a favicon as a circle with number, instead of old "plus" icon. [Example](https://user-images.githubusercontent.com/1059874/47675447-a7ca6e00-dbc2-11e8-90c8-4dcad3e14e9e.png)
 * `Greasemonkey 4` &mdash; Fix for loading in frames.
 * `Firefox Quantum` &mdash; Fix for moving and closing of expanded by center videos.
 * New feature &mdash; Button to rotate expanded images / videos. [Example](https://user-images.githubusercontent.com/1059874/47271268-e1c2c100-d57f-11e8-850d-8e22d5b20558.png)
