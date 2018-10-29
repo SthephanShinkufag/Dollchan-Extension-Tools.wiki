@@ -5,7 +5,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
-* `Новая фича` &mdash; Количество новых постов меньше 10 теперь отображается в фавиконе вкладки в виде кружочка с цифрой, вместо старого значка "плюса". [Пример](https://user-images.githubusercontent.com/1059874/47675447-a7ca6e00-dbc2-11e8-90c8-4dcad3e14e9e.png)
+* Новая фича &mdash; Количество новых постов меньше 10 теперь отображается в фавиконе вкладки в виде кружочка с цифрой, вместо старого значка "плюса". [Пример](https://user-images.githubusercontent.com/1059874/47675447-a7ca6e00-dbc2-11e8-90c8-4dcad3e14e9e.png)
 * `Greasemonkey 4` &mdash; исправлена загрузка во фреймах.
 * `Firefox Quantum` &mdash; Теперь раскрытые по центру видео нормально перетаскиваются и закрываются.
 * Новая фича &mdash; кнопка поворота раскрытых по центру картинок / видео. [Пример](https://user-images.githubusercontent.com/1059874/47271268-e1c2c100-d57f-11e8-850d-8e22d5b20558.png)
