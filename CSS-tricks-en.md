@@ -180,6 +180,7 @@ The following example changes all buttons' background to the flag of Ukraine:
 .de-fullimg-center-video > .de-fullimg-video::before { right: 6px !important; top: -20px; }
 .de-fullimg-video::before { content: "\2716"; color: #fff; background-color: rgba(64, 64, 64, 0.8); text-align: center; width: 20px; height: 20px; position: absolute; right: 0; font: bold 14px/18px tahoma; cursor: pointer; }
 .de-fullimg-video-hack { display: none; }
+```
 
 
 ***
