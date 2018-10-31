@@ -185,7 +185,7 @@ body { margin: auto; width: 1000px; }
 ```css
 .de-fullimg-center-video { border-top: 20px solid #444 !important; border-radius: 10px 10px 0 0; cursor: pointer; }
 .de-fullimg-center-video > .de-fullimg-video::before { right: 6px !important; top: -20px; }
-.de-fullimg-video::before { content: "\u2716"; color: #fff; background-color: rgba(64, 64, 64, 0.8); text-align: center; width: 20px; height: 20px; position: absolute; right: 0; font: bold 14px/18px tahoma; cursor: pointer; }
+.de-fullimg-video::before { content: "\2716"; color: #fff; background-color: rgba(64, 64, 64, 0.8); text-align: center; width: 20px; height: 20px; position: absolute; right: 0; font: bold 14px/18px tahoma; cursor: pointer; }
 .de-fullimg-video-hack { display: none; }
 ```
 
