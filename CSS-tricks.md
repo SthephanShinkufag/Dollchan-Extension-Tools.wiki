@@ -111,11 +111,6 @@ body { margin: auto; width: 1000px; }
 .de-post-note { display: none; }
 ```
 
-**Как убрать `>>` перед кнопкой `">> [Получить новые посты]"`?**
-```css
-.de-thread-buttons::before { content: none; }
-```
-
 **Как сделать квадратные скобки `[123]` вокруг счетчиков постов в `Избранном`?**
 ```css
 .de-fav-inf-old::before { content: "["; color: black; }
@@ -123,21 +118,12 @@ body { margin: auto; width: 1000px; }
 ```
 Вместо `black` подставьте свой цвет, например `#800000` для `iichan.hk`.
 
-**Как сделать поворот на 90º раскрытых по центру картинок/вебм?**
+**Firefox Quantum: как таскать webm за шапку, закрывать по крестику и ставить на паузу ЛКМ в любой области?**
 ```css
-.de-fullimg-center { transform: rotate(90deg); }
-```
-
-**Как увеличить толщину рамки вокруг картинок/вебм?**
-
-```css
-.de-fullimg-center { border: 10px solid #444 !important; }
-```
-
-Полезно для Firefox 59 и выше, где есть баг с обработчиком клика по видео.
-Если рамка в 10 пикселей слишком узкая, можно убрать по бокам и снизу, чтобы не мешали, а сделать шапку сверху потолще, как в окошке `"Настроек"` или `"Избранного"` например:
-```css
-.de-fullimg-center { border-top: 20px solid #444 !important; border-radius: 10px 10px 0 0; cursor: pointer; }
+.de-fullimg-center-video { border-top: 20px solid #444 !important; border-radius: 10px 10px 0 0; cursor: pointer; }
+.de-fullimg-center-video > .de-fullimg-video::before { right: 6px !important; top: -20px; }
+.de-fullimg-video::before { content: "\2716"; color: #fff; background-color: rgba(64, 64, 64, 0.8); text-align: center; width: 20px; height: 20px; position: absolute; right: 0; font: bold 14px/18px tahoma; cursor: pointer; }
+.de-fullimg-video-hack { display: none; }
 ```
 
 **Как убрать удаленные посты (помеченные как `"удалено"`)?**
@@ -179,14 +165,6 @@ body { margin: auto; width: 1000px; }
 Пример. Сделать фоном всех кнопок постов украинский флаг:
 ```css
 .de-btn-expthr, .de-btn-fav, .de-btn-fav-sel, .de-btn-hide, .de-btn-hide-user, .de-btn-unhide, .de-btn-unhide-user, .de-btn-rep, .de-btn-sage, .de-btn-src, .de-btn-stick, .de-btn-stick-on { color: white; fill: url(data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22gradient%22%20gradientUnits%3D%22userSpaceOnUse%22%20x1%3D%2250%25%22%20y1%3D%220%25%22%20y2%3D%22100%25%22%20x2%3D%2250%25%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230057b8%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23ffd700%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3C%2Fsvg%3E#gradient); }
-```
-
-**Firefox Quantum: как таскать webm за шапку, закрывать по крестику и ставить на паузу ЛКМ в любой области?**
-```css
-.de-fullimg-center-video { border-top: 20px solid #444 !important; border-radius: 10px 10px 0 0; cursor: pointer; }
-.de-fullimg-center-video > .de-fullimg-video::before { right: 6px !important; top: -20px; }
-.de-fullimg-video::before { content: "\2716"; color: #fff; background-color: rgba(64, 64, 64, 0.8); text-align: center; width: 20px; height: 20px; position: absolute; right: 0; font: bold 14px/18px tahoma; cursor: pointer; }
-.de-fullimg-video-hack { display: none; }
 ```
 
 
