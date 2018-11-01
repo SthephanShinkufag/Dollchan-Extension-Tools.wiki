@@ -10,7 +10,7 @@
 * `Firefox Quantum` &mdash; Fix for moving and closing of expanded by center videos.
 * New feature &mdash; Button to rotate expanded images / videos. [Example](https://user-images.githubusercontent.com/1059874/47271268-e1c2c100-d57f-11e8-850d-8e22d5b20558.png)
 * Fix for the thread title in the header of the quick reply window when calling from a preview.
-* `2ch.hk` &mdash; Fix for likes/dislikes.
+* `2ch.hk` &mdash; Fix for likes/dislikes, fix for sage on post reply sending.
 * `whatanime.ga` images Search service is changed to `trace.moe`.
 * `2channel.moe` &mdash; Initial support.
 * `iichan.hk` &mdash; Removed native post counter.
