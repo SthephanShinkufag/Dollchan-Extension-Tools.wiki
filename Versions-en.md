@@ -4,7 +4,9 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
->
+[2018.11.10](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/15887a745d38f454b2ed6a04eb9e01834fda3806/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/15887a745d38f454b2ed6a04eb9e01834fda3806/src/Dollchan_Extension_Tools.es6.user.js)
+
 * Fix for support of `LynxChan` based boards.
 * Support for `FoolFuuka` engine for archive boards &mdash; [archived.moe](https://archived.moe/), [rbt.asia](https://rbt.asia/), [thebarchive.com](https://thebarchive.com/), [archiveofsins.com](https://archiveofsins.com/), [boards.fireden.net](https://boards.fireden.net/), [desuarchive.org](https://desuarchive.org/), [archive.4plebs.org](https://archive.4plebs.org/), [archive.nyafuu.org](http://archive.nyafuu.org/). Image redirect tracking is implemented for `archived.moe`.
 * New feature &mdash; Number of new posts less than 10 now will be displayed in a favicon as a circle with number, instead of old "plus" icon. [Example](https://user-images.githubusercontent.com/1059874/47675447-a7ca6e00-dbc2-11e8-90c8-4dcad3e14e9e.png)
@@ -23,13 +25,11 @@
 [2018.8.9](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2970f2709c7ce5a9886591aa5183a6e1353fc189/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2970f2709c7ce5a9886591aa5183a6e1353fc189/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * `2ch.hk` &mdash; invisible recaptcha is enabled by default. An option `"Form"` > `"Use alternative captcha"` is available (you can choose in case if digtital 2chaptcha will work).
 
 [2018.6.25](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/41bc6c11c6cee49d0c60c4cdc96a1ca955748f8b/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/41bc6c11c6cee49d0c60c4cdc96a1ca955748f8b/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * An option `"Images"` > `"Resize large images to fit screen"` is replaced with `"Images"` > `"[Disable][By width][Width+Height] Fit to screen for expanding in post"`. Images that expanded in post will adjusted to screen only by width, or by width and height, respectively. Images that expanded by center are always adjusted to screen by width and height now.
 * The number of replies to Your posts now will be displayed in desktop notifications, for example `"kohlchan.net/int/123456: 5 new posts. 2 replies to You."`. [Example](https://user-images.githubusercontent.com/1059874/41482240-a4dead78-70dd-11e8-9f2f-c71b2d96a098.png). An option `"Posts"` > `"Desktop notifications for new posts"` must be enabled.
 * The `(You)` note for Your posts is now textual instead of css-pseudo-element, which makes it possible to search by the `(You)` word on a page. The color is changed to blue. [Example](https://user-images.githubusercontent.com/1059874/41459537-8a5097b4-7092-11e8-9e79-6163b2e73d6f.png). An option `"Links"` > `"Mark links to my posts with (You)"` must be enabled.
@@ -48,7 +48,6 @@
 [2018.6.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3012eff64be1c7bf080746c86a355738044f1b27/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3012eff64be1c7bf080746c86a355738044f1b27/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * `"Form"` > `"Clear file names"` option is replaced with `"Form"` > `"[Don't change][Clear][Unixtime] file names"`. `"[Clear]"` makes the file name empty. `"[Unixtime]"` replaces the file name with a timecode like `1527837521516.jpg`.
 * The `"deleted"` mark for deleted posts is now textual instead of css-pseudo-element, which makes it possible to search by the "deleted" word on a page.
 * Fixed sauce search for `webm/mp4` files, now it searches by their preview.
