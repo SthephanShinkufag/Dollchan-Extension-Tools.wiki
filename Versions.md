@@ -5,6 +5,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 >
+* Исправлена поддержка досок на движке `LynxChan`.
 * Поддержка движка `FoolFuuka` архивных досок &mdash; [archived.moe](https://archived.moe/), [rbt.asia](https://rbt.asia/), [thebarchive.com](https://thebarchive.com/), [archiveofsins.com](https://archiveofsins.com/), [boards.fireden.net](https://boards.fireden.net/), [desuarchive.org](https://desuarchive.org/), [archive.4plebs.org](https://archive.4plebs.org/), [archive.nyafuu.org](http://archive.nyafuu.org/). Для `archived.moe` реализовано отслеживание редиректа картинок.
 * Новая фича &mdash; Количество новых постов меньше 10 теперь отображается в фавиконе вкладки в виде кружочка с цифрой, вместо старого значка "плюса". [Пример](https://user-images.githubusercontent.com/1059874/47675447-a7ca6e00-dbc2-11e8-90c8-4dcad3e14e9e.png)
 * `Greasemonkey 4` &mdash; исправлена загрузка во фреймах.
