@@ -4,8 +4,8 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-[2018.11.10](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/15887a745d38f454b2ed6a04eb9e01834fda3806/Dollchan_Extension_Tools.user.js) |
-[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/15887a745d38f454b2ed6a04eb9e01834fda3806/src/Dollchan_Extension_Tools.es6.user.js)
+[2018.11.10](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/96fd4c96202dc57b1c3a34e60c4d95d6cf979cc2/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/96fd4c96202dc57b1c3a34e60c4d95d6cf979cc2/src/Dollchan_Extension_Tools.es6.user.js)
 
 * Исправлена поддержка досок на движке `LynxChan`.
 * Поддержка движка `FoolFuuka` архивных досок &mdash; [archived.moe](https://archived.moe/), [rbt.asia](https://rbt.asia/), [thebarchive.com](https://thebarchive.com/), [archiveofsins.com](https://archiveofsins.com/), [boards.fireden.net](https://boards.fireden.net/), [desuarchive.org](https://desuarchive.org/), [archive.4plebs.org](https://archive.4plebs.org/), [archive.nyafuu.org](http://archive.nyafuu.org/). Для `archived.moe` реализовано отслеживание редиректа картинок.
