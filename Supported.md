@@ -2,7 +2,7 @@
 
 ## Поддерживаемые имиджборды
 
-Скрипт работает на имиджбордах с движками [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba](http://kusabax.cultnet.net/), [Tinyboard](http://tinyboard.org/), [Vichan](https://github.com/vichan-devel/vichan), [TinyIB](https://github.com/tslocum/TinyIB), [LynxChan](https://gitgud.io/LynxChan/LynxChan), [FoolFuuka](https://github.com/FoolCode/FoolFuuka) и прочими движками, генерирующими схожий html код, распознаваемый парсером скрипта, без критических изменений и модификаций со стороны администрации. В остальных случаях скрипт будет самостоятельно блокироваться, либо будет работать некорректно.
+Скрипт работает на имиджбордах с движками [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba](http://kusabax.cultnet.net/), [Tinyboard](http://tinyboard.org/), [Vichan](https://github.com/vichan-devel/vichan), [TinyIB](https://github.com/tslocum/TinyIB), и прочими движками, генерирующими схожий html код, распознаваемый парсером скрипта, без критических изменений и модификаций со стороны администрации. В остальных случаях скрипт будет самостоятельно блокироваться, либо будет работать некорректно.
 
 ### Список отечественных имиджбордов (на 2018.11.10)
 
@@ -261,6 +261,15 @@
 	<td></td>
 </tr>
 <tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="https://dristach.cf/b/" target="_blank">dristach.cf</a></td>
+	<td>13311</td>
+	<td></td>
+	<td>Wakaba</td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="http://lampach.net/r/" target="_blank">lampach.net</a></td>
 	<td>13077</td>
@@ -393,6 +402,15 @@
 	<td>Некорректно отправляются посты. Некорректно позиционируются превью. Ошибки в форме. Не удаляются посты.</td>
 	<td>Мод. <a href="https://github.com/savetheinternet/Tinyboard">Tinyboard</a></td>
 	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><a href="https://bbs.iriscot.org/b/" target="_blank">bbs.iriscot.org</a></td>
+	<td>593</td>
+	<td>Несовместимый движок.</td>
+	<td>Zero BBS</td>
+	<td>+</td>
 	<td></td>
 </tr>
 <tr>
