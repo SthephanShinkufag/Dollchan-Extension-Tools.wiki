@@ -4,7 +4,9 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
->
+[2018.11.10](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/15887a745d38f454b2ed6a04eb9e01834fda3806/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/15887a745d38f454b2ed6a04eb9e01834fda3806/src/Dollchan_Extension_Tools.es6.user.js)
+
 * Исправлена поддержка досок на движке `LynxChan`.
 * Поддержка движка `FoolFuuka` архивных досок &mdash; [archived.moe](https://archived.moe/), [rbt.asia](https://rbt.asia/), [thebarchive.com](https://thebarchive.com/), [archiveofsins.com](https://archiveofsins.com/), [boards.fireden.net](https://boards.fireden.net/), [desuarchive.org](https://desuarchive.org/), [archive.4plebs.org](https://archive.4plebs.org/), [archive.nyafuu.org](http://archive.nyafuu.org/). Для `archived.moe` реализовано отслеживание редиректа картинок.
 * Новая фича &mdash; Количество новых постов меньше 10 теперь отображается в фавиконе вкладки в виде кружочка с цифрой, вместо старого значка "плюса". [Пример](https://user-images.githubusercontent.com/1059874/47675447-a7ca6e00-dbc2-11e8-90c8-4dcad3e14e9e.png)
@@ -23,13 +25,11 @@
 [2018.8.9](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2970f2709c7ce5a9886591aa5183a6e1353fc189/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2970f2709c7ce5a9886591aa5183a6e1353fc189/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * `2ch.hk` &mdash; включена invisible recaptcha по-умолчанию. Доступна опция `"Форма"` > `"Использовать альтернативную капчу"` на случай, если цифровая 2chaptcha заработает.
 
 [2018.6.25](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/41bc6c11c6cee49d0c60c4cdc96a1ca955748f8b/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/41bc6c11c6cee49d0c60c4cdc96a1ca955748f8b/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * Опция `"Картинки"` > `"Умещать большие картинки в экран"` расширена до `"Картинки"` > `"[Откл.][По ширине][Шир.+выс.] Уменьшать при раскрытии в посте"`. Раскрытие в посте теперь подгоняет картинки только по ширине экрана, либо по ширине и высоте экрана, соответственно. При раскрытии по центру, картинки теперь всегда подгоняются по ширине и высоте.
 * Исправлен счётчик постов на панели Dollchan.
 * В уведомлениях на рабочем столе теперь будут отображаться количество ответов на Ваши посты, например `"kohlchan.net/int/123456: 5 новых постов. 2 ответа Вам."`. [Пример](https://user-images.githubusercontent.com/1059874/41482240-a4dead78-70dd-11e8-9f2f-c71b2d96a098.png). Опция `"Посты"` > `"Уведомлять о новых постах на рабочем столе"` должна быть включена.
@@ -49,7 +49,6 @@
 [2018.6.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3012eff64be1c7bf080746c86a355738044f1b27/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3012eff64be1c7bf080746c86a355738044f1b27/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * Опция `"Форма"` > `"Очищать имена файлов"` расширена до `"Форма"` > `"[Не изменять][Удалять][Unixtime] имена файлов"`. `"[Удалять]"` &mdash; как и раньше, делает имя файла пустым. `"[Unixtime]"` &mdash; изменяет имя файла на временной код вида `1527837521516.jpg`.
 * Надпись "удалён" для удалённых постов теперь текстовая вместо css-псевдоэлемента, что даёт возможность осуществлять поиск по слову "удалён" на странице.
 * Исправлен поиск sauce для `webm/mp4`, теперь поиск происходит по их превью.
@@ -66,7 +65,6 @@
 [2018.4.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3a5f5fb3ae4f6ac513c889082f616813cc5d6dcd/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3a5f5fb3ae4f6ac513c889082f616813cc5d6dcd/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * *Chrome* &mdash; Исправлена ошибка `Cannot read property 'forEach' of undefined` при отправке сообщений, исправлена ошибка с применением настроек в хроморасширении.
 * *2ch.hk* &mdash; убрана рекапча и опция `"Использовать альтернативную капчу"`, 2chaptcha оставлена как основная.
 * Реализовано автодобавление в `"Избранное"` при создании треда.
@@ -89,7 +87,6 @@
 [2018.2.19](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bc3963b2e3c5abaf98b658b4c69836aa74591b19/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bc3963b2e3c5abaf98b658b4c69836aa74591b19/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * `Tinyboard / Vichan`: Исправлена проблема с постингом из доски (из списка тредов). Включены кнопки быстрого ответа на доске. Особенность исправления: при клике по кнопке быстрого ответа происходит загрузка формы из треда.
 * Новая фича: кнопка `"Автоматически воспроизводить следующее видео"` ([скриншот](https://user-images.githubusercontent.com/1059874/36074527-9c6b0b50-0f49-11e8-91af-791601a56371.png)). Когда кнопка активирована &mdash; по окончанию проигрывания текущего видео автоматически стартует следующее видео на странице, игнорируя картинки.
 * Горячая клавиша раскрытия картинок в посте теперь работает с webm/mp4.
@@ -102,7 +99,6 @@
 [2018.2.8](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/199df2feb9cc4c2d9a3868073b310d3cb0a86a17/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/199df2feb9cc4c2d9a3868073b310d3cb0a86a17/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * `2ch.hk`: `"Настройки"` > `"Форма"` > `"Использовать альтернативную капчу"` &mdash; В качестве альтернативной используется цифровая капча (2chaptcha). Можно переключать опцию на лету, капча автоматически перестраивается.
 * `4chan.org`: исправлена работа с рекапчей. Опция `"Настройки"` - `"Форма"` - `"4chan: альтернативная капча*"` изменена на `"Использовать альтернативную капчу"` (отключена по умолчанию). В качестве альтернативной используется NoScript-рекапча.
 * Поддержка имиджбордов на движке [LynxChan](https://gitgud.io/LynxChan/LynxChan). Например http://ronery.me, http://endchan.xyz, http://lynxhub.com, https://mewch.net, http://bunkerchan.xyz, http://spacechan.xyz и т.п.
@@ -112,7 +108,6 @@
 [2018.1.15](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/f3b40dc27a121c9d7790e540c94dda8422a02985/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/f3b40dc27a121c9d7790e540c94dda8422a02985/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * Добавлена возможность выбора нескольких файлов. [Пример](https://user-images.githubusercontent.com/1059874/34905269-d3bbafb8-f85d-11e7-9c88-f46aaa093aa8.gif). Опции `Отправка постов без перезагрузки* ` и `Улучшенное поле добавления файлов` должны быть включены.
 * На бордах со встроенным Dollchan (`lolifox.org`, `kropyva.ch`, `ponyach.ru`, `2watch.su`), если его отключить кнопкой "Включить/выключить Dollchan", то будет запускаться обычный.
 * Множественные исправления для `lolifox.org`
@@ -126,7 +121,6 @@
 [2018.1.4](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/c90a31bcd0c2e7079abca6b14644bbe80d2cc2be/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/c90a31bcd0c2e7079abca6b14644bbe80d2cc2be/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * `2ch.hk`: совместимость с невидимой рекапчей.
 * Теперь список в окне `"Ссылки на видео"` обновляется с появлением новых постов и при загрузке названий ссылок.
 * Исправлена работа спеллов `#ihash`, `#rep` и `#outrep`.
@@ -134,7 +128,6 @@
 [2017.12.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7fad8cf8e27fbde80ed9c3ec604159fd76dc9ff2/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7fad8cf8e27fbde80ed9c3ec604159fd76dc9ff2/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * Расширение Chrome: возможность включать/отключать расширение по клику на иконку `dE` на панели инструментов браузера.
 * `2ch.hk`: поддержка рекапчи, исправлена работа лайков/дизлайков.
 * Исправлена опция `"Настройки"` > `"Картинки"` > `"Минимальная ширина WebM (px)"`.
@@ -152,7 +145,6 @@
 [2017.10.24](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/31bbc1d59bbb276a9c10c00abe4d16199116da57/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/31bbc1d59bbb276a9c10c00abe4d16199116da57/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * Под развернутой картинкой теперь отображается линк с именем файла и оригинальной ссылкой (полезно при включенной предзагрузке).
 * `iichan.hk`: убран встроенный счётчик постов.
 * `Dollchan API`: новое событие [filechange](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/Dollchan-API#4-filechange--%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2-%D0%BF%D1%80%D0%B8%D0%BA%D1%80%D0%B5%D0%BF%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BA-%D1%84%D0%BE%D1%80%D0%BC%D0%B5-%D0%BE%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BA%D0%B8). Срабатывает, когда пользователь прикрепляет файл к форме создания поста или треда, либо очищает его, либо прикрепляет другой файл.
@@ -167,14 +159,12 @@
 [2017.6.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/dcbcf487968d422841e4b0a9a7f4881dc40a74f7/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/dcbcf487968d422841e4b0a9a7f4881dc40a74f7/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * `2ch.hk`: исправление критической ошибки.
 * Исправлена отправка постов на `syn-ch.com`, `diochan.com` и некоторых других бордах.
 
 [2017.6.2](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/5fb2e0604d161c18e8e5478e75b45e94af086ba4/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/5fb2e0604d161c18e8e5478e75b45e94af086ba4/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * Можно прикреплять несколько файлов перетаскиванием. [Пример](https://cloud.githubusercontent.com/assets/1059874/26700790/66c71830-4727-11e7-8798-a343bf13d22d.gif).
 * Новая фича: возможность прикреплять файлы, перетягивая картинки или ссылки на них прямо со страницы или других сайтов. Можно прикреплять файлы, вводя ссылки на них вручную. Опция `"Область превью файлов вместо кнопки 'Файл'"` переделана в селектор `"Улучшенное поле добавления файлов"` с вариантами выбора `'Откл.'`, `'Упрощ.'`, `'Превью'`.
 [Пример#1](https://cloud.githubusercontent.com/assets/1059874/26717069/a3dba396-4784-11e7-9a6d-c8449ace9fc4.gif),
@@ -193,7 +183,6 @@
 [2017.2.17](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3a652515eb32701082fa77152602eadea1062a22/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3a652515eb32701082fa77152602eadea1062a22/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * Исправлен перенос настроек через `.json`-файл в MS Edge.
 * Исправлена работа в Safari 8, 9, 10.
 * Исправлена работа в Palemoon/Firefox 27 (скрипт вешал браузер).
@@ -213,7 +202,6 @@
 [2016.12.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3a05f45e9c5fdc1fcf51c590672ac13889001e85/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3a05f45e9c5fdc1fcf51c590672ac13889001e85/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * Теперь `webm'`ки не грузятся в фоне, если их быстро закрывать или пролистывать. Их загрузка сразу прекращается.
 * При отключённой опции `"Кнопки для поиска картинок"`, они больше не появляются в постах, которые не видны с доски.
 * Новый пункт в меню кнопки скрытия: `"Скрывать по размеру картинки"`.
@@ -234,7 +222,6 @@
 [2016.8.17](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/eebd72f97a8cc4135e74f0e5fd853d310a06f11f/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/eebd72f97a8cc4135e74f0e5fd853d310a06f11f/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * `2ch.hk`: Поддержка нового API капчи, поддержка анимекапчи.
 * Новая тема скрипта: `"Настройки"` > `"Общее"` > `"Square dark" Стиль скрипта`.
 * Теперь поля файлов принудительно очищаются при загрузке страницы, чтобы исключить возможность ошибочного отправления картинок из предыдущей сессии браузера.
@@ -252,7 +239,6 @@
 [2016.6.17](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/c37b51b132f84831c002720567922ba1f76a7aa1/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/c37b51b132f84831c002720567922ba1f76a7aa1/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * При навигации по картинкам теперь происходит прокрутка к их постам.
 * При переходе в избранный тред к последнему посту из окна `Избранного`, при переходе по кнопке `>` к посту ютуб-ссылки в окне `Видео`, при навигации по картинкам, при клике по `>>ссылкам` &mdash; искомый пост оказывается по центру экрана, как при клавиатурной навигации.
 * Добавлена опция `"Картинки"` > `"Получать заголовки webm из метаданных"`. По умолчанию отключена.
@@ -263,7 +249,6 @@
 [2016.6.9](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4fa6676a80abdcc340a0e3b1b610094be40551b0/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4fa6676a80abdcc340a0e3b1b610094be40551b0/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * На досках, позволяющих идентифицировать ваши посты, они теперь помечаются цветной рамкой. Новая опция: `"Посты"` > `"Выделять цветом мои посты"`.
 * Добавлена опция `"Ссылки"` > `"Помечать ссылки на мои посты как (You)"`.
 * В окне `Избранное`: блоки тредов с одной бордой теперь сворачиваются и разворачиваются по клику.
@@ -295,7 +280,6 @@
 [2016.3.9](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4f933e01d9037791dddea590d8049c147d33677b/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4f933e01d9037791dddea590d8049c147d33677b/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * В закрытых (залоченных) тредах апдейтер тредов теперь отключается.
 * `2ch.hk`: фикс для капчи, исправлены ссылки на картинки.
 * В сохраняемых тредах миниатюры больше не заменяются на оригинальне изображения. Архив теперь содержит миниатюры.
@@ -306,7 +290,6 @@
 [2015.12.16](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e37b8faf976af85cfdc5390bd6e40929fb2a33b8/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e37b8faf976af85cfdc5390bd6e40929fb2a33b8/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * Сохраненные треды теперь содержат превью картинок.
 * Скрипт в сохраненных тредах теперь запускается, даже если изменить имя .html файла.
 * Новая опция: "Форма" > "Интервал обновления капчи (сек)". Капча теперь обновляется по фокусу в поле текста.
@@ -323,7 +306,6 @@
 [2015.11.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/0231d99f7aef44de5e5129ecfd55d83e4bc986ea/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/0231d99f7aef44de5e5129ecfd55d83e4bc986ea/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * Исправлена утечка памяти, связанная с ajax-загрузкой.
 * Сообщения о причинах скрытия теперь хранятся в sessionStorage и всегда отображаются в заголовках постов.
 * Исправлены проблемы с постингом и обновлением Избранного.
@@ -332,7 +314,6 @@
 [2015.11.26](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7b2d9405604c9df6534af998f8bf359e0745c63b/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7b2d9405604c9df6534af998f8bf359e0745c63b/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * Детект своих постов там, где это реализовано в движке: `2ch.hk`, `4chan.org`, `2--ch.ru`, Tinyboard-доски. >>Ссылки на ваши посты помечаются как `(You)`.
 * Исправлен постинг в тредах на Tinyboard-досках, ошибка "You like a bot" больше не мешает. Исправлены проблемы с кешированием.
 * Исправлены многие мелкоборды. `2--ch.ru`, `2chru.net`, `02ch.su`, `dva-ch.net`, клоны нульчана, борды на кусабе, прочие борды. Улучшена поддержка неизвестных борд.
@@ -359,7 +340,6 @@
 [2015.10.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2b4e50f868d1a9a333705808aa757f5a6bf361a5/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/2b4e50f868d1a9a333705808aa757f5a6bf361a5/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * В меню раскрытия треда добавляется опция `Показать еще 10`. Подгружает 10 постов из глубины треда и новые посты в конце.
 * Для `iichan.hk` добавлена кнопка `Каталог` на панели скрипта.
 * На `2ch.hk` исправлено отображение капчи.
@@ -379,7 +359,6 @@
 [2015.8.27](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6359368ee43bedd11fed86b5dab674c954a2e3d8/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6359368ee43bedd11fed86b5dab674c954a2e3d8/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * Теперь добавленные вручную треды помечаются в `Избранном` звездочкой.
 * При открытии новой вкладки с избранным тредом, новые посты теперь подсвечиваются синим.
 * Исправлена загрузка на tinyboard-досках (`latchan.lv`, `lainchan.org` и пр.).
@@ -404,7 +383,6 @@
 [2015.7.2](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1141b7e82df6c848fd1d8bb8020076ab56d944cd/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1141b7e82df6c848fd1d8bb8020076ab56d944cd/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * Исправлено отображение картинок в уведомлениях рабочего стола.
 * Убран прогрессбар при отправке постов без картинок.
 * Использование oembed-запросов для получения заголовков youtube-ссылок, если поле `Ссылки` > `Ключ YouTube API*` пустое, либо ключ неверный. При этом по наведению на ссылки указывается только автор видео. При использовании ключа (см. https://developers.google.com/youtube/registering_an_application) указываются также количество просмотров и дата загрузки видео.
@@ -416,7 +394,6 @@
 [2015.6.10](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/5a02a0e7a9ce64bb3d4cb2f4cb0213ca225d3a28/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/5a02a0e7a9ce64bb3d4cb2f4cb0213ca225d3a28/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * Исправлен постинг на `2ch.hk`.
 * Исправлен постинг картинок при выбранном `[Стандарт] Кнопки разметки текста`.
 * Исправлено раскрытие тредов.
@@ -436,7 +413,6 @@
 [2015.4.20](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/647362f87fa76d424d11b34121fa36b101a54610/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/647362f87fa76d424d11b34121fa36b101a54610/src/Dollchan_Extension_Tools.es6.user.js)
 
->
 * Теперь, при раскрытии картинок из превью, они не исчезают при убирании с них курсора.
 * Новая опция: `Картинки` > `Скрывать имена картинок*`. Скрывает имена картинок, оставляя видимыми расширения.
 * На `8chan.net` исправлен постинг, доступна опция `Область превью картинок вместо кнопки "Файл"`.
@@ -459,7 +435,6 @@
 
 [2015.1.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/84a0b255afe1c44e8084656843454a3ce5934a9a/Dollchan_Extension_Tools.user.js)
 
->
 * На `8ch.net` исправлено раскрытие картинок в посте.
 * Исправлена работа на `4chan.org`.
 * Новая фича - выделение рамкой >>ссылок, по которым появляются превью постов.
@@ -473,7 +448,6 @@
 
 [2015.1.18](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e5736eb60f8adfa60b81baddcab567fc736614eb/Dollchan_Extension_Tools.user.js)
 
->
 * Исправлено звуковое оповещение о новых постах.
 * Новая опция `Посты` > `Обратный счетчик секунд до обновления`.
 * Добавлен счетчик таймера автоподгрузки треда рядом с кнопкой `[Получить новые посты]`.
@@ -491,7 +465,6 @@
 
 [2014.10.23](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7628b02fa5a3441d18bd9c3f507c4f8057dfe85e/Dollchan_Extension_Tools.user.js)
 
->
 * Новая опция: `Форма` > `Скрыть [x] имя`. Скрывает поле "Имя" в форме ответа.
 * Новая опция: `Ссылки` > `[x] Вставлять >>ссылку при ответе на оп-пост на доске`.
 * Новая опция: `Ссылки` > `Плеер к Vocaroo ссылкам*`.
@@ -506,7 +479,6 @@
 
 [2014.10.11](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/9df760098b52491a042af4019dd09768884cc310/Dollchan_Extension_Tools.user.js)
 
->
 * Улучшено раскрытие спойлеров.
 * Теперь быстрый ответ можно перетаскивать, закрывать, и переключать из оконного обратно в `inline` режим. Для переключения нажмите на кнопку `❐` в заголовке формы. Для закрытия формы нажмите `✖`.
 * Для недоступных (404 и т.п.) тредов теперь фавикон мигает значком "Недоступно" при неактивной вкладке.
@@ -524,7 +496,6 @@
 
 [2014.9.30](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/05d02e52580e143ac32e786b7964977bf4ecd273/Dollchan_Extension_Tools.user.js)
 
->
 * Исправлен css `Настроек`, `Избранного` и `Скрытого`.
 * Нажатие на номер поста при наличии формы быстрого ответа на доске перемещает ее к этому посту.
 * Хоткей `R` теперь всегда вызывает быстрый ответ.
@@ -533,7 +504,6 @@
 
 [2014.9.22](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/8c7961cf0da51f1702dbded6ce4edce08c3ea80f/Dollchan_Extension_Tools.user.js)
 
->
 * Исправлено отображение раскрытых спойлеров.
 * Возможность сохранить весь тред с рабочим скриптом на диск. Кнопка `Сохранить на диск` на панели теперь вызывает меню: `Скачать тред` и `Скачать картинки`. Первый пункт сохраняет локально тред со слегка урезанным, но полностью рабочим на автономной странице куклоскриптом (без формы ответа, и некоторых кнопок, отвечающих за апдейтер треда)
 * Скрипт теперь запускается на сохраненных локально страницах. Имя html-файла предпочтительно `домен-доска-номерТреда.html`. Пример: файл `iichan.hk-b-3170367.html`.
@@ -542,19 +512,16 @@
 
 [2014.9.12](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/041c061664e462dbe423d16c111d122918c9b465/Dollchan_Extension_Tools.user.js)
 
->
 * Плейер в окне `Видео-ссылок` автоматически проигрывает следющее видео по окончании текущего.
 * Новая кнопка на панели скрипта &mdash; `Видео-ссылки`. Вызывает закрепленный возле панели список ссылок на Youtube и Vimeo, содержащихся на странице, а также плейер к ним. Можно смотреть видео/стримы и одновременно скроллить тред.
 
 [2014.8.26](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/218241d516e30038b0af6937de39754142a871e3/Dollchan_Extension_Tools.user.js)
 
->
 * Добавлена опция `Картинки` > `Минимальный размер изображения (px)`
 * Добавлена опция `Картинки` > `Чувствительность зума изображений [1-100]`
 
 [2014.8.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/8b6e634d39b28ce662b5040fcea656bd12832c4d/Dollchan_Extension_Tools.user.js)
 
->
 * Поддержка нового движка на `2ch.hk`.
 * Новая фича: хранение и отображение новых постов в `Избранном`.
 * Исправлена работа на досках без тредов.
@@ -563,14 +530,12 @@
 
 [2014.7.25](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7f61353bd6d73875b4192d3ff4c8c3fa8922fad2/Dollchan_Extension_Tools.user.js)
 
->
 * Для расширения в `Chrome` доступно `chrome.storage API` &mdash; глобальное хранилище, позволяющее синхронизировать ваши настройки на любом компьютере с браузером `Chrome`. Достаточно везде выполнить вход под одним аккаунтом, введя в настройках всех браузеров ваш логин `gmail` и пароль. Все существующие ранее настройки пользователя сохраняются, и импортируются из `localStorage` в новое хранилище. Для этого необходимо зайти на все ранее посещаемые имиджборды, их настройки объединятся в общем глобальном хранилище на сервере Google.
 * В `Избранном` заголовки досок теперь представлены в виде ссылок на соответствующую нулевую страницу. Для преобразования посетите нужные вам доски, и добавьте там любой тред в `Избранное`.
 * Исправлена работа в `Firefox 29-30` + `Greasemonkey 2.0`. Изменен [способ установки](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/installation) для более старых версий `Firefox`: 
 
 [2014.7.21](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/ad78d6ca6705b5a3cb8ffdca9324bfdb11b61846/Dollchan_Extension_Tools.user.js)
 
->
 * Новая опция `Общее` > `Область превью картинок вместо кнопки "Файл"`. Превью файла теперь поддерживает перетягивание (drag-n-drop).
 * Сброс подсвечивания синим цветом новых постов теперь доступен по клику (помимо нажатия клавиши `Esc`).
 * Исправлено отправление постов на `2ch.hk`.
@@ -580,7 +545,6 @@
 
 [2014.7.11](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1ff57463b2f7460a8c507d9f1d406db8838858f4/Dollchan_Extension_Tools.user.js)
 
->
 * Убрано поле `Файл` из формы ответа. Загрузка картинки происходит по клику на поле слева от текстового поля (надпись `Нет файла`). Поддерживаются борды с несколькими картинками в посте - `krautchan.net`, `dobrochan.com`, `2--ch.ru`. Новые иконки для кнопок удаления и встраивания в картинки.
 * Теперь возле поля `Файл` формы ответа будет отображаться уменьшенное превью выбранной картинки.
 * Добавлена опция `Общее` > `Включать скрипт только на этом сайте`. Отключает скрипт на всех сайтах, кроме текущего. При этом, на других имиджбордах будет отображаться упрощенная панель скрипта с кнопкой включения. Таким образом, можно включать скрипт выборочно на отдельных ресурсах.
@@ -590,7 +554,6 @@
 
 [2014.6.18](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3497fee20263f9d82b98bc5ac30bc70348455399/Dollchan_Extension_Tools.user.js)
 
->
 * При отправке постов теперь не происходит лишний аякс-запрос.
 * Навигация между изображениями, а также раскрытие всех картинок в треде теперь работают и с изображениями, добавленными к .jpg- .png- и .gif-ссылкам.
 * Переписаны функции, работающие с изображениями, в т.ч. раскрытие и навигация.
@@ -600,7 +563,6 @@
 
 [2014.5.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/616e1ae25a8d949ae09cd2c56eb7e58cf7c90e67/Dollchan_Extension_Tools.user.js)
 
->
 * В `Chrome+Tampermonkey` исправлены тормоза и зависания в тредах.
 * На `krautchan.net` исправлены webm.
 * Исправлены ошибки на `4chan.org`.
@@ -608,7 +570,6 @@
 
 [2014.4.9](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/7a0b865a8dcbdc2f123e69ccb86de3227b44c53b/Dollchan_Extension_Tools.user.js)
 
->
 * Новая опция: `Посты` > `Оповещать об ошибке отправки поста в заголовке`.
 * Новая опция: `Картинки` > `Показывать контрол-бар для webm-файлов` (по умолчанию включено).
 * Новая опция: `Картинки` > `Громкость по умолчанию для webm-файлов` (по умолчанию равно 0, максимум 100).
@@ -617,7 +578,6 @@
 
 [2014.4.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/0b54c77673efc9b55989331a005200dd4382c387/Dollchan_Extension_Tools.user.js)
 
->
 * На панели добавлена кнопка включения/выключения скрипта.
 * На `dvach.net` исправлена капча.
 * Исправлен фокус вкладок при переключении через `Alt+Tab` и при минимизации окна в `Опере 12`.
@@ -640,7 +600,6 @@
 
 [2014.2.17](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4158b0ae42cd2afd7768759f5f824c6c2cd497e7/Dollchan_Extension_Tools.user.js)
 
->
 * Экран теперь не скачет при разворачивании и сворачивании треда.
 * Текущая ссылка, для которой отображается видео-плейер, теперь выделяется указателем.
 * Для режима `[Превью+Плейер] к YouTube-ссылкам*` теперь, если нажать на ссылку с видео, тамбнейл которого уже показывается, то вместо его пропадания отобразится плейер. При повторном клике опять отобразится тамбнейл.
@@ -653,7 +612,6 @@
 
 [2014.2.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/9c31501057f59ddfbfec9479ecd4d3c6fad65c41/Dollchan_Extension_Tools.user.js)
 
->
 * Исправлена поддержка `ernstchan.com`, `urupchan.ru`, `2chru.net`, `2--ch.su`, `urupchan.ru`, `lambdadelta.net`, `9ch.ru`, `syn-ch.ru`. См. [Поддерживаемые имиджборды](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/wiki/supported)
 * Отображение времени в ссылках youtube с временным указателем.
 * Исправлена работа кнопок текстовой разметки.
@@ -674,7 +632,6 @@
 
 [2013.11.5](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e3df87df19f91992f4b224fd93548b00a186c8ea/Dollchan_Extension_Tools.user.js)
 
->
 * Новый пункт меню `Скрывать имя` для кнопки скрытия поста. Можно скрывать неймфагов.
 * Новая опция `Посты` > `Выделять новые посты при переключении на тред`. Загруженные посты теперь подсвечиваются синими краями. Выделение снимается нажатием `Esc`.
 * Новая опция `Посты` > `Не показывать номер ошибки в заголовке`.
@@ -703,7 +660,6 @@
 
 [2013.7.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/435c8739e58d4cf9a4e4f0c596a159ec4070c181/Dollchan_Extension_Tools.user.js)
 
->
 * Fix: В превью на 404-треды вместо вечной `Загрузка...` теперь сообщается `Тред не найден`.
 * New: Новая опция: `Посты` > `Добавить кнопку обновления треда`. Кнопка появляется внизу треда.
 * Fix: Исправлен спелл `#imgn` на бордах, где можно прикреплять более одного изображения. Раньше проверялось только первое.
@@ -724,7 +680,6 @@
 
 [2013.7.4](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/eca8ce51951468d532a45668e896a4ed73648c43/Dollchan_Extension_Tools.user.js)
 
->
 * Fix: Отображение `Загрузки` при развороте сокращенных постов.
 * Теперь скрипт не добавляет ютуб-ссылку с прикреплённых эмбэд объектов, если ссылка уже есть в сообщении поста.
 * Рефакторинг кода ютуб-плеера. Спеллы `#video` и `#vauthor` ускорены и унифицированы.
@@ -743,7 +698,6 @@
 
 [2013.5.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/fb47a7679b525e8ba03a6f5c1802883233f2002c/Dollchan_Extension_Tools.user.js)
 
->
 * Fix: Исправлена навигация по >>/b/xxxxxx ссылкам.
 * Fix: В превью постов исправлена работа youtube-плейера.
 * New: Обновление карты ответов оп-поста при загрузке треда.
