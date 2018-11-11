@@ -9,7 +9,7 @@ The script works on [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba]
 <table>
 <tbody>
 <tr>
-	<th></th>
+	<th>OK</th>
 	<th>Address</th>
 	<th>Posts in /b/</th>
 	<th>Notes</th>
@@ -112,7 +112,7 @@ The script works on [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba]
 <table>
 <tbody>
 <tr>
-	<th></th>
+	<th>OK</th>
 	<th>Address</th>
 	<th>Posts in /b/</th>
 	<th>Notes</th>
