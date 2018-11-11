@@ -31,7 +31,7 @@
 	<td><a href="http://dobrochan.org/b/" target="_blank">dobrochan.org</a></td>
 	<td>5804154</td>
 	<td></td>
-	<td>Hanabira</td>
+	<td>Hanabira (мод. <a href="https://orphereus.anoma.ch/">Orphereus</a>)</td>
 	<td>+</td>
 	<td>+</td>
 </tr>
@@ -145,6 +145,24 @@
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><a href="https://bbs.anoma.ch/b/" target="_blank">bbs.anoma.ch</a></td>
+	<td>102111</td>
+	<td>Несовместимый движок.</td>
+	<td><a href="https://orphereus.anoma.ch/">Orphereus 1.3.2</a></td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><a href="https://neochan.ru/kpop/" target="_blank">neochan.ru</a></td>
+	<td>95389</td>
+	<td>Несовместимый движок.</td>
+	<td><a href="https://github.com/neochaner/neochan">Neochan</a> (OpenIB/Infinity/Vichan)</td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
 	<td><a href="https://neboard.me/" target="_blank">neboard.me</a></td>
 	<td>92674</td>
 	<td>Несовместимый движок.</td>
@@ -176,6 +194,15 @@
 	<td>63446</td>
 	<td>Скрыта форма ответа при постинге с доски.</td>
 	<td><a href="https://github.com/vichan-devel/vichan">Vichan</a></td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><a href="https://discou.rs/" target="_blank">discou.rs</a></td>
+	<td>63338</td>
+	<td>Несовместимый движок.</td>
+	<td>Custom</td>
 	<td></td>
 	<td></td>
 </tr>
@@ -252,6 +279,15 @@
 	<td></td>
 </tr>
 <tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><a href="https://board.cx/hot" target="_blank">board.cx</a></td>
+	<td>18528</td>
+	<td>Несовместимый движок.</td>
+	<td>Custom</td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="http://www.zadraw.ch/b/" target="_blank">zadraw.ch</a></td>
 	<td>15609</td>
@@ -276,6 +312,15 @@
 	<td>Dollchan лепит сажу не туда (в "Noko" - input[name="email"])</td>
 	<td><a href="https://github.com/tslocum/TinyIB">TinyIB</a></td>
 	<td>Recap</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><a href="https://fajno.in/b/" target="_blank">fajno.in</a></td>
+	<td>13053</td>
+	<td>Несовместимый движок.</td>
+	<td>Custom</td>
+	<td></td>
 	<td></td>
 </tr>
 <tr>
@@ -414,6 +459,15 @@
 	<td></td>
 </tr>
 <tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="https://arisuchan.jp/ru/" target="_blank">arisuchan.jp</a></td>
+	<td>542</td>
+	<td></td>
+	<td><a href="https://github.com/vichan-devel/vichan">Vichan</a></td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
 	<td><a href="https://13ch.nl/b" target="_blank">13ch.nl</a></td>
 	<td>489</td>
@@ -441,12 +495,57 @@
 	<td>+</td>
 </tr>
 <tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><a href="https://www.22ch.ru/" target="_blank">22ch.ru</a></td>
+	<td>142</td>
+	<td>Несовместимый движок.</td>
+	<td>Custom</td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://cn.urbanculture.in/b/" target="_blank">cn.urbanculture.in</a></td>
 	<td>128</td>
 	<td></td>
 	<td>Мод. <a href="https://github.com/savetheinternet/Tinyboard">Tinyboard</a></td>
 	<td>Recap</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="http://ii.yakuji.moe/dev/" target="_blank">ii.yakuji.moe</a></td>
+	<td>120</td>
+	<td></td>
+	<td>Wakaba 3.0.9</td>
+	<td>+</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><a href="http://alterchan.in/" target="_blank">alterchan.in</a></td>
+	<td>-</td>
+	<td>Несовместимый движок.</td>
+	<td>Custom</td>
+	<td>+</td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><a href="https://erlach.co/b" target="_blank">erlach.co</a></td>
+	<td>-</td>
+	<td>Несовместимый движок.</td>
+	<td><a href="https://github.com/m-2k/erlach">Erlach</a> (on Erlang)</td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
+	<td><a href="https://yurikittach.cf/" target="_blank">yurikittach.cf</a></td>
+	<td>-</td>
+	<td>Несовместимый движок.</td>
+	<td>Kareha 3.1.4</td>
+	<td></td>
 	<td></td>
 </tr>
 </tbody>
