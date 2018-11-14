@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Fix for loading in frames.
 * `syn-ch.ru` &mdash; fix for infinite scrolling.
 
 [2018.11.10](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/96fd4c96202dc57b1c3a34e60c4d95d6cf979cc2/Dollchan_Extension_Tools.user.js) |
