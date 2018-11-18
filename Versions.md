@@ -4,6 +4,8 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* `2ch.hk` &mdash; исправлены лайки/дизлайки, скрыты нативные кнопки постов.
+* Возвращено отображение количества новых постов < 10 в заголовке вкладки.
 * Исправлена загрузка скрипта во фреймах.
 * Добавлен `dobrochan.net`.
 * `syn-ch.ru` &mdash; исправлен инфинитискролл.
