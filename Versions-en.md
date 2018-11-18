@@ -4,6 +4,8 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* `2ch.hk` &mdash; fix for likes/dislikes, hiding of native post buttons.
+* Returned displaying of the new posts number < 10 in the tab title.
 * Fix for loading in frames.
 * Added `dobrochan.net`.
 * `syn-ch.ru` &mdash; fix for infinite scrolling.
