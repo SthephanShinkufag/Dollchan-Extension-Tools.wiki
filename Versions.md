@@ -4,6 +4,7 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Убраны варианты опции `[Авто плеер]` и `[Только превью]` `к YouTube ссылкам*`. Для варианта `[Плеер по клику]` реализовано всплывающее превью по наведению на видео. [Пример](https://user-images.githubusercontent.com/1059874/48832341-9b7c9f80-ed81-11e8-8d16-82d831e0683e.png).
 * `2ch.hk` &mdash; исправлены лайки/дизлайки, скрыты нативные кнопки постов.
 * Возвращено отображение количества новых постов < 10 в заголовке вкладки.
 * Исправлена загрузка скрипта во фреймах.
