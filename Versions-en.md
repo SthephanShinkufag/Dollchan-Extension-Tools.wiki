@@ -4,7 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* Removed options `[Auto player]` and `[Only preview]` `for YouTube links*`. For the option `[Player on click]` a popup preview by hovering over the video link was implemented. [Пример](https://user-images.githubusercontent.com/1059874/48832341-9b7c9f80-ed81-11e8-8d16-82d831e0683e.png).
+* Removed options `[Auto player]` and `[Only preview]` `for YouTube links*`. For the option `[Player on click]` a popup preview by hovering over the video link was implemented. [Example](https://user-images.githubusercontent.com/1059874/48832341-9b7c9f80-ed81-11e8-8d16-82d831e0683e.png).
 * `2ch.hk` &mdash; fix for likes/dislikes, hiding of native post buttons.
 * Returned displaying of the new posts number < 10 in the tab title.
 * Fix for loading in frames.
