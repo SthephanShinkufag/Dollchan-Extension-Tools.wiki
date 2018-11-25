@@ -4,6 +4,9 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2018.11.10](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/d1952121a45d3f3e3a846bba50e87609f7ddedd5/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/d1952121a45d3f3e3a846bba50e87609f7ddedd5/src/Dollchan_Extension_Tools.es6.user.js)
+
 * Support for `4channel.org`.
 * Removed options `[Auto player]` and `[Only preview]` `for YouTube links*`. For the option `[Player on click]` a popup preview by hovering over the video link was implemented. [Example](https://user-images.githubusercontent.com/1059874/48832341-9b7c9f80-ed81-11e8-8d16-82d831e0683e.png).
 * `2ch.hk` &mdash; fix for likes/dislikes, hiding of native post buttons, fix for YouTube links in truncated posts.
