@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Now, asking for donation popup will be displayed when installing a new commit.
 * Fix for threads hiding on `2ch.hk` and other imageboards.
 
 [2018.11.25](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/d1952121a45d3f3e3a846bba50e87609f7ddedd5/Dollchan_Extension_Tools.user.js) |
