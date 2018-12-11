@@ -4,6 +4,8 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Исправлено скрытие тредов на `2ch.hk` и других имиджбордах.
+
 [2018.11.25](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/d1952121a45d3f3e3a846bba50e87609f7ddedd5/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/d1952121a45d3f3e3a846bba50e87609f7ddedd5/src/Dollchan_Extension_Tools.es6.user.js)
 
