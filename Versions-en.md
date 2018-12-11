@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Smaler fonts, icons and indents in `Favorites`, ` Hidden` and `Video` windows. Actual with a large number of entries.
 * Now, asking for donation popup will be displayed when installing form new commit.
 * Fix for threads hiding on `2ch.hk` and other imageboards.
 
