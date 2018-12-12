@@ -22,4 +22,15 @@ http://dscript.me/de/res/1.html.
 
 Приложение предоставляется с открытым незашифрованным кодом под [лицензией MIT](https://raw.githubusercontent.com/sthephanshinkufag/dollchan-extension-tools/master/LICENSE). Пользователь сам несет ответственность за использование приложения.
 
-Желающие пожертвовать на печенье с чаем: wmz – Z100197626370, wmr – R266614957054, wmu – U142375546253, ЯД - 410012122418236.
+<hr>
+
+**Вы можете поддержать проект пожертвованием:**
+
+*PayPal*
+> `sthephan.shi@gmail.com`
+
+*WebMoney*
+> WMZ – `Z100197626370`
+> WMR – `R266614957054`
+> WMU – `U142375546253`
+
