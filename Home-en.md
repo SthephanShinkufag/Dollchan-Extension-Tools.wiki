@@ -19,3 +19,15 @@ Also questions about Dollchan can be left in the discussion thread: http://dscri
 Or you can contact me by email: [sthephan.shi@gmail.com](mailto:sthephan.shi@gmail.com).
 
 This application is provided with an open source code. You take full responsibility for the usage of the application.
+
+<hr>
+
+**You can support the project by donating:**
+
+*PayPal*
+> `sthephan.shi@gmail.com`
+
+*WebMoney*
+> WMZ – `Z100197626370`
+> WMR – `R266614957054`
+> WMU – `U142375546253`
