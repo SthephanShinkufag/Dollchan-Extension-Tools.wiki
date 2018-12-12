@@ -22,12 +22,5 @@ This application is provided with an open source code. You take full responsibil
 
 <hr>
 
-**You can support the project by donating:**
-
-*PayPal*
-> `sthephan.shi@gmail.com`
-
-*WebMoney*
-> WMZ – `Z100197626370`
-> WMR – `R266614957054`
-> WMU – `U142375546253`
+**You can support the project by donating:**<br>
+WebMoney: WMZ – `Z100197626370` WMR – `R266614957054` WMU – `U142375546253`
