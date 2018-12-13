@@ -4,10 +4,11 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* `2ch.hk` &mdash; теперь reCaptcha проверяется только при нажатии на кнопку `"Ответ"`.
+* Поддержка `mewch.net`.
+* `2ch.hk` &mdash; теперь reCaptcha проверяется только при нажатии на кнопку `"Ответ"`, исправлено скрытие тредов.
+* `02ch.su` &mdash; исправлена работа капчи в WebExtension.
 * Уменьшены шрифты, значки, отступы в окнах `Избранное`, `Скрытое`, `Видео`. Актуально при большом количестве записей, теперь их больше влезает в экран.
 * Теперь при установке с каждого нового коммита будет выскакивать попап с просьбой о донате.
-* Исправлено скрытие тредов на `2ch.hk` и других имиджбордах.
 
 [2018.11.25](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/d1952121a45d3f3e3a846bba50e87609f7ddedd5/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/d1952121a45d3f3e3a846bba50e87609f7ddedd5/src/Dollchan_Extension_Tools.es6.user.js)
