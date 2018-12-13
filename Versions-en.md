@@ -6,6 +6,7 @@
 
 * Support for `mewch.net`.
 * `2ch.hk` &mdash; now reCaptcha is checked only when you click on the `"Reply"` button, fix for threads hiding.
+* `02ch.su` &mdash; captcha fix for WebExtension.
 * Smaler fonts, icons and indents in `Favorites`, ` Hidden` and `Video` windows. Actual with a large number of entries.
 * Now, asking for donation popup will be displayed when installing form new commit.
 
