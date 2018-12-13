@@ -2,7 +2,7 @@
 
 **Dollchan Extension Tools** (называемый также "куклоскрипт" или "Dollchan") &mdash; это пользовательский скрипт и расширение, совмещающие в себе множество функций, облегчающих и делающих более удобным посещение [имиджбордов](http://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%B8%D0%B4%D0%B6%D0%B1%D0%BE%D1%80%D0%B4).
 
-Dollchan работает на имиджбордах, основанных на популярных движках &mdash; [wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [kusaba](http://kusabax.cultnet.net/), [tinyib](https://github.com/tslocum/TinyIB), [tinyboard](https://github.com/savetheinternet/Tinyboard), [vichan](https://github.com/vichan-devel/vichan), а также их производных, и прочих движках, генерирующих схожий html код без критических изменений и модификаций со стороны администрации. В остальных случаях Dollchan будет самостоятельно блокироваться, либо будет работать некорректно.
+Dollchan работает на имиджбордах, основанных на популярных движках &mdash; [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba](http://kusabax.cultnet.net/), [Tinyboard](http://tinyboard.org/), [Vichan](https://github.com/vichan-devel/vichan), [TinyIB](https://github.com/tslocum/TinyIB), [LynxChan](https://gitgud.io/LynxChan/LynxChan), [FoolFuuka](https://github.com/FoolCode/FoolFuuka), а также их производных, и прочих движках, генерирующих схожий html код без критических изменений и модификаций со стороны администрации. В остальных случаях Dollchan будет самостоятельно блокироваться, либо будет работать некорректно.
 
 * [Версии и изменения](wiki/versions)
 * [Поддерживаемые имиджборды](wiki/supported)
