@@ -4,6 +4,9 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2018.12.13](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bfbeb04e2aeda4463873a40fd4237cb17e57364f/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bfbeb04e2aeda4463873a40fd4237cb17e57364f/src/Dollchan_Extension_Tools.es6.user.js)
+
 * Support for `mewch.net`.
 * `2ch.hk` &mdash; now reCaptcha is checked only when you click on the `"Reply"` button, fix for threads hiding.
 * `02ch.su` &mdash; captcha fix for WebExtension.
