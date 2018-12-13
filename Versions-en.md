@@ -7,6 +7,7 @@
 * Support for `mewch.net`.
 * `2ch.hk` &mdash; now reCaptcha is checked only when you click on the `"Reply"` button, fix for threads hiding.
 * `02ch.su` &mdash; captcha fix for WebExtension.
+* `Vichan` boards, `410chan.org` &mdash; The floating top bar at the top of the screen will not break now.
 * Smaler fonts, icons and indents in `Favorites`, ` Hidden` and `Video` windows. Actual with a large number of entries.
 * `[Preview + player] for YouTube links*` option &mdash; video thumbnail can be located above the link, if there is not enough space below.
 * Popup asking for donation will be displayed when installing form new commit.
