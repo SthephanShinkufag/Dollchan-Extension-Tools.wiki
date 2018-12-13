@@ -2,7 +2,7 @@
 
 ## Supported imageboards
 
-The script works on [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba](http://kusabax.cultnet.net/), [Tinyboard](http://tinyboard.org/), [Vichan](https://github.com/vichan-devel/vichan), [TinyIB](https://github.com/tslocum/TinyIB), [LynxChan](https://gitgud.io/LynxChan/LynxChan), [FoolFuuka](https://github.com/FoolCode/FoolFuuka) based imageboards, as well as some other engines that generate similar HTML code that the script can parse. On some unsupported boards the script will block itself or misbehave.
+The script works on [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba](http://kusabax.cultnet.net/), [Tinyboard](https://github.com/savetheinternet/Tinyboard), [Vichan](https://github.com/vichan-devel/vichan), [TinyIB](https://github.com/tslocum/TinyIB), [LynxChan](https://gitgud.io/LynxChan/LynxChan), [FoolFuuka](https://github.com/FoolCode/FoolFuuka) based imageboards, as well as some other engines that generate similar HTML code that the script can parse. On some unsupported boards the script will block itself or misbehave.
 
 ### List of specially supported non-Russian boards (last updated 2018.11.10)
 
