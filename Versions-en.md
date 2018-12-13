@@ -8,7 +8,8 @@
 * `2ch.hk` &mdash; now reCaptcha is checked only when you click on the `"Reply"` button, fix for threads hiding.
 * `02ch.su` &mdash; captcha fix for WebExtension.
 * Smaler fonts, icons and indents in `Favorites`, ` Hidden` and `Video` windows. Actual with a large number of entries.
-* Now, asking for donation popup will be displayed when installing form new commit.
+* `[Preview + player] for YouTube links*` option &mdash; video thumbnail can be located above the link, if there is not enough space below.
+* Popup asking for donation will be displayed when installing form new commit.
 
 [2018.11.25](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/d1952121a45d3f3e3a846bba50e87609f7ddedd5/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/d1952121a45d3f3e3a846bba50e87609f7ddedd5/src/Dollchan_Extension_Tools.es6.user.js)
