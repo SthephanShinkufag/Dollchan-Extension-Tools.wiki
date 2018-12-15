@@ -17,7 +17,6 @@ ES5-версия Dollchan получается путем компиляции �
 
 1. Установите дополнение Greasemonkey для:
 
-* [Firefox Nightly](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/beta)
 * [Firefox 57 и выше](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/)
 * [Firefox 56 и ниже](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)
 
