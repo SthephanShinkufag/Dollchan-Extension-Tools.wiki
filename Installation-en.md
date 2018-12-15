@@ -32,7 +32,7 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 **Method 3 &mdash; version 46 and higher**:
 
-1. Install the [Tampermonkey](https://addons.mozilla.org/ru/firefox/addon/tampermonkey/versions/beta) add-on.
+1. Install the [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) add-on.
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
