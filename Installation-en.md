@@ -56,15 +56,11 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 **Method 3**:
 
-1. Create a new directory named `Chrome` on your local drive.
+1. Download the [repository archive](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/archive/master.zip) and unpack it.
 
-2. Save the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) file (with `.user.js` extension) to that directory.
+2. Go to the extensions page by typing `chrome://extensions/` in your browser's address bar.
 
-3.  Save [manifest.json](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/extension/manifest.json), [logo-16.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/extension/icons/logo-16.png), [logo-32.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/extension/icons/logo-32.png), [logo-48.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/extension/icons/logo-48.png), [logo-128.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/extension/icons/logo-128.png) files to that directory.
-
-4. Go to the extensions page by typing `chrome://extensions/` in your browser's address bar.
-
-5. Set the `Developer's mode` checkbox, press the `Load unpacked extension` button, set the path to your directory and apply.
+3. Set the `"Developer's mode"` checkbox, press the `"Load unpacked extension"` button, set the path to `extension` directory in unpacked archive and apply.
 
 **If Сhrome freezes at animation of previews / new posts**
 
