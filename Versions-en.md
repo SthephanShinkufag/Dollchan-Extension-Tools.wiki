@@ -4,6 +4,9 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Hide menu is now displayed for posts previews.
+* `2ch.hk` &mdash; Fix for posting with passcode.
+
 [2018.12.13](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bfbeb04e2aeda4463873a40fd4237cb17e57364f/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bfbeb04e2aeda4463873a40fd4237cb17e57364f/src/Dollchan_Extension_Tools.es6.user.js)
 
