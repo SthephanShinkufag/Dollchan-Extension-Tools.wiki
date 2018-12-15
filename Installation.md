@@ -56,15 +56,11 @@ ES5-версия Dollchan получается путем компиляции �
 
 **Способ 3**:
 
-1. Создайте папку `Chrome`.
+1. Скачайте [архив с репозиторием](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/archive/master.zip), распакуйте его.
 
-2. Сохраните туда ваш файл [скрипта](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) (расширение должно быть `.user.js`).
+2. Зайдите в браузере на страницу ваших расширений, набрав в адресной строке `chrome://extensions/`
 
-3. Сохраните туда файлы [manifest.json](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/extension/manifest.json), [logo-16.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/extension/icons/logo-16.png), [logo-32.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/extension/icons/logo-32.png), [logo-48.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/extension/icons/logo-48.png), [logo-128.png](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/extension/icons/logo-128.png).
-
-4. Зайдите в браузере на страницу ваших расширений, набрав в адресной строке `chrome://extensions/`.
-
-5. Установите галочку `Режим разработчика`, нажмите кнопку `Загрузить распакованное расширение`, укажите путь к папке, подтвердите.
+3. Установите галочку `"Режим разработчика"`, нажмите кнопку `"Загрузить распакованное расширение"`, укажите путь к папке `extension` в распакованном архиве, подтвердите.
 
 **Если в хроме тормоза при анимации превью / новых постов**
 
