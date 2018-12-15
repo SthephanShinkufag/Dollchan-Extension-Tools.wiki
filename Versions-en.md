@@ -11,7 +11,7 @@
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bfbeb04e2aeda4463873a40fd4237cb17e57364f/src/Dollchan_Extension_Tools.es6.user.js)
 
 * Support for `mewch.net`.
-* `2ch.hk` &mdash; now reCaptcha is checked only when you click on the `"Reply"` button, fix for threads hiding.
+* `2ch.hk` &mdash; reCaptcha is now checked only when you click on the `"Reply"` button, fix for threads hiding.
 * `02ch.su` &mdash; captcha fix for WebExtension.
 * `Vichan` boards, `410chan.org` &mdash; The floating top bar at the top of the screen will not break now.
 * Smaler fonts, icons and indents in `Favorites`, ` Hidden` and `Video` windows. Actual with a large number of entries.
