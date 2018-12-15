@@ -32,7 +32,7 @@ ES5-версия Dollchan получается путем компиляции �
 
 **Способ 3 &mdash; версия 46 и выше**:
 
-1. Установите дополнение [Tampermonkey](https://addons.mozilla.org/ru/firefox/addon/tampermonkey/versions/beta).
+1. Установите дополнение [Tampermonkey](https://addons.mozilla.org/ru/firefox/addon/tampermonkey/).
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
