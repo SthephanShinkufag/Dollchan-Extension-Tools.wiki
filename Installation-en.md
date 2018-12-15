@@ -17,7 +17,6 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 1. Install the Greasemonkey add-on for:
 
-* [Firefox Nightly](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/beta)<br>
 * [Firefox 57 and newer](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/)<br>
 * [Firefox 56 and older](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)
 
