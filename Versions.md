@@ -4,6 +4,7 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Исправлен постинг с отключенной опцией `'Кнопка Sage вместо поля "Email"'`.
 * Меню скрытия теперь отображается и для превью постов.
 * `2ch.hk` &mdash; Исправлен постинг с пасскодом.
 
