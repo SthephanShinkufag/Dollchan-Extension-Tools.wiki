@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* New feature &mdash; Button to edit the file name in the reply form that opens the text box. Renamed files take priority over the option `"Form"` > `"[Clear]/[Unixtime] file names"`, the option does not touch them. [Button example](https://user-images.githubusercontent.com/1059874/50059508-7caad680-0190-11e9-8161-cf65d9914690.jpg)
 * Fix for posting with disabled option `'Replace "Email" with Sage button'`.
 * Hide menu is now displayed for posts previews.
 * `2ch.hk` &mdash; Fix for posting with passcode.
