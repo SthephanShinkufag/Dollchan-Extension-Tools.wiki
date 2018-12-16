@@ -4,7 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* Fix for posting with enabled option `'Replace "Email" with Sage button'`.
+* Fix for posting with disabled option `'Replace "Email" with Sage button'`.
 * Hide menu is now displayed for posts previews.
 * `2ch.hk` &mdash; Fix for posting with passcode.
 
