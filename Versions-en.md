@@ -4,7 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* New option & mdash; `"Form"`> `"[Unixtime-random] file names"`. Sets as a file name a time stamp chosen randomly up to 5 years in the past, as if you downloaded a picture from imageboards a long time ago. In contrast, `"[Unixtime] file names"` sets the Unix stamp of the current time.
+* New option &mdash; `"Form"`> `"[Unixtime-random] file names"`. Sets as a file name a time stamp chosen randomly up to 5 years in the past, as if you downloaded a picture from imageboards a long time ago. In contrast, `"[Unixtime] file names"` sets the Unix stamp of the current time.
 * New feature &mdash; Button to edit the file name in the reply form that opens the text box. Renamed files take priority over the option `"Form"` > `"[Clear]/[Unixtime] file names"`, the option does not touch them. [Button example](https://user-images.githubusercontent.com/1059874/50059508-7caad680-0190-11e9-8161-cf65d9914690.jpg)
 * Fix for posting with disabled option `'Replace "Email" with Sage button'`.
 * Hide menu is now displayed for posts previews.
