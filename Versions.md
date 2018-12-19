@@ -4,11 +4,14 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2018.12.13](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/src/Dollchan_Extension_Tools.es6.user.js)
+
 * Иконки управления файлами в форме ответа перерисованы в SVG.
 * Новый вариант опции &mdash; `"Форма"` > `"[Unixtime-random] имена файлов"`. Задаёт в качестве имени файла штамп времени, выбранный случайно до 5 лет в прошлое, словно вы скачали с борд картинку давно. В отличие, `"[Unixtime] имена файлов"` задаёт Unix-штамп текущего времени.
 * Новая фича &mdash; Кнопка редактирования имени файла в форме ответа. По нажатию открывается текстовое поле для редактирования имени файла. Переименованные файлы имеют приоритет над опцией `"Форма"` > `"[Удалять]/[Unixtime] имена файлов"`, их эта опция не трогает. [Пример кнопки](https://user-images.githubusercontent.com/1059874/50059508-7caad680-0190-11e9-8161-cf65d9914690.jpg)
 * Исправлен постинг с отключенной опцией `'Кнопка Sage вместо поля "Email"'`.
-* Меню скрытия теперь отображается и для превью постов.
+* Меню кнопок скрытия теперь отображается и для превью постов.
 * `2ch.hk` &mdash; Исправлен постинг с пасскодом.
 
 [2018.12.13](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bfbeb04e2aeda4463873a40fd4237cb17e57364f/Dollchan_Extension_Tools.user.js) |
