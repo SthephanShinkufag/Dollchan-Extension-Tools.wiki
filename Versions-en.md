@@ -4,6 +4,8 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Added an option "Filters" > "Load threads from next pages instead of hidden". If there are hidden threads on the first page, then from the following pages (up to the fourth) are loaded the same amount.
+
 [2018.12.19](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/src/Dollchan_Extension_Tools.es6.user.js)
 
