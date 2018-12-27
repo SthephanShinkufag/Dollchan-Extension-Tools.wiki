@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* `4chan` &mdash; Fix for recaptcha in chrome extension.
 * `2ch.hk` &mdash; Dollchan now adds its own report buttons to posts. Native expansion of images/videos is disabled.
 * Added an option `"Filters"` > `"Load threads from next pages instead of hidden"`. If there are hidden threads on the first page, then the the same amount is loaded from the following pages (up to the fourth).
 
