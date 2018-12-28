@@ -24,6 +24,13 @@ http://dscript.me/de/res/1.html.
 
 <hr>
 
-**Вы можете поддержать проект пожертвованием:**<br>
-**WebMoney**: WMZ – `Z100197626370` WMR – `R266614957054` WMU – `U142375546253`<br>
-**Bitcoin**: P2PKH – `15xEo7BVQ3zjztJqKSRVhTq3tt3rNSHFpC` P2SH – `3AhNPPpvtxQoFCLXk5e9Hzh6Ex9h7EoNzq`
+**Вы можете поддержать проект пожертвованием:**
+
+**WebMoney**:
+- WMZ – `Z100197626370`
+- WMR – `R266614957054`
+- WMU – `U142375546253`
+
+**Bitcoin**:
+- P2PKH – `15xEo7BVQ3zjztJqKSRVhTq3tt3rNSHFpC`
+- P2SH – `3AhNPPpvtxQoFCLXk5e9Hzh6Ex9h7EoNzq`
