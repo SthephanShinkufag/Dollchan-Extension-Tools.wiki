@@ -450,6 +450,15 @@
 	<td></td>
 </tr>
 <tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="http://12ch.ru/board/d/" target="_blank">12ch.ru</a></td>
+	<td>911</td>
+	<td></td>
+	<td>Kusaba 1.0.4</td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
 	<td><a href="https://0chan.xyz/" target="_blank">0chan.xyz</a></td>
 	<td>775</td>
