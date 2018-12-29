@@ -455,7 +455,7 @@
 	<td>911</td>
 	<td></td>
 	<td>Kusaba 1.0.4</td>
-	<td></td>
+	<td>+</td>
 	<td></td>
 </tr>
 <tr>
