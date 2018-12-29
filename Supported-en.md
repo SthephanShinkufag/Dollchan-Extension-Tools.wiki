@@ -204,7 +204,7 @@ The script works on [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba]
 	<td><a href="https://lolifox.org/b/" target="_blank">lolifox.org</a></td>
 	<td>352888</td>
 	<td></td>
-	<td><a href="https://github.com/vichan-devel/vichan">Vichan</a> + Dollchan</td>
+	<td><a href="https://github.com/vichan-devel/vichan">Vichan</a></td>
 	<td></td>
 	<td>+</td>
 </tr>
