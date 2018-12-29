@@ -522,6 +522,15 @@
 	<td></td>
 </tr>
 <tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="http://arhivach.tk/" target="_blank">arhivach.tk</a></td>
+	<td>-</td>
+	<td></td>
+	<td>Custom</td>
+	<td></td>
+	<td>+</td>
+</tr>
+<tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
 	<td><a href="https://22ch.ru/" target="_blank">22ch.ru</a></td>
 	<td>-</td>
@@ -658,6 +667,22 @@
 	<td>1768</td>
 	<td></td>
 	<td><a href="https://github.com/ernstchan/phutaba">Phutaba</a></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="https://archived.moe/b/" target="_blank">archived.moe</a></td>
+	<td>-</td>
+	<td></td>
+	<td><a href="https://github.com/FoolCode/FoolFuuka">FoolFuuka</a></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="https://warosu.org/" target="_blank">warosu.org</a></td>
+	<td>-</td>
+	<td>Не раскрываются картинки в постах.</td>
+	<td><a href="https://github.com/eksopl/fuuka">Fuuka</a></td>
 	<td></td>
 </tr>
 </tbody>
