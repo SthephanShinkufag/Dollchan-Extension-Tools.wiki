@@ -4,11 +4,16 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2018.12.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e138b67f89e2538e563a82915edeb7bc81cdb8e9/src/Dollchan_Extension_Tools.es6.user.js)
+
+* Added an option `"Filters"` > `"Load threads from next pages instead of hidden"`. If there are hidden threads on the first page, then the the same amount is loaded from the following pages (up to the fourth).
 * Fix for loading in saved threads.
 * `4chan` &mdash; Fix for recaptcha in chrome extension.
-* `2ch.hk` &mdash; Dollchan now adds its own report buttons to posts. Native expansion of images/videos is disabled.
+* `2ch.hk` &mdash; Dollchan now adds its own report buttons to posts. Native expansion of images/videos is disabled. Fix for sauce buttons.
+* `2chan.net` &mdash; fix for reply form.
 * `lolifox.org` &mdash; fix for posting with enabled option `"Form"` > `"[Clear] file names"`.
-* Added an option `"Filters"` > `"Load threads from next pages instead of hidden"`. If there are hidden threads on the first page, then the the same amount is loaded from the following pages (up to the fourth).
+* `Vichan` boards &mdash; deleted `[Watch thread]` button
 
 [2018.12.19](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/src/Dollchan_Extension_Tools.es6.user.js)
