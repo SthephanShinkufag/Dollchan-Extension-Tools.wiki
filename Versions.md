@@ -4,10 +4,15 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2018.12.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e138b67f89e2538e563a82915edeb7bc81cdb8e9/src/Dollchan_Extension_Tools.es6.user.js)
+
 * Исправлена загрузка в сохранённых тредах.
 * `4chan` &mdash; Исправлена рекапча в хроморасширении.
-* `2ch.hk` &mdash; Теперь Dollchan добавляет свои кнопки репорта к постам. Можно жаловаться. Отключено родное раскрытие картинок/видео.
+* `2ch.hk` &mdash; Теперь Dollchan добавляет свои кнопки репорта к постам. Можно жаловаться. Отключено родное раскрытие картинок/видео, исправлены кнопки поисика картинок.
+* `2chan.net` &mdash; исправлена форма ответа.
 * `lolifox.org` &mdash; исправлен постинг картинок с опцией `"Форма"` > `"[Удалять] имена файлов"`.
+* Vichan-доски &mdash; убрана кнока [Watch thread]
 * Добавлена опция `"Фильтры"` > `"Скрытые треды - загружать со следующих страниц"`. На первой странице вместо скрытых тредов автоматически подгружается аналогичное количество тредов со следующих страниц (вплоть до четвёртой). Опция по-умолчанию отключена.
 
 [2018.12.19](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/Dollchan_Extension_Tools.user.js) |
