@@ -104,6 +104,22 @@ The script works on [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba]
 	<td><a href="https://github.com/ernstchan/phutaba">Phutaba</a></td>
 	<td></td>
 </tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="https://archived.moe/b/" target="_blank">archived.moe</a></td>
+	<td>-</td>
+	<td></td>
+	<td><a href="https://github.com/FoolCode/FoolFuuka">FoolFuuka</a></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="https://warosu.org/" target="_blank">warosu.org</a></td>
+	<td>-</td>
+	<td>Images in posts are not expanded.</td>
+	<td><a href="https://github.com/eksopl/fuuka">Fuuka</a></td>
+	<td></td>
+</tr>
 </tbody>
 </table>
 
@@ -623,6 +639,15 @@ The script works on [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba]
 	<td>Wakaba 3.0.9</td>
 	<td>+</td>
 	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="http://arhivach.tk/" target="_blank">arhivach.tk</a></td>
+	<td>-</td>
+	<td></td>
+	<td>Custom</td>
+	<td></td>
+	<td>+</td>
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
