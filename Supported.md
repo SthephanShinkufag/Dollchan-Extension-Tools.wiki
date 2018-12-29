@@ -4,7 +4,7 @@
 
 Скрипт работает на имиджбордах с движками [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba](http://kusabax.cultnet.net/), [Tinyboard](https://github.com/savetheinternet/Tinyboard), [Vichan](https://github.com/vichan-devel/vichan), [TinyIB](https://gitlab.com/tslocum/tinyib), [LynxChan](https://gitgud.io/LynxChan/LynxChan), [FoolFuuka](https://github.com/FoolCode/FoolFuuka) и прочими движками, генерирующими схожий html код, распознаваемый парсером скрипта, без критических изменений и модификаций со стороны администрации. В остальных случаях скрипт будет самостоятельно блокироваться, либо будет работать некорректно.
 
-### Список русскоязычных имиджбордов (на 2018.29.12)
+### Список русскоязычных имиджбордов (на 2018.12.29)
 
 <table>
 <tbody>
@@ -560,7 +560,7 @@
 </tbody>
 </table>
 
-### Список специально поддерживаемых зарубежных имиджбордов (на 2018.29.12)
+### Список специально поддерживаемых зарубежных имиджбордов (на 2018.12.29)
 
 <table>
 <tbody>
