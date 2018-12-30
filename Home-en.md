@@ -1,6 +1,6 @@
 [[Read in Russian](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/)]
 
-**Dollchan Extension Tools** (also called "dollchan" or "dollscript") is the userscript and extension that combines many various features, making you hang out on [imageboards](http://en.wikipedia.org/wiki/imageboard) in an easier and more convenient way.
+**Dollchan Extension** is the userscript and extension that combines various options & features, making you hang out on [imageboards](https://en.wikipedia.org/wiki/Imageboard) in an easier and more convenient way.
 
 Dollchan has both cross-browser and cross-board working scope. A list of supported sites includes all imageboards based on [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba](http://kusabax.cultnet.net/), [Tinyboard](https://github.com/savetheinternet/Tinyboard), [Vichan](https://github.com/vichan-devel/vichan), [TinyIB](https://github.com/tslocum/TinyIB), [LynxChan](https://gitgud.io/LynxChan/LynxChan), [FoolFuuka](https://github.com/FoolCode/FoolFuuka), their derivatives, or any other board engine that generates a html source parsable by the Dollchan, implying no critical changes were made by board maintainers. Otherwise, Dollchan will either block itself or will not work correctly.
 
