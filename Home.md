@@ -1,6 +1,6 @@
 [[Read in English](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/home-en)]
 
-**Dollchan Extension Tools** (называемый также "куклоскрипт" или "Dollchan") &mdash; это пользовательский скрипт и расширение, совмещающие в себе множество функций, облегчающих и делающих более удобным посещение [имиджбордов](http://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%B8%D0%B4%D0%B6%D0%B1%D0%BE%D1%80%D0%B4).
+**Dollchan Extension** &mdash; это пользовательский скрипт и расширение, совмещающие в себе различные опции и функции, облегчающие и делающие более удобным посещение [имиджбордов](https://ru.wikipedia.org/wiki/%D0%98%D0%BC%D0%B8%D0%B4%D0%B6%D0%B1%D0%BE%D1%80%D0%B4).
 
 Dollchan работает на имиджбордах, основанных на популярных движках &mdash; [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba](http://kusabax.cultnet.net/), [Tinyboard](https://github.com/savetheinternet/Tinyboard), [Vichan](https://github.com/vichan-devel/vichan), [TinyIB](https://github.com/tslocum/TinyIB), [LynxChan](https://gitgud.io/LynxChan/LynxChan), [FoolFuuka](https://github.com/FoolCode/FoolFuuka), а также их производных, и прочих движках, генерирующих схожий html код без критических изменений и модификаций со стороны администрации. В остальных случаях Dollchan будет самостоятельно блокироваться, либо будет работать некорректно.
 
