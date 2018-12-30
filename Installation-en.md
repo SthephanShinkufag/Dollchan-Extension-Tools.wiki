@@ -13,7 +13,11 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 <h3 id="Firefox">Mozilla Firefox</h3>
 
-**Method 1 &mdash; version 23 and higher**:
+**Method 1 &mdash; version 56 and higher**:
+
+1. Just install the [Firefox add-on](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/).
+
+**Method 2 &mdash; version 23 and higher**:
 
 1. Install the Greasemonkey add-on for:
 
@@ -22,7 +26,7 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
-**Method 2 &mdash; version 48 and higher**:
+**Method 3 &mdash; version 48 and higher**:
 
 1. Install the [Violentmonkey](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/) add-on.
 
@@ -42,7 +46,7 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 **Method 1**:
 
-1. Just install the script as an [extension](https://chrome.google.com/webstore/detail/dollchan-extension-tools/ipnoalfffblkaodfmipjjgkfbgcfadad).
+1. Just install the [Web Extension](https://chrome.google.com/webstore/detail/dollchan-extension-tools/ipnoalfffblkaodfmipjjgkfbgcfadad) from Chrome Web Store.
 
 **Method 2**:
 
