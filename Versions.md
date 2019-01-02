@@ -4,11 +4,11 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* Уменьшено выполнение кода на всех страницах, не являющихся имиджбрдами.
+* Уменьшено выполнение кода на всех страницах, не являющихся имиджбjрдами.
 * Доступен [аддон для Firefox](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/)
 * Теперь скрипт из Chrome-расширения и Firefox-аддона загружается также быстро, как в Violentmonkey и Greasemonkey. То есть, на этапе `document.readyState === 'loading'`.
 * Расширение/аддон полностью переработано. Добавлены выпадающее попап-меню и страница с настройками. Теперь в настройках расширения/аддона можно выставлять `includes/excludes`, которые ограничивают область запуска скрипта. [Пример](https://user-images.githubusercontent.com/1059874/50597368-e37a0080-0eaf-11e9-9ee8-b9ab32f7f797.png)
-* Так как все скриптменеджеры, а теперь и Dollchan-аддон могут настраивать `includes/excludes`, то опция "Общее" > "Не запускать Dollchan на:" больше не нужна. Убрана.
+* Так как все скриптменеджеры, а теперь и Dollchan-аддон могут настраивать `includes/excludes`, то опция `"Общее"` > `"Не запускать Dollchan на:"` больше не нужна. Убрана.
 
 [2018.12.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e138b67f89e2538e563a82915edeb7bc81cdb8e9/src/Dollchan_Extension_Tools.es6.user.js)
