@@ -4,6 +4,10 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* [Firefox add-on](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/) is available.
+* Chrome extension and Firefox add-on now loads in pages as quickly as in Violentmonkey and Greasemonkey. That is, at the `document.readyState === 'loading'` stage.
+* Extension/addon is completely reworked. Added pop-up menu and settings page. In the extension/add-on settings you can set `includes/excludes` which limit the script launch scope. [Example](https://user-images.githubusercontent.com/1059874/50597368-e37a0080-0eaf-11e9-9ee8-b9ab32f7f797.png).
+
 [2018.12.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e138b67f89e2538e563a82915edeb7bc81cdb8e9/src/Dollchan_Extension_Tools.es6.user.js)
 
