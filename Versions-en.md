@@ -9,6 +9,8 @@
 * Chrome extension and Firefox add-on now loads in pages as quickly as in Violentmonkey and Greasemonkey. That is, at the `document.readyState === 'loading'` stage.
 * Extension/addon is completely reworked. Added pop-up menu and settings page. In the extension/add-on settings you can set `includes/excludes` which limit the script launch scope. [Example](https://user-images.githubusercontent.com/1059874/50597368-e37a0080-0eaf-11e9-9ee8-b9ab32f7f797.png).
 * Since all userscript managers and Dollchan add-on now can customize `includes/excludes`, the option `"Common"` > `"Prevent Dollchan launch on:"` is no longer needed. Option is removed.
+* Fix for images expanding in threads that loaded with option `"Filters"` > `"Load threads from next pages instead of hidden"`.
+
 
 [2018.12.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e138b67f89e2538e563a82915edeb7bc81cdb8e9/src/Dollchan_Extension_Tools.es6.user.js)
