@@ -4,6 +4,15 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2019.1.5](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/src/Dollchan_Extension_Tools.es6.user.js)
+
+* `WebExtension` &mdash; removed `"history" permission` (permission to change browsers history).
+* Fixed support for YouTube timecodes.
+* `2ch.hk` &mdash; removed duplicate YouTube icons.
+* `desuchan.net` &mdash; working support.
+
+
 [2019.1.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/fe681892596d439e9abac231b91367ca2c53da4b/src/Dollchan_Extension_Tools.es6.user.js)
 
