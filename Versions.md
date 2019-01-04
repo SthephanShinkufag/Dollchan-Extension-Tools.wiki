@@ -7,7 +7,7 @@
 [2019.1.5](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/src/Dollchan_Extension_Tools.es6.user.js)
 
-* `WebExtension` &mdash; убрано `"history" permission` (разрешение на изменение истории браузера).
+* `WebExtension` &mdash; убрано `"history" permission` (разрешение на чтение и изменение истории браузера).
 * Исправлена поддержка таймкодов в ютуб-ссылках.
 * `2ch.hk` &mdash; убраны дублирующиеся значки ютуба.
 * `desuchan.net` &mdash; поддержка работы.
