@@ -74,6 +74,14 @@ The script works on [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba]
 </tr>
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="https://desuchan.net/a/" target="_blank">desuchan.net</a></td>
+	<td>21329</td>
+	<td></td>
+	<td><a href="https://github.com/weedy/wakarimasen">Wakarimasen</a></td>
+	<td></td>
+</tr>
+<tr>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
 	<td><a href="http://endchan.xyz/b/" target="_blank">endchan.xyz</a></td>
 	<td>19428</td>
 	<td></td>
