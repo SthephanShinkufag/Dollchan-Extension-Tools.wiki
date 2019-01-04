@@ -7,7 +7,7 @@
 [2019.1.5](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/src/Dollchan_Extension_Tools.es6.user.js)
 
-* `WebExtension` &mdash; removed `"history" permission` (permission to change browsers history).
+* `WebExtension` &mdash; removed `"history" permission` (permission to read and change browsers history).
 * Fixed support for YouTube timecodes.
 * `2ch.hk` &mdash; removed duplicate YouTube icons.
 * `desuchan.net` &mdash; working support.
