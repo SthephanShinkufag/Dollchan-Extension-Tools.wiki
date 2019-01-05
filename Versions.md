@@ -5,7 +5,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 [2019.1.5](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/Dollchan_Extension_Tools.user.js) |
-[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/src/Dollchan_Extension_Tools.es6.user.js)
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-19.1.5.0)
 
 * `WebExtension` &mdash; убрано `"history" permission` (разрешение на чтение и изменение истории браузера).
 * Исправлена поддержка таймкодов в ютуб-ссылках.
@@ -13,7 +13,7 @@
 * `desuchan.net` &mdash; поддержка работы.
 
 [2019.1.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/Dollchan_Extension_Tools.user.js) |
-[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/fe681892596d439e9abac231b91367ca2c53da4b/src/Dollchan_Extension_Tools.es6.user.js)
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/fe681892596d439e9abac231b91367ca2c53da4b/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-19.1.3.0)
 
 * Уменьшено выполнение кода на всех страницах, не являющихся имиджбордами.
 * Доступен [аддон для Firefox](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/)
@@ -23,7 +23,7 @@
 * Исправлено раскрытие картинок в тредах, загруженных с опцией `"Фильтры"` > `"Скрытые треды - загружать со следующих страниц"`.
 
 [2018.12.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/Dollchan_Extension_Tools.user.js) |
-[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e138b67f89e2538e563a82915edeb7bc81cdb8e9/src/Dollchan_Extension_Tools.es6.user.js)
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e138b67f89e2538e563a82915edeb7bc81cdb8e9/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-18.12.29.2)
 
 * Добавлена опция `"Фильтры"` > `"Скрытые треды - загружать со следующих страниц"`. На первой странице вместо скрытых тредов автоматически подгружается аналогичное количество тредов со следующих страниц (вплоть до четвёртой). Опция по-умолчанию отключена.
 * Исправлена загрузка в сохранённых тредах.
