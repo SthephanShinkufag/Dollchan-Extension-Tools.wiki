@@ -85,7 +85,7 @@
 	<td><a href="https://lolifox.org/b/" target="_blank">lolifox.org</a></td>
 	<td>352888</td>
 	<td></td>
-	<td><a href="https://github.com/vichan-devel/vichan">Vichan</a></td>
+	<td>Mod. <a href="https://github.com/vichan-devel/vichan">Vichan</a></td>
 	<td></td>
 	<td>+</td>
 </tr>
@@ -148,7 +148,7 @@
 	<td><a href="https://neochan.ru/kpop/" target="_blank">neochan.ru</a></td>
 	<td>111801</td>
 	<td>Несовместимый движок.</td>
-	<td><a href="https://github.com/neochaner/neochan">Neochan</a> (OpenIB/Infinity/Vichan)</td>
+	<td><a href="https://github.com/neochaner/neochan">Neochan</a> (mod. <a href="https://github.com/OpenIB/OpenIB">OpenIB</a>)</td>
 	<td></td>
 	<td></td>
 </tr>
@@ -174,7 +174,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="https://kropyva.ch/b/" target="_blank">kropyva.ch</a></td>
 	<td>85875</td>
-	<td>Выключите встроенный Dollchan.</td>
+	<td>"HTTP [403] Forbidden" при попытке отправить пост (Greasemonkey, FF-ext). Выключите встроенный Dollchan.</td>
 	<td><a href="https://gitlab.com/Kropyva/engine">Kropyva</a> (mod. <a href="https://github.com/vichan-devel/vichan">Vichan</a>) + Dollchan</td>
 	<td></td>
 	<td>+</td>
@@ -219,7 +219,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="http://rfch.rocks/rf/" target="_blank">rfch.rocks</a></td>
 	<td>66220</td>
-	<td>Скрыта форма ответа при постинге с доски. Не работает удаление постов.</td>
+	<td>"Invalid or no HTTP referer" при попытке отправить пост (Greasemonkey, FF-ext). Скрыта форма ответа при постинге с доски. Не работает удаление постов.</td>
 	<td><a href="https://github.com/vichan-devel/vichan">Vichan</a></td>
 	<td></td>
 	<td></td>
@@ -263,7 +263,7 @@
 <tr>
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
 	<td><a href="https://nullnyan.net/b" target="_blank">nullnyan.net</a></td>
-	<td>fell down</td>
+	<td>25025</td>
 	<td>Несовместимый движок.</td>
 	<td><a href="https://git.nigma.city/nigmata/katana">Katana X v1.2</a></td>
 	<td></td>
@@ -378,10 +378,10 @@
 	<td></td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="https://depreschan.ovh/b/" target="_blank">depreschan.ovh</a></td>
 	<td>6178</td>
-	<td>Не обрабатываются webm.</td>
+	<td>"Invalid or no HTTP referer" при попытке отправить пост (Greasemonkey, FF-ext). Не обрабатываются webm.</td>
 	<td><a href="https://github.com/vichan-devel/vichan">Vichan</a></td>
 	<td></td>
 	<td></td>
@@ -426,7 +426,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="https://lainchan.org/layer/index.html" target="_blank">lainchan.org</a></td>
 	<td>1151</td>
-	<td>Некорректно скрываются посты.</td>
+	<td>Некорректно скрываются посты. "HTTP [500] Internal Server Error" при попытке удалить пост.</td>
 	<td><a href="https://github.com/vichan-devel/vichan">Vichan</a></td>
 	<td></td>
 	<td>+</td>
@@ -468,10 +468,10 @@
 	<td></td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="https://arisuchan.jp/ru/" target="_blank">arisuchan.jp</a></td>
 	<td>612</td>
-	<td></td>
+	<td>"Your request looks automated" при попытке отправить пост.</td>
 	<td><a href="https://github.com/vichan-devel/vichan">Vichan</a></td>
 	<td></td>
 	<td></td>
@@ -607,18 +607,18 @@
 	<td></td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="http://55chan.org/b" target="_blank">55chan.org</a></td>
 	<td>25997760</td>
-	<td></td>
+	<td>"Uma referência HTTP inválida ou inexistente" при попытке отправить пост (Greasemonkey, FF-ext).</td>
 	<td><a href="https://github.com/vichan-devel/vichan">Vichan</a></td>
 	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="http://8ch.net/b/" target="_blank">8ch.net</a></td>
 	<td>8555339</td>
-	<td></td>
+	<td>"Invalid or no HTTP referer" при попытке отправить пост (Greasemonkey, FF-ext).</td>
 	<td><a href="https://github.com/OpenIB/OpenIB">OpenIB</a> (mod. <a href="https://github.com/vichan-devel/vichan">Vichan</a>)</td>
 	<td>+</td>
 </tr>
@@ -666,7 +666,7 @@
 	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/warn.gif"></td>
 	<td><a href="http://brchan.org/b/" target="_blank">brchan.org</a></td>
 	<td>16960</td>
-	<td>You look like a bot после второй отправки поста с главной. Некорректно определяется оригинальное имя картинки.</td>
+	<td>"Invalid or no HTTP referer" при попытке отправить пост (Greasemonkey, FF-ext). You look like a bot после второй отправки поста с главной. Некорректно определяется оригинальное имя картинки.</td>
 	<td><a href="https://github.com/vichan-devel/vichan">Vichan</a></td>
 	<td></td>
 </tr>
