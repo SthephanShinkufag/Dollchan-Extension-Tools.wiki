@@ -265,7 +265,7 @@
 	<td><a href="https://nullnyan.net/b" target="_blank">nullnyan.net</a></td>
 	<td>25025</td>
 	<td>Несовместимый движок.</td>
-	<td><a href="https://git.nigma.city/nigmata/katana">Katana X v1.2</a></td>
+	<td><a href="https://git.nigma.city/nigmata/katana">Katana X v5.5</a></td>
 	<td></td>
 	<td></td>
 </tr>
