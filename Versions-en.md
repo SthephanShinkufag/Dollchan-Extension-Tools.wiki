@@ -5,7 +5,7 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 [2019.1.5](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/Dollchan_Extension_Tools.user.js) |
-[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/src/Dollchan_Extension_Tools.es6.user.js) | [FF add-on](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-19.1.5.0)
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-19.1.5.0)
 
 * `WebExtension` &mdash; removed `"history" permission` (permission to read and change browsers history).
 * Fixed support for timecodes in YouTube links.
@@ -13,7 +13,7 @@
 * `desuchan.net` &mdash; working support.
 
 [2019.1.3](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/Dollchan_Extension_Tools.user.js) |
-[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/fe681892596d439e9abac231b91367ca2c53da4b/src/Dollchan_Extension_Tools.es6.user.js) | [FF-addon](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-19.1.3.0)
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/fe681892596d439e9abac231b91367ca2c53da4b/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-19.1.3.0)
 
 * Reduced code execution on all non-imageboard pages.
 * [Firefox add-on](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/) is available.
@@ -23,7 +23,7 @@
 * Fix for images expanding in threads that loaded with option `"Filters"` > `"Load threads from next pages instead of hidden"`.
 
 [2018.12.29](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/4d3dadb7a93a23cf3ddac4d7e2487cd7e012843e/Dollchan_Extension_Tools.user.js) |
-[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e138b67f89e2538e563a82915edeb7bc81cdb8e9/src/Dollchan_Extension_Tools.es6.user.js) | [FF-addon](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-18.12.29.2)
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e138b67f89e2538e563a82915edeb7bc81cdb8e9/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-18.12.29.2)
 
 * Added an option `"Filters"` > `"Load threads from next pages instead of hidden"`. If there are hidden threads on the first page, then the the same amount is loaded from the following pages (up to the fourth).
 * Fix for loading in saved threads.
