@@ -4,6 +4,9 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* `Vichan` boards &mdash; Fix for "Invalid or no HTTP referer" bug in Greasemonkey and Firefox Extension. Fixed CSP conflicts in Violentmonkey.
+* `2ch.hk` &mdash; The native "arrow up" button is hidden, the ellipsis before posts previews is removed.
+
 [2019.1.5](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-19.1.5.0)
 
