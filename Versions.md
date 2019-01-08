@@ -4,6 +4,8 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Скрытые посты больше сами не раскрываются при развороте треда.
+* После отправки поста в тред, экран больше не скроллится куда-то рандомно вниз.
 * `Vichan` доски &mdash; Исправлен баг "Invalid or no HTTP referer" в Greasemonkey и расширении Firefox. Исправлены конфликты CSP в Violentmonkey.
 * `2ch.hk` &mdash; Скрыта родная стрелка навигации вверх, убрано троеточие перед превью постов.
 
