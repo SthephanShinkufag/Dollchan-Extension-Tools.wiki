@@ -4,6 +4,8 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Hidden posts are no longer unhide when expanding the thread.
+* The screen will no longer scroll somewhere randomly after replying to the thread.
 * `Vichan` boards &mdash; Fix for "Invalid or no HTTP referer" bug in Greasemonkey and Firefox Extension. Fixed CSP conflicts in Violentmonkey.
 * `2ch.hk` &mdash; The native "arrow up" button is hidden, the ellipsis before posts previews is removed.
 
