@@ -7,7 +7,8 @@
 * Скрытые посты больше сами не раскрываются при развороте треда.
 * После отправки поста в тред, экран больше не скроллится куда-то рандомно вниз.
 * `Vichan` доски &mdash; Исправлен баг "Invalid or no HTTP referer" в Greasemonkey и расширении Firefox. Исправлены конфликты CSP в Violentmonkey.
-* `2ch.hk` &mdash; Скрыта родная стрелка навигации вверх, убрано троеточие перед превью постов.
+* `2ch.hk` &mdash; Скрыта родная стрелка навигации вверх, убрано троеточие перед превью постов, добавлены подписи к кнопкам жалобы.
+* Добавлены домены `arhivach.gq`, `arhivach.ng`.
 
 [2019.1.5](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-19.1.5.0)
