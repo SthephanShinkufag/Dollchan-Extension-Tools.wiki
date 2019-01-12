@@ -5,7 +5,7 @@
 Dollchan работает на имиджбордах, основанных на популярных движках &mdash; [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba](http://kusabax.cultnet.net/), [Tinyboard](https://github.com/savetheinternet/Tinyboard), [Vichan](https://github.com/vichan-devel/vichan), [TinyIB](https://github.com/tslocum/TinyIB), [LynxChan](https://gitgud.io/LynxChan/LynxChan), [FoolFuuka](https://github.com/FoolCode/FoolFuuka), а также их производных, и прочих движках, генерирующих схожий html код без критических изменений и модификаций со стороны администрации. В остальных случаях Dollchan будет самостоятельно блокироваться, либо будет работать некорректно.
 
 * [Версии и изменения](wiki/versions)
-* [Поддерживаемые имиджборды](wiki/supported)
+* [Поддерживаемые имиджборды](https://dscript.me/chanlist/)
 * [Руководство по установке](wiki/installation)
 * [Руководство по спеллам (новый формат)](wiki/spells-ru)
 * [Руководство по спеллам (старый формат)](wiki/spells)
