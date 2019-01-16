@@ -8,7 +8,7 @@
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/883c680fcb1381aca4c44b0667c29f14316d148c/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-19.1.16.0)
 
 * An options `"Posts"` > `"Show "Hide" buttons"` and `"Posts"` > `"Show "Quick reply" buttons"` are extended to selection `[Disable][With menu][No menu]`. Removed option `"Filters"` > `"Extra options for "Hide" buttons"`.
-* The answer button now has a new added menu: [Reply to thread], [Report post] (for `2ch.hk` now only), [Mark post as mine]. [Example](https://user-images.githubusercontent.com/1059874/51138171-0d84d880-1849-11e9-89a8-8353330f889b.jpg). Now you can mark and track "my posts" even on those imageboards where "my posts" were not tracked before.
+* The answer button now has a new added menu: `[Reply to thread]`, `[Report post]` (for `2ch.hk` now only), `[Mark post as mine]`. [Example](https://user-images.githubusercontent.com/1059874/51138171-0d84d880-1849-11e9-89a8-8353330f889b.jpg). Now you can mark and track "my posts" even on those imageboards where "my posts" were not tracked before.
 * Hidden posts are no longer unhide when expanding the thread.
 * The screen will no longer scroll somewhere randomly after replying to the thread.
 * `Vichan` boards &mdash; Fix for "Invalid or no HTTP referer" bug in Greasemonkey and Firefox Extension. Fixed CSP conflicts in Violentmonkey.
