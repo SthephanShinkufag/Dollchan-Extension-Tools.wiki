@@ -4,6 +4,9 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2019.1.16](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/883c680fcb1381aca4c44b0667c29f14316d148c/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/883c680fcb1381aca4c44b0667c29f14316d148c/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-19.1.16.0)
+
 * An options `"Posts"` > `"Show "Hide" buttons"` and `"Posts"` > `"Show "Quick reply" buttons"` are extended to selection `[Disable][With menu][No menu]`. Removed option `"Filters"` > `"Extra options for "Hide" buttons"`.
 * The answer button now has a new added menu: [Reply to thread], [Report post] (for `2ch.hk` now only), [Mark post as mine]. [Example](https://user-images.githubusercontent.com/1059874/51138171-0d84d880-1849-11e9-89a8-8353330f889b.jpg). Now you can mark and track "my posts" even on those imageboards where "my posts" were not tracked before.
 * Hidden posts are no longer unhide when expanding the thread.
@@ -14,7 +17,7 @@
 * Added `arhivach.gq` and `arhivach.ng` domains.
 
 [2019.1.5](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/Dollchan_Extension_Tools.user.js) |
-[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-19.1.5.0)
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/1902d555febecec96bcd6b52852206f1dc4a804c/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-19.1.5.0)
 
 * `WebExtension` &mdash; removed `"history" permission` (permission to read and change browsers history).
 * Fixed support for timecodes in YouTube links.
