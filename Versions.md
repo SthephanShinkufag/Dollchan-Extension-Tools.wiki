@@ -4,6 +4,9 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2019.1.16](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/883c680fcb1381aca4c44b0667c29f14316d148c/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/883c680fcb1381aca4c44b0667c29f14316d148c/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-19.1.16.0)
+
 * Опции `"Посты"` > `Кнопки "Скрыть"` и `"Посты"` > `Кнопки "Быстрый ответ"` расширены до выбора `[Откл.][С меню][Без меню]`. Убрана опция `"Фильтры"` > `Дополнительное меню для кнопок "Скрыть"`.
 * У кнопки ответа появляется меню: [Ответить на пост], [Жалоба на пост] (пока только для `2ch.hk`), [Пометить пост как мой]. [Пример](https://user-images.githubusercontent.com/1059874/51138171-0d84d880-1849-11e9-89a8-8353330f889b.jpg). Теперь можно помечать и отслеживать "мои посты" даже на тех имиджбордах, где "мои посты" раньше не отслеживались.
 * Скрытые посты больше сами не раскрываются при развороте треда.
