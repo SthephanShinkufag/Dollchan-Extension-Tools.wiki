@@ -4,11 +4,12 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-
+* An options `"Posts"` > `"Show "Hide" buttons"` and `"Posts"` > `"Show "Quick reply" buttons"` are extended to selection `[Disable][With menu][No menu]`. Removed option `"Filters"` > `"Extra options for "Hide" buttons"`.
 * The answer button now has a new added menu: [Reply to thread], [Report post] (for `2ch.hk` now only), [Mark post as mine]. [Example](https://user-images.githubusercontent.com/1059874/51138171-0d84d880-1849-11e9-89a8-8353330f889b.jpg). Now you can mark and track "my posts" even on those imageboards where "my posts" were not tracked before.
 * Hidden posts are no longer unhide when expanding the thread.
 * The screen will no longer scroll somewhere randomly after replying to the thread.
 * `Vichan` boards &mdash; Fix for "Invalid or no HTTP referer" bug in Greasemonkey and Firefox Extension. Fixed CSP conflicts in Violentmonkey.
+* `4chan.org` &mdash; Fixed previews for >>links to archive threads.
 * `2ch.hk` &mdash; The report button is removed, the native "arrow up" button is hidden, the ellipsis before posts previews is removed.
 * Added `arhivach.gq` and `arhivach.ng` domains.
 
