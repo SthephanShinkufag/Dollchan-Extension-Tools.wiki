@@ -21,8 +21,8 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 1. Install the Greasemonkey add-on for:
 
-* [Firefox 57 and newer](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/)<br>
-* [Firefox 56 and older](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/versions/)
+* [Firefox 57 and newer](https://addons.mozilla.org/firefox/addon/greasemonkey/)<br>
+* [Firefox 56 and older](https://legacycollector.org/firefox-addons/748/index.html)
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
@@ -147,7 +147,7 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 **Requirements**: version 7 and higher.
 
-1. Install the [Greasemonkey](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/) add-on.
+1. Install the [Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/) add-on.
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
