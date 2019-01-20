@@ -15,7 +15,7 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 **Method 1 &mdash; version 56 and higher**:
 
-1. Just install the [Firefox add-on](https://addons.mozilla.org/en-us/firefox/addon/dollchan-extension/).
+1. Just install the [Firefox add-on](https://addons.mozilla.org/firefox/addon/dollchan-extension/).
 
 **Method 2 &mdash; version 23 and higher**:
 
@@ -28,7 +28,7 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 **Method 3 &mdash; version 48 and higher**:
 
-1. Install the [Violentmonkey](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/) add-on.
+1. Install the [Violentmonkey](https://addons.mozilla.org/firefox/addon/violentmonkey/) add-on.
 
 2. Click on the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) link.
 
@@ -36,7 +36,7 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 **Method 3 &mdash; version 46 and higher**:
 
-1. Install the [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) add-on.
+1. Install the [Tampermonkey](https://addons.mozilla.org/firefox/addon/tampermonkey/) add-on.
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 <hr>
