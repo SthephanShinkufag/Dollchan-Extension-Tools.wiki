@@ -540,8 +540,8 @@
 	<td>+</td>
 </tr>
 <tr>
-	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/no.gif"></td>
-	<td><a href="https://22ch.ru/" target="_blank">22ch.ru</a></td>
+	<td><img src="https://raw.githubusercontent.com/SthephanShinkufag/Dollchan-Extension-Tools/master/icons/ok.gif"></td>
+	<td><a href="https://www.22ch.ru/" target="_blank">www.22ch.ru</a></td>
 	<td>-</td>
 	<td>Несовместимый движок.</td>
 	<td>Custom</td>
