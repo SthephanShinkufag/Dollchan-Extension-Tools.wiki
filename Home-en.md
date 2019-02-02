@@ -14,7 +14,7 @@ Dollchan has both cross-browser and cross-board working scope. A list of support
 
 The preferred place for bug reports and general suggestions is [Issues](https://github.com/sthephanshinkufag/dollchan-extension-tools/issues/new).
 
-Also questions about Dollchan can be left in the discussion thread: https://dscript.me/de/res/744.html.
+Also questions about Dollchan can be left in the discussion thread: https://dscript.me/de/res/1.html.
 
 Or you can contact me by email: [sthephan.shi@gmail.com](mailto:sthephan.shi@gmail.com).
 
