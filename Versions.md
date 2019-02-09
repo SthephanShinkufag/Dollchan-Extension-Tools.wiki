@@ -4,6 +4,7 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Violentmonkey &mdash; исправлена работа во фреймах.
 * Исправлена индикация прогресса загрузки файлов при отправке постов.
 * Исправлены аякс-запросы в Firefox 57-62.
 * `2ch.hk` &mdash; Исправлена поддержка старого движка, исправлена работа по адресу `5.61.239.35`, скрыты родные кнопки поиска картинок.
