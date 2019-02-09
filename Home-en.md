@@ -24,6 +24,9 @@ This application is provided with an open source code. You take full responsibil
 
 **You can support the project by donating:**
 
+**Yandex.Money**:
+- `410012122418236`
+
 **WebMoney**:
 - WMZ – `Z100197626370`
 - WMR – `R266614957054`
