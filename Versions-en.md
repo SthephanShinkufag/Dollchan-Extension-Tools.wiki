@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Violentmonkey &mdash; fix for working in frames.
 * Fix for file upload progress of indication when posting.
 * Fix for ajax in Firefox 57-62.
 * `2ch.hk` &mdash; Fix for old engine support, fix for working on `5.61.239.35` address, native image sauce buttons are removed.
