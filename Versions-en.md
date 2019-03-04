@@ -8,6 +8,7 @@
 * Violentmonkey &mdash; fix for working in frames.
 * Fix for file upload progress of indication when posting.
 * Fix for ajax in Firefox 57-62.
+* `2channel.moe` &mdash; Fix for html of ajaxed posts.
 * `2ch.hk` &mdash; Fix for old engine support, fix for working on `5.61.239.35` address, native image sauce buttons are removed, fix for icon selection in postform.
 * `arhivach` &mdash; Fix for working in empty threads, fix for post previews when dark theme enabled.
 
