@@ -17,7 +17,7 @@
 * `crystal.cafe` &mdash; Initial support (without captcha mecanism).
 * `iichan.hk` &mdash; Native answer buttons are hidden, fix for showing of posts previews.
 * `410chan.org` &mdash; Fix top menu bar.
-* `2channel.moe` &mdash; Fix for html of ajaxed posts.
+* `2channel.moe` &mdash; Fix for html of ajaxed posts, fix for displaying of images.
 * `2ch.hk` &mdash; Fix for old engine support, fix for working on `5.61.239.35` address, native image sauce buttons are removed, fix for icon selection in postform, removed [code] markup button, hidden tag field in postform.
 * `arhivach` &mdash; Fix for working in empty threads, fix for post previews when dark theme enabled.
 
