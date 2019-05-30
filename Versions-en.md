@@ -4,12 +4,21 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Fetch requests in greasemonkey-like addons are no longer used (except for tinyboard/vichan imageboards).
+* Removed `@ingect-into content` from metadata.
+* The counter of images on the panel now does not take into deleted posts.
 * New option: `"Common"` > `"[By number][By number (desc)][By adding][By adding (desc)] Sorting in Favorites"`.
 * Violentmonkey &mdash; fix for working in frames.
 * Fix for file upload progress of indication when posting.
 * Fix for ajax in Firefox 57-62.
+* `kohlchan.net` &mdash; Initial support for lynxchan engine (yet without images posting).
+* `4chan.org` &mdash; Enabled [code] markup button for /g/.
+* `2ch.rip / dva-ch.net` &mdash; Initial support.
+* `crystal.cafe` &mdash; Initial support (without captcha mecanism).
+* `iichan.hk` &mdash; Native answer buttons are hidden.
+* `410chan.org` &mdash; Fix top menu bar.
 * `2channel.moe` &mdash; Fix for html of ajaxed posts.
-* `2ch.hk` &mdash; Fix for old engine support, fix for working on `5.61.239.35` address, native image sauce buttons are removed, fix for icon selection in postform.
+* `2ch.hk` &mdash; Fix for old engine support, fix for working on `5.61.239.35` address, native image sauce buttons are removed, fix for icon selection in postform, removed [code] markup button, hidden tag field in postform.
 * `arhivach` &mdash; Fix for working in empty threads, fix for post previews when dark theme enabled.
 
 [2019.1.16](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/883c680fcb1381aca4c44b0667c29f14316d148c/Dollchan_Extension_Tools.user.js) |
