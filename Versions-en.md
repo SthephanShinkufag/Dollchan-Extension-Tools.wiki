@@ -4,6 +4,8 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Forced scroll when expanding/closing of original/expanded image if the upper border is above the screen.
+* A new option to disable forced password changing: `"Form"` > `"Fixed password"` checkbox.
 * Fetch requests in greasemonkey-like addons are no longer used (except for tinyboard/vichan imageboards).
 * Removed `@ingect-into content` from metadata.
 * The counter of images on the panel now does not take into deleted posts.
