@@ -4,6 +4,9 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2019.6.14](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3ec4ada977550b6a2a97e11fa4ba1578fb199770/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3ec4ada977550b6a2a97e11fa4ba1578fb199770/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-19.6.14.0)
+
 * Расширение Chrome &mdash; Исправлена отправка кроссдоменных запросов (очистка 404-тредов в Избранном, поиск соуса по кадру webm, загрузка инфы к youtube- и vimeo-ссылкам, загрузка превью к vimeo-ссылкам, постинг и мигание иконок на форчане, если картинки хранятся на другом сервере: предзагрузка / скачивание тредов / перетаскивание в форму ответа / загрузка метаданных webm / скрытие по #ihash).
 * Chrome &mdash; исправлен зум видео, открытых по центру.
 * Если верхняя граница развёрнутой/оригинальной картинки находится выше экрана, то при развороте/закрытии будет срабатывать принудительный скролл.
