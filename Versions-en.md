@@ -4,7 +4,10 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* Chrome extensio &mdash; Fix for sending of cross-domain requests (clearing 404-threads in Favorites, searching for webm frame sauce, uploading information to youtube and vimeo links, uploading previews to vimeo links, blinking favicon and posting on 4chan, if pictures are stored on another server: preloading / downloading threads / dragging into the response form / loading webm metadata / hiding by #ihash).
+[2019.6.14](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3ec4ada977550b6a2a97e11fa4ba1578fb199770/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3ec4ada977550b6a2a97e11fa4ba1578fb199770/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-19.6.14.0)
+
+* Chrome extension &mdash; Fix for sending of cross-domain requests (clearing 404-threads in Favorites, searching for webm frame sauce, uploading information to youtube and vimeo links, uploading previews to vimeo links, blinking favicon and posting on 4chan, if pictures are stored on another server: preloading / downloading threads / dragging into the response form / loading webm metadata / hiding by #ihash).
 * Chrome &mdash; fix for videos zooming.
 * Forced scroll when expanding/closing of original/expanded image if the upper border is above the screen.
 * A new option to disable forced password changing: `"Form"` > `"Fixed password"` checkbox.
