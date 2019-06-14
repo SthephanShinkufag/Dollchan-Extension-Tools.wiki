@@ -18,16 +18,16 @@
 * Violentmonkey &mdash; fix for working in frames.
 * Fix for expanding of images that added by links in posts.
 * Fix for infinity scrolling when an option "Posts" > "Show only OP in threads list*" is enabled.
-* Fix for file upload progress of indication when posting.
+* Fix for indication of file upload progress when posting.
 * Fix for ajax in Firefox 57-62.
-* `kohlchan.net` &mdash; Initial support for lynxchan engine (yet without images posting).
+* `kohlchan.net` &mdash; Initial support for lynxchan engine.
 * `4chan.org` &mdash; Enabled [code] markup button for /g/.
+* `2ch.hk` &mdash; Fix for old engine support, fix for working on `5.61.239.35` address, native image sauce buttons are removed, fix for images expanding, fix for icon selection in postform, removed [code] markup button, hidden tag field in postform.
+* `iichan.hk` &mdash; Native answer buttons are hidden, fix for showing of posts previews.
 * `2ch.rip / dva-ch.net` &mdash; Initial support.
 * `crystal.cafe` &mdash; Initial support (without captcha mecanism).
-* `iichan.hk` &mdash; Native answer buttons are hidden, fix for showing of posts previews.
 * `410chan.org` &mdash; Fix top menu bar.
 * `2channel.moe` &mdash; Fix for html of ajaxed posts, fix for displaying of images.
-* `2ch.hk` &mdash; Fix for old engine support, fix for working on `5.61.239.35` address, native image sauce buttons are removed, fix for images expanding, fix for icon selection in postform, removed [code] markup button, hidden tag field in postform.
 * `arhivach` &mdash; Fix for working in empty threads, fix for post previews when dark theme enabled.
 
 [2019.1.16](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/883c680fcb1381aca4c44b0667c29f14316d148c/Dollchan_Extension_Tools.user.js) |
