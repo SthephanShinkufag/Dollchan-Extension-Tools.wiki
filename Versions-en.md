@@ -20,7 +20,7 @@
 * Fix for infinity scrolling when an option "Posts" > "Show only OP in threads list*" is enabled.
 * Fix for indication of file upload progress when posting.
 * Fix for ajax in Firefox 57-62.
-* `kohlchan.net` &mdash; Initial support for lynxchan engine.
+* `kohlchan.net` / new lynxchan engine &mdash; Initial support.
 * `4chan.org` &mdash; Enabled [code] markup button for /g/.
 * `2ch.hk` &mdash; Fix for old engine support, fix for working on `5.61.239.35` address, fix for images expanding, native image sauce buttons are removed, fix for icon selection in postform, removed [code] markup button, hidden tag field in postform.
 * `iichan.hk` &mdash; Native answer buttons are hidden, fix for showing of posts previews.
