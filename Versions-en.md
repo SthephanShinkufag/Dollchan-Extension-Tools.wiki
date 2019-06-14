@@ -4,6 +4,8 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Chrome extensio &mdash; Fix for sending of cross-domain requests (clearing 404-threads in Favorites, searching for webm frame sauce, uploading information to youtube and vimeo links, uploading previews to vimeo links, blinking favicon and posting on 4chan, if pictures are stored on another server: preloading / downloading threads / dragging into the response form / loading webm metadata / hiding by #ihash).
+* Chrome &mdash; fix for videos zooming.
 * Forced scroll when expanding/closing of original/expanded image if the upper border is above the screen.
 * A new option to disable forced password changing: `"Form"` > `"Fixed password"` checkbox.
 * Fetch requests in greasemonkey-like addons are no longer used (except for tinyboard/vichan imageboards).
@@ -11,6 +13,8 @@
 * The counter of images on the panel now does not take into deleted posts.
 * New option: `"Common"` > `"[By number][By number (desc)][By adding][By adding (desc)] Sorting in Favorites"`.
 * Violentmonkey &mdash; fix for working in frames.
+* Fix for expanding of images that added by links in posts.
+* Fix for infinity scrolling when an option "Posts" > "Show only OP in threads list*" is enabled.
 * Fix for file upload progress of indication when posting.
 * Fix for ajax in Firefox 57-62.
 * `kohlchan.net` &mdash; Initial support for lynxchan engine (yet without images posting).
@@ -20,7 +24,7 @@
 * `iichan.hk` &mdash; Native answer buttons are hidden, fix for showing of posts previews.
 * `410chan.org` &mdash; Fix top menu bar.
 * `2channel.moe` &mdash; Fix for html of ajaxed posts, fix for displaying of images.
-* `2ch.hk` &mdash; Fix for old engine support, fix for working on `5.61.239.35` address, native image sauce buttons are removed, fix for icon selection in postform, removed [code] markup button, hidden tag field in postform.
+* `2ch.hk` &mdash; Fix for old engine support, fix for working on `5.61.239.35` address, native image sauce buttons are removed, fix for images expanding, fix for icon selection in postform, removed [code] markup button, hidden tag field in postform.
 * `arhivach` &mdash; Fix for working in empty threads, fix for post previews when dark theme enabled.
 
 [2019.1.16](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/883c680fcb1381aca4c44b0667c29f14316d148c/Dollchan_Extension_Tools.user.js) |
