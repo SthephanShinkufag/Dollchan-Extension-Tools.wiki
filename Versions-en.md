@@ -4,6 +4,13 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2019.6.16](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bf6a99102b959bd3b8206efd9d60d74bec0ec644/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bf6a99102b959bd3b8206efd9d60d74bec0ec644/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-19.6.16.0)
+
+* Removed code that calls third-party scripts (youtube, recaptcha), which is unacceptable for the Mozilla Add-ons Team.
+* `2ch.hk` &mdash; fix for double line when full hiding of thread.
+* Fix for "expand all images" button.
+
 [2019.6.14](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3ec4ada977550b6a2a97e11fa4ba1578fb199770/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3ec4ada977550b6a2a97e11fa4ba1578fb199770/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-19.6.14.0)
 
