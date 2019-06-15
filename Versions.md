@@ -7,7 +7,7 @@
 [2019.6.16](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bf6a99102b959bd3b8206efd9d60d74bec0ec644/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bf6a99102b959bd3b8206efd9d60d74bec0ec644/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-19.6.16.0)
 
-* Firefox extension: удалён код, вызывающий сторонние скрипты (youtube API, recaptcha API), что неприемлемо для Mozilla Add-ons Team.
+* Firefox extension &mdash; удалён код, вызывающий сторонние скрипты (youtube API, recaptcha API), что неприемлемо для Mozilla Add-ons Team.
 * `2ch.hk` &mdash; исправлена двойная линия при полном скрытии тредов.
 * Исправлено "раскрытие всех картинок".
 
