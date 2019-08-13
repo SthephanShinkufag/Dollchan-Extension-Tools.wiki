@@ -4,6 +4,15 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Загрузка превью постов "из глубины треда" теперь ленивая и не загружает все тамбнейлы картинок в треде.
+* `2ch.rip` &mdash; Исправлен постинг.
+* `dscript.me` &mdash; Возможность постить несколько картинок.
+* `4chan.org` &mdash; Исправлена работа с картинками-спойлерами (детектирование имени).
+* `animach.pw` &mdash; базовая поддержка.
+* `kohlchan.net` исправлено раскрытие картинок без расширения, исправлено раскрытие видео.
+* Опция `"Картинки"` > `"имена картинок"` теперь имеет варианты `[Не изменять][Настоящие (сокр.)][Скрывать][Настоящие (полные)]`.
+* Чекбоксы картинок-спойлеров в форме отвена теперь очищается после отправки.
+
 [2019.6.16](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bf6a99102b959bd3b8206efd9d60d74bec0ec644/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bf6a99102b959bd3b8206efd9d60d74bec0ec644/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-19.6.16.0)
 
