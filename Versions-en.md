@@ -10,7 +10,7 @@
 * `4chan.org` &mdash; Fix for spoiler-images (filename detection).
 * `animach.pw` &mdash; Initial support.
 * `kohlchan.net` &mdash; Fix for expanding of images without file extension, fix for expanding of videos.
-* An option `"Images"` > `"filenames"` now changed to `[Don`t change][Original (trunc.)][Hide][Original (full)]`.
+* An option `"Images"` > `"filenames"` now changed to `[Don't change][Original (trunc.)][Hide][Original (full)]`.
 * Checkboxes of spoiler-images in the reply form are now cleared after sending.
 
 [2019.6.16](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bf6a99102b959bd3b8206efd9d60d74bec0ec644/Dollchan_Extension_Tools.user.js) |
