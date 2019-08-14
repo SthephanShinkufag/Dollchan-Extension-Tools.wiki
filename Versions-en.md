@@ -4,6 +4,15 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Post previews "from the depth of the thread" on threads list is lazy now and does not load all thread thumbnails.
+* `2ch.rip` &mdash; Fix for posting.
+* `dscript.me` &mdash; Ability to post multiple files.
+* `4chan.org` &mdash; Fix for spoiler-images (filename detection).
+* `animach.pw` &mdash; Initial support.
+* `kohlchan.net` &mdash; Fix for expanding of images without file extension, fix for expanding of videos.
+* An option `"Images"` > `"filenames"` now changed to `[Don`t change][Original (trunc.)][Hide][Original (full)]`.
+* Checkboxes of spoiler-images in the reply form are now cleared after sending.
+
 [2019.6.16](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bf6a99102b959bd3b8206efd9d60d74bec0ec644/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bf6a99102b959bd3b8206efd9d60d74bec0ec644/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-19.6.16.0)
 
