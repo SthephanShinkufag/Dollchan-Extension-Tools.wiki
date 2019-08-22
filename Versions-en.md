@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Support for WebP files.
 * Post previews "from the depth of the thread" on threads list is lazy now and does not load all thread thumbnails.
 * `2ch.rip` &mdash; Fix for posting.
 * `dscript.me` &mdash; Ability to post multiple files.
