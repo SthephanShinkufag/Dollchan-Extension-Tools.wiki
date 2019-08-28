@@ -11,6 +11,7 @@
 * `4chan.org` &mdash; Fix for spoiler-images (filename detection).
 * `animach.pw` &mdash; Initial support.
 * `kohlchan.net` &mdash; Fix for expanding of images without file extension, fix for expanding of videos.
+* Lynxchan boards &mdash; Fix for working in saved threads.
 * An option `"Images"` > `"filenames"` now changed to `[Don't change][Original (trunc.)][Hide][Original (full)]`.
 * Checkboxes of spoiler-images in the reply form are now cleared after sending.
 
