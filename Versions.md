@@ -17,7 +17,7 @@
 * `kohlchan.net` &mdash; Исправлено раскрытие картинок без расширения, исправлено раскрытие видео.
 * Lynxchan борды &mdash; Исправлена работа в сохранённых тредах.
 * Опция `"Картинки"` > `"имена картинок"` теперь имеет варианты `[Не изменять][Настоящие (сокр.)][Скрывать][Настоящие (полные)]`.
-* Чекбоксы картинок-спойлеров в форме отвена теперь очищается после отправки.
+* Чекбоксы картинок-спойлеров в форме ответа теперь очищаются после отправки.
 
 [2019.6.16](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bf6a99102b959bd3b8206efd9d60d74bec0ec644/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bf6a99102b959bd3b8206efd9d60d74bec0ec644/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-19.6.16.0)
