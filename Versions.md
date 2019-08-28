@@ -4,6 +4,7 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Новая опция &mdash; `"Общее"` > `"Вегда открывать окно Избранное"`.
 * Поддержка WebP файлов.
 * Загрузка превью постов "из глубины треда" теперь ленивая и не загружает все тамбнейлы картинок в треде.
 * `2ch.rip` &mdash; Исправлен постинг.
