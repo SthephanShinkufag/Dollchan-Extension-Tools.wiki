@@ -7,7 +7,7 @@
 [2019.8.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bae139508f4dc501a0f888c005df3fdd2f3b4d62/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bae139508f4dc501a0f888c005df3fdd2f3b4d62/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-19.8.28.0)
 
-* Новая опция &mdash; `"Общее"` > `"Вегда открывать окно Избранное"`.
+* Новая опция &mdash; `"Общее"` > `"Всегда открывать окно Избранное"`.
 * Поддержка WebP файлов.
 * Загрузка превью постов "из глубины треда" теперь ленивая и не загружает все тамбнейлы картинок в треде.
 * `2ch.rip` &mdash; Исправлен постинг.
