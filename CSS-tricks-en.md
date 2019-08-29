@@ -211,6 +211,11 @@ pre { max-width: 960px; overflow: auto; background: #FFF2E6; }
 .de-new-post { box-shadow: 6px 0px 2px -2px #F60, -6px 0px 2px -2px #F60 !important; }
 ```
 
+**If the Dollchan panel prevents you from clicking the "Top Threads":**
+```css
+.bb { bottom: 30px !important; } 
+```
+
 ## dobrochan.com
 
 **How to remove the `"edit images"` button?**
