@@ -6,7 +6,7 @@
 
 * Прекращена поддержка `8ch.net`, `ernstchan.xyz`, `brchan.org`.
 * `2channel.moe` &mdash; исправлены картинки в загруженных тредах и постах.
-* Lynxchan борды &mdash; исправлено детектриование темы в постах.
+* Lynxchan борды &mdash; исправлено детектирование темы в постах.
 
 [2019.8.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bae139508f4dc501a0f888c005df3fdd2f3b4d62/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bae139508f4dc501a0f888c005df3fdd2f3b4d62/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-19.8.28.0)
