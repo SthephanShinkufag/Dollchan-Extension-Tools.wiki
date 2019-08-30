@@ -5,7 +5,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 * `2ch.hk` &mdash; Исправлена опция `"Посты"` > `"Растягивать посты по ширине экрана"`.
-* Прекращена поддержка `8ch.net`, `ernstchan.xyz`, `brchan.org`.
+* Прекращена поддержка `8ch.net`, `brchan.org`.
 * `2channel.moe` &mdash; Исправлены картинки в загруженных тредах и постах.
 * Lynxchan борды &mdash; Исправлено детектирование темы в постах.
 
