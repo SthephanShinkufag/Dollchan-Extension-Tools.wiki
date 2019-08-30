@@ -5,7 +5,7 @@
 Dollchan has both cross-browser and cross-board working scope. A list of supported sites includes all imageboards based on [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba](http://kusabax.cultnet.net/), [Tinyboard](https://github.com/savetheinternet/Tinyboard), [Vichan](https://github.com/vichan-devel/vichan), [TinyIB](https://github.com/tslocum/TinyIB), [LynxChan](https://gitgud.io/LynxChan/LynxChan), [FoolFuuka](https://github.com/FoolCode/FoolFuuka), their derivatives, or any other board engine that generates a html source parsable by the Dollchan, implying no critical changes were made by board maintainers. Otherwise, Dollchan will either block itself or will not work correctly.
 
 * [Versions and changelog](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/versions-en)
-* [Supported imageboards](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/supported-en)
+* [Supported imageboards](https://dscript.me/chanlist/chanlist-en.html)
 * [Istallation guide](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/installation-en)
 * [Spells guide](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/spells-en)
 * [Time correction guide](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/settings-time-en)
