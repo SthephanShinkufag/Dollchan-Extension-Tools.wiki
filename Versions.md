@@ -4,6 +4,7 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* `kohlchan.net` &mdash; Исправлены title у ссылок на картинки.
 * `2ch.hk` &mdash; Исправлена опция `"Посты"` > `"Растягивать посты по ширине экрана"`.
 * `ernstchan.xyz` &mdash; Исправлен постинг картинок-спойлеров.
 * `2channel.moe` &mdash; Исправлены картинки в загруженных тредах и постах.
