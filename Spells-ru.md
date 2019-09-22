@@ -41,21 +41,21 @@
       <td>true/false</td>
   </tr>
   <tr>
-      <td>#спелл[b\](аргумент)</td>
+      <td>#спелл[b](аргумент)</td>
       <td>true/false</td>
       <td>true/false</td>
       <td>false</td>
       <td>false</td>
   </tr>
   <tr>
-      <td>#спелл[b,\](аргумент)</td>
+      <td>#спелл[b,](аргумент)</td>
       <td>true/false</td>
       <td>false</td>
       <td>false</td>
       <td>false</td>
   </tr>
   <tr>
-      <td>#спелл[b,32767\](аргумент)</td>
+      <td>#спелл[b,32767](аргумент)</td>
       <td>false</td>
       <td>true/false</td>
       <td>false</td>
