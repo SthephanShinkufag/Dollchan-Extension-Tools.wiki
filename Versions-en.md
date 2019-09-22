@@ -9,7 +9,7 @@
 * `2ch.hk` &mdash; Fix option `"Posts"` > `"Stretch posts to page width"`.
 * `ernstchan.xyz` &mdash; Fix for posting of spoiler-images.
 * `2channel.moe` &mdash; Fix for images in loaded threads and posts.
-* Lynxchan boards &mdash; Fix for subject detection in posts.
+* Lynxchan boards &mdash; Fix for subject detection in posts, fix for posts deletion.
 * Dropped `8ch.net` and `brchan.org` support.
 
 [2019.8.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bae139508f4dc501a0f888c005df3fdd2f3b4d62/Dollchan_Extension_Tools.user.js) |
