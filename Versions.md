@@ -9,7 +9,7 @@
 * `2ch.hk` &mdash; Исправлена опция `"Посты"` > `"Растягивать посты по ширине экрана"`.
 * `ernstchan.xyz` &mdash; Исправлен постинг картинок-спойлеров.
 * `2channel.moe` &mdash; Исправлены картинки в загруженных тредах и постах.
-* Lynxchan борды &mdash; Исправлено детектирование темы в постах.
+* Lynxchan борды &mdash; Исправлено детектирование темы в постах, исправлено удаление постов.
 * Прекращена поддержка `8ch.net`, `brchan.org`.
 
 [2019.8.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bae139508f4dc501a0f888c005df3fdd2f3b4d62/Dollchan_Extension_Tools.user.js) |
