@@ -4,12 +4,13 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* Поддержка любой борды на движке [SthephanShinkufag/TinyIB](https://github.com/SthephanShinkufag/TinyIB).
 * `kohlchan.net` &mdash; Принудительный редирект на `nocsp.kohlchan.net` (откюлючено срабатывание встроенного апдейтера тредов), исправлены title у ссылок на картинки.
 * `2ch.hk` &mdash; Исправлена опция `"Посты"` > `"Растягивать посты по ширине экрана"`.
 * `ernstchan.xyz` &mdash; Исправлен постинг картинок-спойлеров.
 * `2channel.moe` &mdash; Исправлены картинки в загруженных тредах и постах.
-* Lynxchan борды &mdash; Исправлено детектирование темы в постах, исправлено удаление постов.
+* `2ch.rip` &mdash; Исправлен постинг.
+* Движок [SthephanShinkufag/TinyIB](https://github.com/SthephanShinkufag/TinyIB) &mdash; Поддержка всех борд, а не только `dscript.me`, добавлена кнопка каталога.
+* Движок lynxchan &mdash; Исправлено детектирование темы в постах, исправлено удаление постов.
 * Прекращена поддержка `8ch.net`, `brchan.org`.
 
 [2019.8.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bae139508f4dc501a0f888c005df3fdd2f3b4d62/Dollchan_Extension_Tools.user.js) |
