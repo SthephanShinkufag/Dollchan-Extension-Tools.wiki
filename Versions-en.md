@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* A new option &mdash; `Common` > `Remember the scroll position in threads`. When the option is disabled, the scroll will remember by the browser itself, but if you enter the thread by clicking Reply, then the browser does not restore the scroll.
 * `kohlchan.net` &mdash; Forced redirect to `nocsp.kohlchan.net` (disabled built-in thread updater), fix for title atributes to image links.
 * `2ch.hk` &mdash; Fix option `"Posts"` > `"Stretch posts to page width"`.
 * `ernstchan.xyz` &mdash; Fix for posting of spoiler-images.
