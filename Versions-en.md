@@ -4,12 +4,13 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* Support for any board on [SthephanShinkufag/TinyIB](https://github.com/SthephanShinkufag/TinyIB) engine.
 * `kohlchan.net` &mdash; Forced redirect to `nocsp.kohlchan.net` (disabled built-in thread updater), fix for title atributes to image links.
 * `2ch.hk` &mdash; Fix option `"Posts"` > `"Stretch posts to page width"`.
 * `ernstchan.xyz` &mdash; Fix for posting of spoiler-images.
 * `2channel.moe` &mdash; Fix for images in loaded threads and posts.
-* Lynxchan boards &mdash; Fix for subject detection in posts, fix for posts deletion.
+* `2ch.rip` &mdash; Fix for posts sending.
+* [SthephanShinkufag/TinyIB](https://github.com/SthephanShinkufag/TinyIB) engine &mdash; Support for all boards (not only for `dscript.me`), catalog button is added.
+* Lynxchan engine &mdash; Fix for subject detection in posts, fix for posts deletion.
 * Dropped `8ch.net` and `brchan.org` support.
 
 [2019.8.28](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/bae139508f4dc501a0f888c005df3fdd2f3b4d62/Dollchan_Extension_Tools.user.js) |
