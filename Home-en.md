@@ -6,7 +6,7 @@ Dollchan has both cross-browser and cross-board working scope. A list of support
 
 * [Versions and changelog](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/versions-en)
 * [Supported imageboards](https://dscript.me/chanlist/chanlist-en.html)
-* [Istallation guide](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/installation-en)
+* [Installation guide](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/installation-en)
 * [Spells guide](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/spells-en)
 * [Time correction guide](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/settings-time-en)
 * [CSS tricks](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/css-tricks-en)
