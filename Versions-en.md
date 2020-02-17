@@ -4,6 +4,9 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* `2channel.moe` &mdash; Fixed work on the imageboard.
+* `410chan.org` &mdash; Fix for expanding of spoiler-images, removed the built-in post counter.
+* `gensokyo.4otaku.org` &mdash; Fix for ajax.
 * New option &mdash; `"Posts"` > `"Limit text width in posts messages (px)"`. Allows you to break extra long links and words.
 * New option &mdash; `"Common"` > `"Remember the scroll position in threads"`. If enter the thread by clicking [Reply] with disabled option, then the scroll will not restored.
 * `kohlchan.net` &mdash; Forced redirect to `nocsp.kohlchan.net` (disabled built-in thread updater), fix for title atributes to image links.
