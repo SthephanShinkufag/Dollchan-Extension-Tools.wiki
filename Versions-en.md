@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* "Expand all images", "NSFW mode", "Preload images" buttons now change color to green when active.
 * `2channel.moe` &mdash; Fixed work on the imageboard.
 * `410chan.org` &mdash; Fix for expanding of spoiler-images, removed the built-in post counter.
 * `gensokyo.4otaku.org` &mdash; Fix for ajax.
