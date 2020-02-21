@@ -4,6 +4,7 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Кнопки на панели "Раскрыть все картинки", "Режим NSFW", "Предзагрузить картинки" теперь меняют цвет, когда активны.
 * `2channel.moe` &mdash; Исправлена работа на имиджборде.
 * `410chan.org` &mdash; Исправлен разворот картинок-спойлеров, убран встроенный счётчик постов.
 * `gensokyo.4otaku.org` &mdash; Исправлен ajax.
