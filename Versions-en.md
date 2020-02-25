@@ -4,6 +4,8 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* `2ch.hk` &mdash; Fix option `"Posts"` > `"Stretch posts to page width"`, fixed previews by >>links with arrows.
+* `2ch.rip` &mdash; Fix for posts sending.
 * "Expand all images", "NSFW mode", "Preload images" buttons now change color to green when active.
 * `2channel.moe` &mdash; Fixed work on the imageboard.
 * `410chan.org` &mdash; Fix for expanding of spoiler-images, removed the built-in post counter.
@@ -11,10 +13,8 @@
 * New option &mdash; `"Posts"` > `"Limit text width in posts messages (px)"`. Allows you to break extra long links and words.
 * New option &mdash; `"Common"` > `"Remember the scroll position in threads"`. If enter the thread by clicking [Reply] with disabled option, then the scroll will not restored.
 * `kohlchan.net` &mdash; Forced redirect to `nocsp.kohlchan.net` (disabled built-in thread updater), fix for title atributes to image links.
-* `2ch.hk` &mdash; Fix option `"Posts"` > `"Stretch posts to page width"`.
 * `ernstchan.xyz` &mdash; Fix for posting of spoiler-images.
 * `2channel.moe` &mdash; Fix for images in loaded threads and posts.
-* `2ch.rip` &mdash; Fix for posts sending.
 * [SthephanShinkufag/TinyIB](https://github.com/SthephanShinkufag/TinyIB) engine &mdash; Support for all boards (not only for `dscript.me`), catalog button is added.
 * Lynxchan engine &mdash; Fix for subject detection in posts, fix for posts deletion.
 * Dropped `8ch.net` and `brchan.org` support.
