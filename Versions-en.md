@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* `arhivach.ng` &mdash; Fix for working.
 * `2ch.hk` &mdash; Fix option `"Posts"` > `"Stretch posts to page width"`, fixed previews by >>links with arrows, , now the search field doesn't move to the top of page.
 * `2ch.rip` &mdash; Fix for posts sending.
 * "Expand all images", "NSFW mode", "Preload images" buttons now change color to green when active.
