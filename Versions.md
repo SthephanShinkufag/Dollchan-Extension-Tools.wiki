@@ -4,6 +4,9 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[20.3.17.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/772b6ebed0c0b9e6e9bd5e63ab0498391f7fd3a4/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/772b6ebed0c0b9e6e9bd5e63ab0498391f7fd3a4/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-20.3.17.0)
+
 * `arhivach.ng` &mdash; Исправлена работа.
 * `2ch.hk` &mdash; Исправлена опция `"Посты"` > `"Растягивать посты по ширине экрана"`, исправлены превью по ссылкам со стрелками, теперь поле поиска не переносится наверх страницы.
 * `2ch.rip` &mdash; Исправлен постинг.
