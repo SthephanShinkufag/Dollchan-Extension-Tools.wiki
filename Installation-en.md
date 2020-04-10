@@ -46,7 +46,11 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 **Method 1**:
 
-1. Just install the [Web Extension](https://chrome.google.com/webstore/detail/dollchan-extension-tools/ipnoalfffblkaodfmipjjgkfbgcfadad) from Chrome Web Store.
+1. Install the [Violentmonkey](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) add-on.
+
+2. Click on the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) link.
+
+3. Press "Install" button.
 
 **Method 2**:
 
