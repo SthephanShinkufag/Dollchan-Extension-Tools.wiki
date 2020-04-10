@@ -409,7 +409,7 @@ This spell allows you to use regular expressions to hide posts by their <u>html 
 * `#exph(/mailto:sage/i)` &mdash; equal to `#sage`.
 * `#exph(/<span[^>]+postertrip/i)` &mdash; equal to `#trip`.
 * `(#op & #exph[b](/(?:new|old)fags can.*t/i))` &mdash; hide "Newfags can't triforce" threads on `/b/`.
-* `#exph[int](/src="\/images\/balls\/fi.png"/)` &mdash; hide any post from Finland on krautchan.net/int/.
+* `#exph[int](/title="Canada">/)` &mdash; hide any post from Canada on kohlchan.net/int/.
 * `#exph[int](/title="Russian Federation"/)` &mdash; hide any post from Russia on 4chan.org/int/ or /pol/.
 ***
 
