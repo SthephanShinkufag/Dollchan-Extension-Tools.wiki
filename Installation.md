@@ -46,7 +46,11 @@ ES5-версия Dollchan получается путем компиляции �
 
 **Способ 1**:
 
-1. Установите [веб-расширение](https://chrome.google.com/webstore/detail/dollchan-extension-tools/ipnoalfffblkaodfmipjjgkfbgcfadad) из Магазина Chrome.
+1. Установите расширение [Violentmonkey](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag).
+
+2. Кликните по ссыллке со [скриптом](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+
+3. Нажмите "Установить".
 
 **Способ 2**:
 
