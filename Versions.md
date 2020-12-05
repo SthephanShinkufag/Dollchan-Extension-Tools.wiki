@@ -4,8 +4,13 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* `kurisa.ch` &mdash; добавлена кнопка каталога, используется быстрый русский ввод капчи.
+* Поддержка `arhivach.net`.
+* Быстрый ответ теперь не закрывается при нажатии [Получить новые посты].
+* Картинки-спойлеры теперь не раскрываются с опцией `Заменять тамбнейлы на оригиналы*`.
+* Исправлен поиск соуса картинок через Yandex.
 * `kohlchan.net` &mdash; Отключен встроенный апдейтер тредов, исправлено ошибочное создание треда при быстром ответе.
-* `2ch.hk` &mdash; Исправлена работа лайков/дизлайков, исправлена работа с архивными и удалёнными тредами в "Избранном", использование обычной (видимой) рекапчи в качестве альтернативы при включённой опции `"Настройки"` > `"Форма"` > `"Использовать альтернативную капчу"`.
+* `2ch.hk` &mdash; Исправлена работа лайков/дизлайков, исправлена работа с архивными и удалёнными тредами в "Избранном", использование обычной (видимой) рекапчи в качестве альтернативы при включённой опции `"Настройки"` > `"Форма"` > `"Использовать альтернативную капчу"`, скрыты родные кнопки поиска соуса картинок, скрыты родные кнопки разметки текста.
 
 [2020.3.17.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/772b6ebed0c0b9e6e9bd5e63ab0498391f7fd3a4/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/772b6ebed0c0b9e6e9bd5e63ab0498391f7fd3a4/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-20.3.17.0)
