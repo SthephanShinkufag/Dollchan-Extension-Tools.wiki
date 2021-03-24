@@ -4,12 +4,14 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Clicking on the image sauce button calls up a quick reply and inserts the image name. 
+* Support for .m4v files.
+* `kohlchan.net` &mdash; Built-in thread updater now disabled, fixed false thread creation when using quick reply, support for onion addresses, fix for markup buttons, fix for posts deleting.
 * `kurisa.ch` & mdash; catalog button added, use of fast ru captcha input.
 * `arhivach.net` supports now.
 * Quick reply no longer closes when clicking `[Get new posts]`.
 * Spoiler images are no longer expanded with `Replace thumbnails with original images*` option.
 * Fix for images sauce search via Yandex.
-* `kohlchan.net` &mdash; Built-in thread updater now disabled, fixed false thread creation when using quick reply.
 * `2ch.hk` &mdash; Fix likes/dislikes, fix archived and deleted threads in "Favorites", using of regular (visible) recaptcha with enabled option `"Settings"` > `"Form"` > `"Use alternative captcha"`, built-in image sauce search buttons now hidden, built-in text markup buttons now hidden.
 
 [2020.3.17.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/772b6ebed0c0b9e6e9bd5e63ab0498391f7fd3a4/Dollchan_Extension_Tools.user.js) |
