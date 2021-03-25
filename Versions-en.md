@@ -12,7 +12,7 @@
 * Quick reply no longer closes when clicking `[Get new posts]`.
 * Spoiler images are no longer expanded with `Replace thumbnails with original images*` option.
 * Fix for images sauce search via Yandex.
-* `2ch.hk` &mdash; Fix likes/dislikes, fix archived and deleted threads in "Favorites", using of regular (visible) recaptcha with enabled option `"Settings"` > `"Form"` > `"Use alternative captcha"`, built-in image sauce search buttons now hidden, built-in text markup buttons now hidden.
+* `2ch.hk` &mdash; Fix for invisible captcha, fix for likes/dislikes, fix archived and deleted threads in "Favorites", using of regular (visible) recaptcha with enabled option `"Settings"` > `"Form"` > `"Use alternative captcha"`, built-in image sauce search buttons now hidden, built-in text markup buttons now hidden.
 
 [2020.3.17.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/772b6ebed0c0b9e6e9bd5e63ab0498391f7fd3a4/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/772b6ebed0c0b9e6e9bd5e63ab0498391f7fd3a4/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-20.3.17.0)
