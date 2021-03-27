@@ -32,7 +32,6 @@ https://dollchan.net/de/res/1.html.
 **WebMoney**:
 - WMZ – `Z100197626370`
 - WMR – `R266614957054`
-- WMU – `U142375546253`
 
 **Bitcoin**:
 - P2PKH – `15xEo7BVQ3zjztJqKSRVhTq3tt3rNSHFpC`
