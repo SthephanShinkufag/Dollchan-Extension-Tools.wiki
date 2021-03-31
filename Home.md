@@ -26,7 +26,7 @@ https://dollchan.net/de/res/1.html.
 
 **Вы можете поддержать проект пожертвованием:**
 
-**Yandex.Money**:
+**YooMoney**:
 - `410012122418236`
 
 **WebMoney**:
