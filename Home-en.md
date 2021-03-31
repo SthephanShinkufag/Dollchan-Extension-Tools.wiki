@@ -24,7 +24,7 @@ This application is provided with an open source code. You take full responsibil
 
 **You can support the project by donating:**
 
-**Yandex.Money**:
+**YooMoney**:
 - `410012122418236`
 
 **WebMoney**:
