@@ -4,6 +4,9 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2021.4.1.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6f24df179aa6698a3524a765a961059e12dc000b/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6f24df179aa6698a3524a765a961059e12dc000b/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-21.4.1.0)
+
 * `kohlchan.net` &mdash; Fix for captcha when using proxy, built-in thread updater now disabled, fixed false thread creation when using quick reply, support for onion addresses, fix for markup buttons, fix for posts deleting.
 * Correct parsing of titles in webm metadata.
 * Clicking on the image sauce button calls up a quick reply and inserts the image name. 
