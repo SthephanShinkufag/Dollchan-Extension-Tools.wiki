@@ -4,6 +4,10 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2021.4.1.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6f24df179aa6698a3524a765a961059e12dc000b/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6f24df179aa6698a3524a765a961059e12dc000b/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-21.4.1.0)
+
+
 * `kohlchan.net` &mdash; Исправлена работа с капчей, отключен встроенный апдейтер тредов, исправлено ошибочное создание треда при быстром ответе, поддержка onion адресов, исправлены кнопки текстовой разметки, исправлено удаление постов.
 * Корректное распознавание тайтлов в метаданных webm.
 * Клик по кнопке поиска картинок вызывает быстрый ответ и вставляет имя картинки.
