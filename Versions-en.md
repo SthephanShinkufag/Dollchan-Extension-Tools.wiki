@@ -4,6 +4,9 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Now the images searching button gives download links with names: 1) with original name; 2) for webm - with the name obtained from the metadata (when enabled  `"Images"` > `"Load titles from WebM metadata"`); 3) with the number given by the board.
+* Metadata loaded from webm is now highlighted in yellow.
+
 [2021.4.1.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6f24df179aa6698a3524a765a961059e12dc000b/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6f24df179aa6698a3524a765a961059e12dc000b/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-21.4.1.0)
 
