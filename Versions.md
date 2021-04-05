@@ -4,6 +4,9 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Теперь кнопка поиска картинок выдаёт ссылки на скачивание картинки: 1) с оригинальным именем; 2) для webm - с именем, полученным из метаданных (при включённой опции `"Картинки"` > `"Получать названия WebM из метаданных"`); 3) с номером, выданным доской.
+* Метаданные, загруженные из webm, теперь выделяются жёлтым цветом.
+
 [2021.4.1.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6f24df179aa6698a3524a765a961059e12dc000b/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6f24df179aa6698a3524a765a961059e12dc000b/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-21.4.1.0)
 
