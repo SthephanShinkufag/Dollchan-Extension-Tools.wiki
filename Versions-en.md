@@ -4,7 +4,8 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* `kohlchan.net` &mdash; Fix for images names when preloading is enabled.
+* Showing the thread title in downloaded .tar archive.
+* `kohlchan.net` &mdash; Fix for images names when preloading is enabled, fix for times in loaded posts, fix for unix-timestamp filenames.
 * Now the images searching button gives download links with names: 1) with original name; 2) for webm - with the name obtained from the metadata (when enabled  `"Images"` > `"Load titles from WebM metadata"`); 3) with the number given by the board.
 * Metadata loaded from webm is now highlighted in yellow.
 
