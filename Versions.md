@@ -4,6 +4,7 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Возможность добвалять комментарии в спеллах (или временно закомменчивать ненужные спеллы). [Пример](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/commit/b6c5ca66c8eaebe624f790a5fcd71227850f1f15#commitcomment-52778792).
 * Лишних переносы строки теперь удаляются при цитировании текста.
 * Отображение названия треда в имени скачанного .tar архива.
 * `kohlchan.net` &mdash; Исправлены имена картинок при включённой предзагрузке, время в подгруженных постах, unix-timestamp имена файлов.
