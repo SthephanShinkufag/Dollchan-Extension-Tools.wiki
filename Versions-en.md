@@ -4,7 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* Ability to add comments in spells (also temporary to comment). [Usage](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/commit/b6c5ca66c8eaebe624f790a5fcd71227850f1f15#commitcomment-52779289).
+* Ability to add comments in spells (also to temporary comment out unnecessary spells). [Usage](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/commit/b6c5ca66c8eaebe624f790a5fcd71227850f1f15#commitcomment-52779289).
 * Extra newlines are deleted now when quoting.
 * Showing the thread title in downloaded .tar archive.
 * `kohlchan.net` &mdash; Fix for images names when preloading is enabled, fix for times in loaded posts, fix for unix-timestamp filenames.
