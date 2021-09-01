@@ -4,7 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* `4chan.org` &mdash; forced English captcha input.
+* `4chan.org` &mdash; fixed posting with passcode, fixed flags, icons and colorID color in loaded posts, forced English captcha input.
 
 [2021.7.6.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/b289964b45ee985f9521bef73b6138f400252840/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/b289964b45ee985f9521bef73b6138f400252840/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-21.7.6.0)
