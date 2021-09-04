@@ -74,9 +74,11 @@ In case of several spells, they must be combined into a logical expression that 
 
 <pre>
 #wipe(samelines,samewords,longwords,numbers) |
+// Your comment
 #exp(/^(?:bump|up|fgsfds)$/i) |
 (#all[b,32767] & !#img) |
 (#name(Sage-kun) & #trip(!!SAGEy+453)) |
+// #words(herp derp) | - this spell is commented out
 (#op & #subj(/rozen maiden|pony/i)) |
 (#op[s] & #words(newfags)) |
 (#op[b] & (
@@ -91,6 +93,21 @@ In case of several spells, they must be combined into a logical expression that 
 </pre>
 
 **Important!** Please note, all spells with the `&` operator are enclosed in parentheses to perform logical operations in a correct order. Omitting them would cause an incorrect handling of your expression by the spells compiler.
+
+***
+
+### // Comment
+
+All characters after the double slash `//` are ignored. You can also temporarily disable unnecessary spells by putting a double slash in front of them. Example: 
+
+```
+// Hide sage posts with the words lel and derp
+#sage | (
+    // #words(test) - this spell is commented out (disabled)
+    #words(lel) &
+    #words(derp)
+)
+```
 
 ***
 
