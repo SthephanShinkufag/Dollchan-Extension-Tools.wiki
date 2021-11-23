@@ -4,16 +4,16 @@
 
 Dollchan работает на имиджбордах, основанных на популярных движках &mdash; [Wakaba](https://wakaba.c3.cx/s/web/wakaba_kareha), [Kusaba](http://kusabax.cultnet.net/), [Tinyboard](https://github.com/savetheinternet/Tinyboard), [Vichan](https://github.com/vichan-devel/vichan), [TinyIB](https://github.com/tslocum/TinyIB), [LynxChan](https://gitgud.io/LynxChan/LynxChan), [FoolFuuka](https://github.com/FoolCode/FoolFuuka), а также их производных, и прочих движках, генерирующих схожий html код без критических изменений и модификаций со стороны администрации. В остальных случаях Dollchan будет самостоятельно блокироваться, либо будет работать некорректно.
 
-* [Версии и изменения](wiki/versions)
+* [Версии и изменения](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/versions)
 * [Поддерживаемые имиджборды](https://dollchan.net/chanlist/)
-* [Руководство по установке](wiki/installation)
-* [Руководство по спеллам (новый формат)](wiki/spells-ru)
-* [Руководство по спеллам (старый формат)](wiki/spells)
-* [Руководство по корректировке времени](wiki/settings-time-ru)
-* [CSS трюки](wiki/css-tricks)
-* [Dollchan API](wiki/dollchan-api)
+* [Руководство по установке](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/installation)
+* [Руководство по спеллам (новый формат)](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/spells-ru)
+* [Руководство по спеллам (старый формат)](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/spells)
+* [Руководство по корректировке времени](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/settings-time-ru)
+* [CSS трюки](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/css-tricks)
+* [Dollchan API](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/dollchan-api)
 
-Сообщения об ошибках в работе и прочие пожелания оставляйте в [Issues](https://github.com/sthephanshinkufag/dollchan-extension-tools/issues/new). Пожалуйста! Прежде чем написать обращение, прочитайте [руководство по написанию](wiki/Bug-writing-guidelines) обращения, и определитесь с его [типом](wiki/How-to-use-issue-tags).
+Сообщения об ошибках в работе и прочие пожелания оставляйте в [Issues](https://github.com/sthephanshinkufag/dollchan-extension-tools/issues/new). Пожалуйста! Прежде чем написать обращение, прочитайте [руководство по написанию](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/Bug-writing-guidelines) обращения, и определитесь с его [типом](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/How-to-use-issue-tags).
 
 Также вопросы касаемо Dollchan можно оставлять в треде с обсуждением:<br>
 https://dollchan.net/de/res/1.html.
