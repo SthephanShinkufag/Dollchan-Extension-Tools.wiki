@@ -4,9 +4,11 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Chrome &mdash; исправлено добавление файлов через `Ctrl+V` в текстовое поле. В Firefox эта фича не работает.
 * Поддержка менеджера скриптов [FireMonkey](https://addons.mozilla.org/firefox/addon/firemonkey/).
-* `kohlchan.net` &mdash; исправлен постинг, в т.ч. с oekaki, исправлено раскрытие и просмотр видео.
-* `4chan.org` &mdash; исправлен постинг с пасскодом, исправлены флаги, иконки и цвет colorID в загруженных постах, принудительный ввод капчи английской раскладкой.
+* `2ch` &mdash; поддержка `2ch.life`.
+* `kohlchan` &mdash; исправлен постинг, в т.ч. с oekaki, исправлено раскрытие и просмотр видео.
+* `4chan` &mdash; исправлен постинг с пасскодом, исправлены флаги, иконки и цвет colorID в загруженных постах, принудительный ввод капчи английской раскладкой.
 
 [2021.7.6.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/b289964b45ee985f9521bef73b6138f400252840/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/b289964b45ee985f9521bef73b6138f400252840/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-21.7.6.0)
