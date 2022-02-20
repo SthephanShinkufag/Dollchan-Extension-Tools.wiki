@@ -3,11 +3,13 @@
 [Developed ES5 version](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js)  &mdash; for all browsers (Firefox 23+, Opera 12+).
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
+
+* `arhivach.ng` &mdash; fix crashing.
+* `2ch.hk` &mdash; `2ch.life` mirror added.
+* `kohlchan.net` &mdash; fix for posting (including oekaki), fix for video thumbnails expanding, `kohlchan.top` mirror added.
+* `4chan.org` &mdash; fixed posting with passcode, fixed flags, icons and colorID color in loaded posts, forced English captcha input.
 * Chrome &mdash; fix for files adding through `Ctrl+V` in text field. Not works in Firefox.
 * Support for [FireMonkey](https://addons.mozilla.org/firefox/addon/firemonkey/) script manager.
-* `2ch` &mdash; support for `2ch.life`.
-* `kohlchan.net` &mdash; fix for posting (including oekaki), fix for video thumbnails expanding.
-* `4chan.org` &mdash; fixed posting with passcode, fixed flags, icons and colorID color in loaded posts, forced English captcha input.
 
 [2021.7.6.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/b289964b45ee985f9521bef73b6138f400252840/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/b289964b45ee985f9521bef73b6138f400252840/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-21.7.6.0)
