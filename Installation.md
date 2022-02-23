@@ -59,7 +59,7 @@ ES5-версия Dollchan получается путем компиляции �
 * [Chrome обычных релизов](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo).
 * [Chrome Beta/Dev/Canary релизов](https://chrome.google.com/webstore/detail/tampermonkey-beta/gcalenpjmijncebpfijmoaglllgpjagf).
 
-2. Установите [скрипт](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js).
+2. Установите [скрипт](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.user.js).
 
 **Способ 3**:
 
