@@ -48,7 +48,7 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 1. Install the [Violentmonkey](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) add-on.
 
-2. Click on the [script](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) link.
+2. Click on the [script](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.user.js) link.
 
 3. Press "Install" button.
 
