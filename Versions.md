@@ -4,10 +4,12 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Исправлена ошибка Referrer на vichan бордах.
 * `arhivach.ng` &mdash; исправлена работа.
 * `2ch.hk` &mdash; поддержка зеркала `2ch.life`.
 * `kohlchan.net` &mdash; исправлен постинг, в т.ч. с oekaki, исправлено раскрытие и просмотр видео, исправлено зеракло kohlchan.top.
 * `4chan.org` &mdash; исправлен постинг с пасскодом, исправлены флаги, иконки и цвет colorID в загруженных постах, принудительный ввод капчи английской раскладкой.
+* `rfch.rocks` &mdash; исправлена форма ответа.
 * Chrome &mdash; исправлено добавление файлов через `Ctrl+V` в текстовое поле. В Firefox эта фича не работает.
 * Поддержка менеджера скриптов [FireMonkey](https://addons.mozilla.org/firefox/addon/firemonkey/).
 
