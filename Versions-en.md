@@ -4,9 +4,11 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Fixed 'Show only OP in threads list' option.
+* Fixed the disappearance of the reply form when receiving a post error.
 * Fix for Referrer error on vichan boards.
 * `arhivach.ng` &mdash; fix crashing.
-* `2ch.hk` &mdash; `2ch.life` mirror added.
+* `2ch.hk` &mdash; `2ch.life` mirror added, fixed post previews in archived threads.
 * `kohlchan.net` &mdash; fix for posting (including oekaki), fix for video thumbnails expanding, `kohlchan.top` mirror added.
 * `4chan.org` &mdash; fixed posting with passcode, fixed flags, icons and colorID color in loaded posts, forced English captcha input.
 * `rfch.rocks` &mdash; fix for post form.
