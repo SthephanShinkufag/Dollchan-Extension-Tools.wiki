@@ -4,7 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* Now the option "Filters" > "Sort spells and remove duplicates" sorts spells by boards and threads.
+* Now the option `"Filters"` > `"Sort spells and remove duplicates"` sorts spells by boards and threads.
 * Fixed `#ihash` spell. Past #ihash spells will be invalid, as hashes are generated differently now.
 * Fixed 'Show only OP in threads list' option.
 * Fixed the disappearance of the reply form when receiving a post error.
