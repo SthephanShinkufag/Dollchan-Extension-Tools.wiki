@@ -4,7 +4,7 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* Исправлен спелл `#ihash`. Прошлые спеллы `ihash` будут недействительны, так как хеши генерируются уже другие.
+* Исправлен спелл `#ihash`. Прошлые спеллы ihash будут недействительны, так как хеши генерируются уже другие.
 * Исправлена опция "Показывать только OP в списке тредов".
 * Исправлено пропадание формы ответа при ошибке отправки поста.
 * Исправлена ошибка Referrer на vichan бордах.
