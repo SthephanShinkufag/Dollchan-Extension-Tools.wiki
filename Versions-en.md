@@ -4,6 +4,10 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2022.10.23.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3cf5bade60c693838884695bcc8cd8065a7da334/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3cf5bade60c693838884695bcc8cd8065a7da334/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-22.10.23.0)
+
+* Fix for settings saving with multiple open tabs.
 * Now the option `"Filters"` > `"Sort spells and remove duplicates"` sorts spells by boards and threads.
 * Fixed `#ihash` spell. Past #ihash spells will be invalid, as hashes are generated differently now.
 * Fixed 'Show only OP in threads list' option.
@@ -12,7 +16,7 @@
 * `arhivach.ng` &mdash; fix crashing.
 * `2ch.hk` &mdash; `2ch.life` mirror added, support for beta engine, fixed post previews in archived threads.
 * `kohlchan.net` &mdash; fix for posting (including oekaki), fix for video thumbnails expanding, `kohlchan.top` mirror added.
-* `4chan.org` &mdash; fixed posting with passcode, fixed flags, icons and colorID color in loaded posts, forced English captcha input.
+* `4chan.org` &mdash; fixed posting with passcode, fixed flags, icons and colorID color in loaded posts, forced English captcha input, fixed ajax in Violentmonkey.
 * `rfch.rocks` &mdash; fix for post form.
 * Chrome &mdash; fix for files adding through `Ctrl+V` in text field. Not works in Firefox.
 * Support for [FireMonkey](https://addons.mozilla.org/firefox/addon/firemonkey/) script manager.
