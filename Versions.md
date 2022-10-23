@@ -4,6 +4,10 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2022.10.23.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3cf5bade60c693838884695bcc8cd8065a7da334/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3cf5bade60c693838884695bcc8cd8065a7da334/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-22.10.23.0)
+
+* Исправлено сохранение настроек при нескольких открытых вкладках.
 * Теперь опция `"Фильтры"` > `"Сортировать спеллы и удалять дубликаты"` сортирует спеллы по доскам и тредам.
 * Исправлен спелл `#ihash`. Прошлые спеллы ihash будут недействительны, так как хеши генерируются уже другие.
 * Исправлена опция "Показывать только OP в списке тредов".
@@ -12,7 +16,7 @@
 * `arhivach.ng` &mdash; исправлена работа.
 * `2ch.hk` &mdash; поддержка зеркала `2ch.life` и движка beta, исправлены превьюшки постов в архивных тредах.
 * `kohlchan.net` &mdash; исправлен постинг, в т.ч. с oekaki, исправлено раскрытие и просмотр видео, исправлено зеракло kohlchan.top.
-* `4chan.org` &mdash; исправлен постинг с пасскодом, исправлены флаги, иконки и цвет colorID в загруженных постах, принудительный ввод капчи английской раскладкой.
+* `4chan.org` &mdash; исправлен постинг с пасскодом, исправлены флаги, иконки и цвет colorID в загруженных постах, принудительный ввод капчи английской раскладкой, исправлено постинг в Violentmonkey.
 * `rfch.rocks` &mdash; исправлена форма ответа.
 * Chrome &mdash; исправлено добавление файлов через `Ctrl+V` в текстовое поле. В Firefox эта фича не работает.
 * Поддержка менеджера скриптов [FireMonkey](https://addons.mozilla.org/firefox/addon/firemonkey/).
