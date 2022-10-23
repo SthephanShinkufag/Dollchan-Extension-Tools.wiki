@@ -4,6 +4,8 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Поддержка `spirech.org`.
+
 [2022.10.23.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3cf5bade60c693838884695bcc8cd8065a7da334/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3cf5bade60c693838884695bcc8cd8065a7da334/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-22.10.23.0)
 
