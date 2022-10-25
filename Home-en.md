@@ -24,13 +24,8 @@ This application is provided with an open source code. You take full responsibil
 
 **You can support the project by donating:**
 
-**YooMoney**:
-- `410012122418236`
-
-**WebMoney**:
-- WMZ – `Z100197626370`
-- WMR – `R266614957054`
-
-**Bitcoin**:
-- P2PKH – `15xEo7BVQ3zjztJqKSRVhTq3tt3rNSHFpC`
-- P2SH – `3AhNPPpvtxQoFCLXk5e9Hzh6Ex9h7EoNzq`
+- BTC (P2PKH): `14Y6eJW7dAzL8n6pqyLqrJWuX35uTs2R6T`
+- BTC (P2SH): `3AhNPPpvtxQoFCLXk5e9Hzh6Ex9h7EoNzq`
+- ETH: `0x32da2d420d189a8c2f2656466f2ba78f58c6331a`
+- YooMoney RUB: `410012122418236`
+- WebMoney WMZ: `Z100197626370`
