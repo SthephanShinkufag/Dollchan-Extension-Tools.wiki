@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* `4chan.org` &mdash; Added "Report a post" option to the quick reply button menu.
 * New option &mdash; `"Images"` > `"max expansion size (px)"`. Limits the size when scaling.
 * Now the percentage scale is displayed under the scaled image opened by center.
 * `2ch.hk` &mdash; Fix for native posts/images/posters counters.
