@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Fixed player embedding to vocaroo links.
 * Fixed working on TinyIB engines.
 * `kohlchan.net` &mdash; Fix in-post images expanding.
 * Main panel &mdash; Fix for thread updater button, changed style for counters.
