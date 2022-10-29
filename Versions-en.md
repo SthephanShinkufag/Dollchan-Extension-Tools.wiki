@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Fixed image search menu when preload is enabled.
 * Fixed player embedding to vocaroo links.
 * Fixed working on TinyIB engines.
 * `kohlchan.net` &mdash; Fix in-post images expanding.
