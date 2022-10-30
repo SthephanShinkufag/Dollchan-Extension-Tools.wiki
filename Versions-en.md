@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* `2ch.hk` &mdash; Fixed captcha, added captcha timer, fix for native posts/images/posters counters.
 * Fixed image search menu when preload is enabled.
 * Fixed player embedding to vocaroo links.
 * Fixed working on TinyIB engines.
@@ -12,7 +13,6 @@
 * `4chan.org` &mdash; Added "Report a post" option to the quick reply button menu.
 * New option &mdash; `"Images"` > `"max expansion size (px)"`. Limits the size when scaling.
 * Now the percentage scale is displayed under the scaled image opened by center.
-* `2ch.hk` &mdash; Fix for native posts/images/posters counters.
 * Support for `spirech.org`, `cyber2ch.com`.
 
 [2022.10.23.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3cf5bade60c693838884695bcc8cd8065a7da334/Dollchan_Extension_Tools.user.js) |
