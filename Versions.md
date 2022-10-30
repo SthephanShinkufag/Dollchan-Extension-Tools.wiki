@@ -4,6 +4,7 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* `2ch.hk` &mdash; Исправлена работа капчи, добавлен таймер, исправлены родные счётчики постов/картинок/постеров.
 * Исправлено меню поиска катринок при включённой предзагрузке.
 * Исправлено добавление плеера к vocaroo-ссылкам.
 * Исправлена работа на TinyIB дваижках.
@@ -12,7 +13,6 @@
 * `4chan.org` &mdash; Добавлена опция "Жалоба на пост" в меню кнопки быстрого ответа.
 * Новая опция &mdash; `"Картинки"` > `"макс. размер раскрытия (px)"`. Ограничивает размер при масштабировании.
 * Теперь под раскрытой по центру картинкой отображается масштаб в процентах, если её отмасштабировать.
-* `2ch.hk` &mdash; Исправлены родные счётчики постов/картинок/постеров.
 * Поддержка `spirech.org`, `cyber2ch.com`.
 
 [2022.10.23.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3cf5bade60c693838884695bcc8cd8065a7da334/Dollchan_Extension_Tools.user.js) |
