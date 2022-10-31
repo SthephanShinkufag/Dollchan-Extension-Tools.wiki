@@ -4,17 +4,20 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* Новая опция &mdash; `"Общее"` > `"Папки досок в окне Избранного"`. Отключение убирает заголовки с названиями досок.
+[2022.10.31.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/8f689bf1672d3f67309d25a4a990093397ed258f/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/8f689bf1672d3f67309d25a4a990093397ed258f/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-22.10.31.0)
+
 * `2ch.hk` &mdash; Исправлена работа капчи, добавлен таймер, исправлены родные счётчики постов/картинок/постеров.
-* Исправлено меню поиска катринок при включённой предзагрузке.
-* Исправлено добавление плеера к vocaroo-ссылкам.
-* Исправлена работа на TinyIB дваижках.
-* `kohlchan.net` &mdash; Исправлено раскрытие картинок в постах.
-* Панель &mdash; Исправлена кнопка апдейтера тредов на панели, изменён стиль счётчиков.
 * `4chan.org` &mdash; Добавлена опция "Жалоба на пост" в меню кнопки быстрого ответа.
+* `kohlchan.net` &mdash; Исправлено раскрытие картинок в постах.
+* Новая опция &mdash; `"Общее"` > `"Папки досок в окне Избранного"`. Отключение убирает заголовки с названиями досок.
 * Новая опция &mdash; `"Картинки"` > `"макс. размер раскрытия (px)"`. Ограничивает размер при масштабировании.
 * Теперь под раскрытой по центру картинкой отображается масштаб в процентах, если её отмасштабировать.
-* Поддержка `spirech.org`, `cyber2ch.com`.
+* Исправлена проверка обновлений в Violentmonkey.
+* Исправлено меню поиска картинок при включённой предзагрузке.
+* Исправлено добавление плеера к vocaroo-ссылкам.
+* Исправлена работа на TinyIB движках (`spirech.org`, `cyber2ch.com`, etc).
+* Исправлена кнопка апдейтера тредов на панели, изменён стиль счётчиков.
 
 [2022.10.23.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3cf5bade60c693838884695bcc8cd8065a7da334/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/3cf5bade60c693838884695bcc8cd8065a7da334/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-22.10.23.0)
