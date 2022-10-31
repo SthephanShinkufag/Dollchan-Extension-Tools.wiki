@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* New option &mdash; `"Common"` > `"Boards folders in the Favorites window"`. Disabling removes headers with board names.
 * `2ch.hk` &mdash; Fixed captcha, added captcha timer, fix for native posts/images/posters counters.
 * Fixed image search menu when preload is enabled.
 * Fixed player embedding to vocaroo links.
