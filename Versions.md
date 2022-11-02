@@ -4,6 +4,10 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+* Новый стиль - розовый. "Общее" > "[Gradient pink] Стиль Dollchan".
+* Счётчик постящих на панели Dollchan теперь отображается сразу при загрузке, а не после обновления треда.
+* `4chan.org` &mdash; посты скрывались после репорта (исправлено).
+
 [2022.10.31.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/8f689bf1672d3f67309d25a4a990093397ed258f/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/8f689bf1672d3f67309d25a4a990093397ed258f/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-22.10.31.0)
 
