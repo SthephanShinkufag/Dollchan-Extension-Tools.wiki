@@ -4,7 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* New style - pink. "Common" > "[Gradient pink] Dollchan style".
+* New style - pink. `"Common"` > `"[Gradient pink] Dollchan style"`.
 * The posters count on the Dollchan panel is now displayed immediately, rather than after the thread update.
 * `4chan.org` &mdash; posts were hidden after the report (fixed).
 
