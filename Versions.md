@@ -5,9 +5,9 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 * Новый стиль - розовый. `"Общее"` > `"[Gradient pink] Стиль Dollchan"`.
-* `2ch.hk` &mdash; исправлена работа в сохранённых тредах.
+* `2ch.hk` &mdash; исправлена работа в сохранённых тредах, отключено родное антивайп-вскрытие.
 * `4chan.org` &mdash; посты скрывались после репорта (исправлено).
-* Счётчик постящих на панели Dollchan теперь отображается сразу при загрузке, а не после обновления треда.
+* Счётчик постящих (для 2ch.hk и 4chan.org) теперь отображается на панели Dollchan сразу при загрузке, а не после обновления треда.
 
 [2022.10.31.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/8f689bf1672d3f67309d25a4a990093397ed258f/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/8f689bf1672d3f67309d25a4a990093397ed258f/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-22.10.31.0)
