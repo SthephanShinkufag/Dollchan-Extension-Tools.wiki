@@ -5,9 +5,9 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 * New style - pink. `"Common"` > `"[Gradient pink] Dollchan style"`.
-* `2ch.hk` &mdash; fix working in saved threads.
+* `2ch.hk` &mdash; fix working in saved threads, disabled native antiwipe hiding.
 * `4chan.org` &mdash; posts were hidden after the report (fixed).
-* The posters count on the Dollchan panel is now displayed immediately, rather than after the thread update.
+* The posters count (on 2ch.hk and 4chan.org) is now displayed immediately on the Dollchan panel, rather than after the thread update.
 
 [2022.10.31.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/8f689bf1672d3f67309d25a4a990093397ed258f/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/8f689bf1672d3f67309d25a4a990093397ed258f/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-22.10.31.0)
