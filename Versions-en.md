@@ -5,7 +5,8 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
 * New style - pink. `"Common"` > `"[Gradient pink] Dollchan style"`.
-* `2ch.hk` &mdash; fix working in saved threads, disabled native antiwipe hiding.
+* Fixed downloading the entire thread and all pictures in Violentmonkey.
+* `2ch.hk` &mdash; fix working (and styles) in saved threads, disabled native antiwipe hiding.
 * `4chan.org` &mdash; posts were hidden after the report (fixed).
 * The posters count (on 2ch.hk and 4chan.org) is now displayed immediately on the Dollchan panel, rather than after the thread update.
 
