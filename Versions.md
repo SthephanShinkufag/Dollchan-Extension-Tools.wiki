@@ -4,8 +4,11 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[2022.11.8.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/70b488084eb9fbfc9a69f0d917b4a503f1a66247/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/70b488084eb9fbfc9a69f0d917b4a503f1a66247/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-22.11.8.0)
+
 * Новый стиль - розовый. `"Общее"` > `"[Gradient pink] Стиль Dollchan"`.
-* Исправлена работа скачивания всего треда и всех картинок в Violentmonkey.
+* Violentmonkey &mdash; исправлено скачивание всего треда и всех картинок, исправлена предзагрузка картинок, исправлен фавикон на 4chan.
 * `2ch.hk` &mdash; исправлена работа (и стили) в сохранённых тредах, отключено родное антивайп-скрытие.
 * `4chan.org` &mdash; посты скрывались после репорта (исправлено).
 * Счётчик постящих (для 2ch.hk и 4chan.org) теперь отображается на панели Dollchan сразу при загрузке, а не после обновления треда.
