@@ -4,8 +4,11 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
+[22.11.8.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/70b488084eb9fbfc9a69f0d917b4a503f1a66247/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/70b488084eb9fbfc9a69f0d917b4a503f1a66247/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-22.11.8.0)
+
 * New style - pink. `"Common"` > `"[Gradient pink] Dollchan style"`.
-* Fixed downloading the entire thread and all pictures in Violentmonkey.
+* Violentmonkey &mdash; fixed downloading the entire thread and all pictures, fix for images/videos preloading, fix for favicon on 4chan.
 * `2ch.hk` &mdash; fix working (and styles) in saved threads, disabled native antiwipe hiding.
 * `4chan.org` &mdash; posts were hidden after the report (fixed).
 * The posters count (on 2ch.hk and 4chan.org) is now displayed immediately on the Dollchan panel, rather than after the thread update.
