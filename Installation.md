@@ -26,11 +26,11 @@ ES5-версия Dollchan получается путем компиляции �
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
-**Способ 3 &mdash; версия 48 и выше**:
+**Способ 3 &mdash; версия 42 и выше**:
 
 1. Установите дополнение [Violentmonkey](https://addons.mozilla.org/ru/firefox/addon/violentmonkey/).
 
-2. Кликните по ссыллке со [скриптом](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+2. Кликните по ссылке со [скриптом](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
 3. Нажмите "Установить".
 
@@ -48,7 +48,7 @@ ES5-версия Dollchan получается путем компиляции �
 
 1. Установите расширение [Violentmonkey](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag).
 
-2. Кликните по ссыллке со [скриптом](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js).
+2. Кликните по ссылке со [скриптом](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js).
 
 3. Нажмите "Установить".
 
