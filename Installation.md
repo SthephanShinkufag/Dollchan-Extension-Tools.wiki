@@ -22,7 +22,7 @@ ES5-версия Dollchan получается путем компиляции �
 1. Установите дополнение Greasemonkey для:
 
 * [Firefox 57 и выше](https://addons.mozilla.org/ru/firefox/addon/greasemonkey/)
-* [Firefox 56 и ниже](https://legacycollector.org/firefox-addons/748/index.html)
+* [Firefox 56 и ниже](https://web.archive.org/web/20170925132124/https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/versions/)
 
 2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
