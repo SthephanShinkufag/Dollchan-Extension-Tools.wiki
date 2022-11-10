@@ -67,7 +67,7 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 2. Go to the extensions page by typing `chrome://extensions/` in your browser's address bar.
 
-3. Set the `"Developer's mode"` checkbox, press the `"Load unpacked extension"` button, set the path to `extension` directory in unpacked archive and apply.
+3. Set the `"Developer's mode"` checkbox, press the `"Load unpacked extension"` button, set the path to `/extension/v3/` directory in unpacked archive and apply.
 
 **If Сhrome freezes at animation of previews / new posts**
 
