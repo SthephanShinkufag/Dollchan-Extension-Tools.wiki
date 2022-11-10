@@ -108,6 +108,14 @@ ES5-версия Dollchan получается путем компиляции �
 5. Введите в адресной строке `opera:config#PersistentStorage|UserJSStorageQuota`, установите `User JS Storage Quota` равным `102400` и сохраните изменения.
 
 6. Введите в адресной строке `opera:config#UserPrefs|UserJavaScriptonHTTPS`, включите `User JavaScript on HTTPS` и сохраните изменения.
+
+**Способ 4**:
+
+1. Скачайте [архив с репозиторием](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/archive/master.zip), распакуйте его.
+
+2. Зайдите в браузере на страницу ваших расширений, нажав `Ctrl+Shift+E`.
+
+3. Установите галочку `"Режим разработчика"`, нажмите кнопку `"Загрузить распакованное расширение"`, укажите путь к папке `/extension/v3/` в распакованном архиве, подтвердите.
 <hr>
 
 
