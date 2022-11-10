@@ -91,7 +91,7 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
 
-**Method 2 &mdash; Opera 12...33**:
+**Method 2 &mdash; Opera 12 and higher**:
 
 1. Install the [Violentmonkey](https://addons.opera.com/en/extensions/details/violent-monkey/) extension.
 
@@ -110,6 +110,14 @@ It is expected that the ESNext version will work a little faster in new browsers
 5. Paste `opera:config#PersistentStorage|UserJSStorageQuota` into the address bar, set `User JavaScript on HTTPS` to `1024000` and save your settings.
 
 6. Paste `opera:config#UserPrefs|UserJavaScriptonHTTPS` into the address bar, enable `User JavaScript on HTTPS` and save your settings.
+
+**Method 4**:
+
+1. Download the [repository archive](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/archive/master.zip) and unpack it.
+
+2. Go to the extensions page by pressing `Ctrl+Shift+E`.
+
+3. Set the `"Developer's mode"` checkbox, press the `"Load unpacked extension"` button, set the path to `/extension/v3/` directory in unpacked archive and apply.
 <hr>
 
 
