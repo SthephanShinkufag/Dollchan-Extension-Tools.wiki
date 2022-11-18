@@ -6,6 +6,7 @@
 
 * Исправлена работа кнопки "Обновить" в Избранном для бесконечных тредов.
 * Исправлен поиск картинок в Google.
+* `kohlchan.net` &mdash; Исправлено прикрепление картинок в Firefox + Tampermonkey.
 
 [2022.11.8.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/70b488084eb9fbfc9a69f0d917b4a503f1a66247/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/70b488084eb9fbfc9a69f0d917b4a503f1a66247/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-22.11.8.0)
