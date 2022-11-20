@@ -4,7 +4,8 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* Исправлена работа кнопки "Обновить" в Избранном для бесконечных тредов.
+* Избранное: кнопка "Очистить" теперь также обновляет счётчики постов.
+* Избранное: исправлена работа кнопки "Обновить" для бесконечных тредов.
 * Исправлен поиск картинок в Google.
 * `kohlchan.net` &mdash; Исправлено прикрепление картинок в Firefox + Tampermonkey.
 
