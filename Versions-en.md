@@ -4,8 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* Favorites: the "Clear" button also updates posts counters now.
-* Favorites: fix for "Refresh" button in for infinite threads.
+* Favorites: the "Clear" button also updates posts counters now, fix for "Refresh" button in for infinite threads, fix for posts counters.
 * Fix for images search in Google.
 * `kohlchan.net` &mdash; Fixed attaching images in Firefox + Tampermonkey.
 
