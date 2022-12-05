@@ -4,8 +4,13 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js) &mdash; Firefox 52+, Chrome 55+, Opera 42+.
 
-* Favorites: the "Clear" button also updates posts counters now, fix for "Refresh" button in for infinite threads, fix for posts counters.
+
+[22.12.5.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e056733ce29371d25bcbf8bf12ed86221d175b71/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e056733ce29371d25bcbf8bf12ed86221d175b71/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-22.12.5.0)
+
+* Favorites: the "Clear" button also updates posts counters now, fix for "Refresh" button in for infinite threads, fix for posts counters, fix for vertical scroll.
 * Fix for images search in Google.
+* Highlighting for buttons in panel.
 * `4chan.org` &mdash; Fixed loading images by clicking on the namelink.
 * `kohlchan.net` &mdash; Fixed attaching images in Firefox + Tampermonkey.
 
