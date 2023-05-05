@@ -4,6 +4,7 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js): Firefox 52+, Chrome 55+, Opera 42+.
 
+* Support for .mov, .jfif files.
 * `2ch.hk`: Fix for stickers not clearing after post sending.
 * `arhivach.ng`: Fix for working in saved threads.
 * Fix for resizing of windows (Settings, Favorites, etc).
