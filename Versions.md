@@ -4,6 +4,7 @@
 
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js): Firefox 52+, Chrome 55+, Opera 42+.
 
+* Поддержка .mov, .jfif файлов.
 * `2ch.hk`: исправлена очистка стикеров после отсправки поста.
 * `arhivach.ng`: исправлена работа в сохранённых тредах.
 * Исправлен ресайз окон настроек, Избранного, etc.
