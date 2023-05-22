@@ -6,7 +6,8 @@
 
 * Support for .mov, .jfif files.
 * `2ch.hk`: Fix for stickers not clearing after post sending.
-* `arhivach.ng`: Fix for working in saved threads.
+* `arhivach`: Added new domain, fix for working in saved threads.
+* `endchan`: Added new domains, fix for posting.
 * Fix for resizing of windows (Settings, Favorites, etc).
 
 [22.12.5.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e056733ce29371d25bcbf8bf12ed86221d175b71/Dollchan_Extension_Tools.user.js) |
