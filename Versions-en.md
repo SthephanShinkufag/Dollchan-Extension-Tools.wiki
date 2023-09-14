@@ -8,9 +8,10 @@
 * `4chan.org`: fix for Tampermonkey.
 * `8kun.top`: fix for posting without images.
 * `rf.dobrochan.net`: fix for captcha.
-* `2ch.hk`: Fix for stickers not clearing after post sending.
-* `arhivach`: Added new domain, fix for working in saved threads.
-* `endchan`: Added new domains, fix for posting.
+* `2ch.hk`: fix for stickers not clearing after post sending.
+* `arhivach`: added new domain, fix for working in saved threads.
+* `endchan`: added new domains, fix for posting.
+* `ii.yakuji.moe`: Add support.
 * Support for .mov, .jfif files.
 * Fix for resizing of windows (Settings, Favorites, etc).
 * Fix for spells on boards without names (like on arhivach.top). Example: #img[,54631].
