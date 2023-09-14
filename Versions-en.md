@@ -4,10 +4,14 @@
 
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js): Firefox 52+, Chrome 55+, Opera 42+.
 
-* Support for .mov, .jfif files.
+
+* `4chan.org`: fix for Tampermonkey.
+* `8kun.top`: fix for posting without images.
+* `rf.dobrochan.net`: fix for captcha.
 * `2ch.hk`: Fix for stickers not clearing after post sending.
 * `arhivach`: Added new domain, fix for working in saved threads.
 * `endchan`: Added new domains, fix for posting.
+* Support for .mov, .jfif files.
 * Fix for resizing of windows (Settings, Favorites, etc).
 
 [22.12.5.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e056733ce29371d25bcbf8bf12ed86221d175b71/Dollchan_Extension_Tools.user.js) |
