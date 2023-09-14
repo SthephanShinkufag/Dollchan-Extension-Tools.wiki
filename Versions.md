@@ -12,6 +12,7 @@
 * `endchan`: добавлены новые домены, исправлен постинг.
 * Поддержка .mov, .jfif файлов.
 * Исправлен ресайз окон настроек, Избранного, etc.
+* Исправлена работа спеллов на досках без имени (как на arhivach.top). Пример: `#img[,54631]`.
 
 [2022.12.5.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e056733ce29371d25bcbf8bf12ed86221d175b71/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e056733ce29371d25bcbf8bf12ed86221d175b71/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-22.12.5.0)
