@@ -13,6 +13,7 @@
 * `endchan`: Added new domains, fix for posting.
 * Support for .mov, .jfif files.
 * Fix for resizing of windows (Settings, Favorites, etc).
+* Fix for spells on boards without names (like on arhivach.top). Example: #img[,54631].
 
 [22.12.5.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e056733ce29371d25bcbf8bf12ed86221d175b71/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/e056733ce29371d25bcbf8bf12ed86221d175b71/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan-extension/versions/?page=1#version-22.12.5.0)
