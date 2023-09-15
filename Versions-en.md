@@ -1,9 +1,8 @@
 [[Read in Russian](https://github.com/sthephanshinkufag/dollchan-extension-tools/wiki/versions)]
 
-[Developed ES5 version](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) : for all browsers (Firefox 23+, Opera 12+).
-
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js): Firefox 52+, Chrome 55+, Opera 42+.
 
+[Developed ES5 version](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) : for old browsers (Firefox 23-51, Chrome <55, Opera 12-41).
 
 * `4chan.org`: fix for Tampermonkey.
 * `8kun.top`: fix for posting without images.
