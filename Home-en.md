@@ -24,8 +24,9 @@ This application is provided with an open source code. You take full responsibil
 
 **You can support the project by donating:**
 
-- BTC (P2PKH): `14Y6eJW7dAzL8n6pqyLqrJWuX35uTs2R6T`
-- BTC (P2SH): `3AhNPPpvtxQoFCLXk5e9Hzh6Ex9h7EoNzq`
-- ETH: `0x32da2d420d189a8c2f2656466f2ba78f58c6331a`
+- BTC: `1BmVjk3DMPZeJUqBtqZRUCmL234Wc3Bc9Y`
+- BTC (SegWit): `bc1qleycjdph5v3g26ewy7x37n5a4kwegjgttpjwzw`
+- ETH (ERC20): `0xffa96732ae8df25c34444c70c0d59c752a47aafa`
 - YooMoney RUB: `410012122418236`
-- WebMoney WMZ: `Z100197626370`
+- Mastercard: `5375411208220306` [send UAH](https://send.monobank.ua/jar/A7Saf6YAaz)
+
