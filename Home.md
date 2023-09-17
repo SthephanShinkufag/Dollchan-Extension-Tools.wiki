@@ -30,4 +30,5 @@ https://dollchan.net/de/res/1.html.
 - BTC (SegWit): `bc1qleycjdph5v3g26ewy7x37n5a4kwegjgttpjwzw`
 - ETH (ERC20): `0xffa96732ae8df25c34444c70c0d59c752a47aafa`
 - YooMoney RUB: `410012122418236`
-- Mastercard: `5375411208220306` [send UAH](https://send.monobank.ua/jar/A7Saf6YAaz)
+- Mastercard: `5375411208220306`
+- [Оплатить онлайн в грн](https://send.monobank.ua/jar/A7Saf6YAaz)
