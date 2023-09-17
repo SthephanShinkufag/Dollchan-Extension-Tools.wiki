@@ -31,4 +31,4 @@ https://dollchan.net/de/res/1.html.
 - ETH (ERC20): `0xffa96732ae8df25c34444c70c0d59c752a47aafa`
 - YooMoney RUB: `410012122418236`
 - Mastercard: `5375411208220306`
-- [Оплатить онлайн в грн](https://send.monobank.ua/jar/A7Saf6YAaz)
+- [Переслать в грн онлайн](https://send.monobank.ua/jar/A7Saf6YAaz)
