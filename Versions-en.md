@@ -9,6 +9,7 @@
 
 * `4chan.org`: fix for Tampermonkey.
 * `8kun.top`: fix for posting without images.
+* `dollchan.net`: fix for passcodes.
 * `rf.dobrochan.net`: fix for captcha, submit button, markup buttons.
 * `2ch.hk`: fix for stickers not clearing after post sending.
 * `arhivach`: added new domain, fix for working in saved threads.
