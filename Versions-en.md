@@ -4,8 +4,8 @@
 
 [Developed ES5 version](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) : for old browsers (Firefox 23-51, Chrome <55, Opera 12-41).
 
-[2023.9.18.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/709c6dc7cd520e696d540f9d3dd72cc57d4f0cd6/Dollchan_Extension_Tools.user.js) |
-[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/709c6dc7cd520e696d540f9d3dd72cc57d4f0cd6/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-23.9.18.0)
+[2023.9.19.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6290205a7df67343d0e54156b9d9fdf021f240a3/Dollchan_Extension_Tools.user.js) |
+[ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6290205a7df67343d0e54156b9d9fdf021f240a3/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/versions/?page=1#version-23.9.19.0)
 
 * `4chan.org`: fix for Tampermonkey.
 * `8kun.top`: fix for posting without images.
