@@ -15,7 +15,7 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 **Method 1 &mdash; version 56 and higher**:
 
-1. Just install the [Firefox add-on](https://addons.mozilla.org/firefox/addon/dollchan-extension/).
+1. Just install the [Firefox add-on](https://addons.mozilla.org/firefox/addon/dollchan_extension/).
 
 **Method 2 &mdash; version 23 and higher**:
 
