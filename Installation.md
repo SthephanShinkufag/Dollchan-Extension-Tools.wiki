@@ -15,7 +15,7 @@ ES5-версия Dollchan получается путем компиляции �
 
 **Способ 1 &mdash; версия 56 и выше**:
 
-1. Установите [Firefox add-on](https://addons.mozilla.org/ru/firefox/addon/dollchan-extension/).
+1. Установите [Firefox add-on](https://addons.mozilla.org/ru/firefox/addon/dollchan_extension/).
 
 **Способ 2 &mdash; версия 23 и выше**:
 
