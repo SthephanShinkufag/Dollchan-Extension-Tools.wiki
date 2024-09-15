@@ -4,7 +4,7 @@
 [Разрабатываемая ES5 версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) : для старых браузеров (Firefox 23-76, Chrome <85, Opera 12-70)
 
 * `2ch.hk`: исправлена капча.
-* `rf.dobrochan.net`: исправлено проигшрывание видео.
+* `rf.dobrochan.net`: исправлено проигрывание видео.
 * Поддержка `ivchan.net` (архив старого доброчана).
 * `4chan.org`: автозамена `is2.4chan.org` на `i.4cdn.org` в адресах.
 * `dollchan.net`: исправлена работа капчи.
