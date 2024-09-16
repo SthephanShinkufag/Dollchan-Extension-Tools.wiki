@@ -11,7 +11,6 @@
 * `rf.dobrochan.net`: исправлено проигрывание видео.
 * Поддержка `ivchan.net` (архив старого доброчана).
 * `4chan.org`: исправлены флажки в скачанных тредах, автозамена `is2.4chan.org` на `i.4cdn.org` в адресах.
-* `dollchan.net`: исправлена работа капчи.
 
 [2023.9.19.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6290205a7df67343d0e54156b9d9fdf021f240a3/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6290205a7df67343d0e54156b9d9fdf021f240a3/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan_extension/versions/?page=1#version-23.9.19.0)
