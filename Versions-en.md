@@ -4,9 +4,10 @@
 [Developed ES5 version](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) : for old browsers (Firefox 23-76, Chrome <85, Opera 12-70).
 
 * `2ch.hk`: fix for captcha.
-* `rf.dobrochan.net`: fix for video playback.
+* `kohlchan.net`: fix for videos expanding.
+* `4chan.org`: fix for flags in downloaded threads, replacing `is2.4chan.org` to `i.4cdn.org` in urls.
+* `rf.dobrochan.net`: fix for videos playback.
 * Support for `ivchan.net` (archive of old dobrochan).
-* `4chan.org`: replacing `is2.4chan.org` to `i.4cdn.org` in urls.
 * `dollchan.net`: fix for captcha.
 
 [2023.9.19.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/6290205a7df67343d0e54156b9d9fdf021f240a3/Dollchan_Extension_Tools.user.js) |
