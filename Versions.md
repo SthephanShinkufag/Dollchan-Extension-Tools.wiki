@@ -3,7 +3,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js): Firefox 77+, Chrome 85+, Opera 71+<br>
 [Разрабатываемая ES5 версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) : для старых браузеров (Firefox 23-76, Chrome <85, Opera 12-70)
 
-* При нажатии на кнопку "Очистить" в Избранном теперь удаляются только 404 треды (удалялись при ошибке подключения).
+* При нажатии на кнопку "Очистить" в Избранном теперь удаляются только 404 треды (треды удалялись при ошибке подключения).
 * Исправлена работа на `warosu.org`.
 * Исправлена работа в Violentmonkey.
 * Добавлен домен arhivach.xyz.
