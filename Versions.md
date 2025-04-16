@@ -7,6 +7,7 @@
 * Исправлена работа на `warosu.org`.
 * Исправлена работа в Violentmonkey.
 * Добавлен домен arhivach.xyz.
+* `kohlchan.net`: Исправлено раскрытие видео в постах.
 
 [2024.9.16.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/d2abe2255784d164b2d849d35de33b4a2988d275/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/d2abe2255784d164b2d849d35de33b4a2988d275/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan_extension/versions/?page=1#version-24.9.16.0)
