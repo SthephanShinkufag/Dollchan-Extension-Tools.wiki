@@ -3,12 +3,6 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js): Firefox 77+, Chrome 85+, Opera 71+.<br>
 [Developed ES5 version](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) : for old browsers (Firefox 23-76, Chrome <85, Opera 12-70).
 
-* `4chan`: bсправлен апдейтер тредов.
-* `2ch`: добавлены домены `2ch.su` и `dva4.ru`.
-* `2ch`, `4chan`: в меню скрытия добавлена опция "Скрывать по id постера". Добавлен спелл `#uid()` для скрытия по id.
-* Поддержка AVIF изображений.
-
-
 * `4chan`: fix for thread updater.
 * `2ch`: added domains `2ch.su` and `dva4.ru`.
 * `2ch`, `4chan`: the hide menu now has an option "Hide by poster id". Added spell `#uid()` for hiding by poster id.
