@@ -3,15 +3,15 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js): Firefox 77+, Chrome 85+, Opera 71+<br>
 [Разрабатываемая ES5 версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) : для старых браузеров (Firefox 23-76, Chrome <85, Opera 12-70)
 
-* `4chan`: Исправлен апдейтер тредов.
-* Поддержка AVIF изображений.
+* `4chan`: bсправлен апдейтер тредов.
 * `2ch`: добавлены домены `2ch.su` и `dva4.ru`.
-* В меню скрытия теперь есть пункт "Скрывать по id постера" (пока только для 2ch). Добавлен спелл `#uid()` для скрытия по id.
+* `2ch`, `4chan`: в меню скрытия добавлена опция "Скрывать по id постера". Добавлен спелл `#uid()` для скрытия по id.
+* Поддержка AVIF изображений.
 * При нажатии на кнопку "Очистить" в Избранном теперь удаляются только 404 треды (треды удалялись при ошибке подключения).
 * Исправлена работа на `warosu.org`.
 * Исправлена работа в Violentmonkey.
-* Добавлен домен arhivach.xyz.
-* `kohlchan.net`: Исправлено раскрытие видео в постах.
+* Добавлен домен `arhivach.xyz`.
+* `kohlchan.net`: исправлено раскрытие видео в постах.
 
 [2024.9.16.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/d2abe2255784d164b2d849d35de33b4a2988d275/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/d2abe2255784d164b2d849d35de33b4a2988d275/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/ru/firefox/addon/dollchan_extension/versions/?page=1#version-24.9.16.0)
