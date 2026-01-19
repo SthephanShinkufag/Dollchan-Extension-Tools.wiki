@@ -3,17 +3,13 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js): Firefox 77+, Chrome 85+, Opera 71+.<br>
 [Developed ES5 version](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) : for old browsers (Firefox 23-76, Chrome <85, Opera 12-70).
 
-* `aoba.me`, `bulochka.org`: fix for working.
-* `2ch`: fix for stickers.
+* `arhivach.vc`, `aoba.me`, `014chan.org`, `bulochka.org`, `ponyach.com`, `warosu.org`: fix for working.
 * `4chan`: fix for thread updater.
 * `2ch`: added domains `2ch.su` and `dva4.ru`.
 * `2ch`, `4chan`: the hide menu now has an option "Hide by poster id". Added spell `#uid()` for hiding by poster id.
 * Support for AVIF images files.
 * When click the "Clear" button in Favorites, only 404 threads are now deleted (threads were deleted when there was a connection error).
-* Fix for working on `warosu.org`.
 * Fix for working with Violentmonkey.
-* `arhivach.xyz` domain added.
-* `kohlchan.net`: fix for videos expanding.
 
 [2024.9.16.0](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/d2abe2255784d164b2d849d35de33b4a2988d275/Dollchan_Extension_Tools.user.js) |
 [ESNext](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/d2abe2255784d164b2d849d35de33b4a2988d275/src/Dollchan_Extension_Tools.es6.user.js) | [FF-ext](https://addons.mozilla.org/firefox/addon/dollchan_extension/versions/?page=1#version-24.9.16.0)
