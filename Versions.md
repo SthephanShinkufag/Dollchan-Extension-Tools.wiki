@@ -3,7 +3,7 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js): Firefox 77+, Chrome 85+, Opera 71+<br>
 [Разрабатываемая ES5 версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) : для старых браузеров (Firefox 23-76, Chrome <85, Opera 12-70)
 
-* `aoba.me`, `bulochka.org`: исправления работы.
+* `aoba.me`, `014chan.org`, `bulochka.org`, `ponyach.com`: исправления в работе.
 * `2ch`: исправлены стикеры.
 * `4chan`: исправлен апдейтер тредов.
 * `2ch`: добавлены домены `2ch.su` и `dva4.ru`.
