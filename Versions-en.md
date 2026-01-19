@@ -5,7 +5,7 @@
 
 * `arhivach.vc`, `aoba.me`, `014chan.org`, `bulochka.org`, `ponyach.com`, `warosu.org`: fix for working.
 * `4chan`: fix for thread updater.
-* `2ch`: added domains `2ch.su` and `dva4.ru`.
+* `2ch`: added new domains, fix for stickers.
 * `2ch`, `4chan`: the hide menu now has an option "Hide by poster id". Added spell `#uid()` for hiding by poster id.
 * Support for AVIF images files.
 * When click the "Clear" button in Favorites, only 404 threads are now deleted (threads were deleted when there was a connection error).
