@@ -3,7 +3,8 @@
 [Разрабатываемая ESNext версия](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js): Firefox 77+, Chrome 85+, Opera 71+<br>
 [Разрабатываемая ES5 версия](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) : для старых браузеров (Firefox 23-76, Chrome <85, Opera 12-70)
 
-* `arhivach.vc`, `aoba.me`, `014chan.org`, `bulochka.org`, `ponyach.com`, `warosu.org`: исправления в работе.
+* Исправления в работе на бордах с vichan движком, исправления для `8kun.top`, `rf.dobrochan.net`, `nichan.net`, `deada.ch`, `lainchan.org`. Баг с отправкой постов в Greasemonkey/Расширении (ошибка referrer) пока не исправлен.
+* Исправления в работе `arhivach.vc`, `aoba.me`, `014chan.org`, `bulochka.org`, `ponyach.com`, `warosu.org`.
 * `4chan`: исправлен апдейтер тредов.
 * `2ch`: добавлены новые домены, исправлены стикеры.
 * `2ch`, `4chan`: в меню скрытия добавлена опция "Скрывать по id постера". Добавлен спелл `#uid()` для скрытия по id постера.
