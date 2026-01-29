@@ -3,6 +3,7 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js): Firefox 77+, Chrome 85+, Opera 71+.<br>
 [Developed ES5 version](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) : for old browsers (Firefox 23-76, Chrome <85, Opera 12-70).
 
+* Fixes for boards running the vichan engine, including fixes for `8kun.top`, `rf.dobrochan.net`, `nichan.net`, `deada.ch`, and `lainchan.org`. A bug with sending posts in Greasemonkey/Extension (referrer error) remains unresolved.
 * `arhivach.vc`, `aoba.me`, `014chan.org`, `bulochka.org`, `ponyach.com`, `warosu.org`: fix for working.
 * `4chan`: fix for thread updater.
 * `2ch`: added new domains, fix for stickers.
