@@ -93,9 +93,9 @@ ES5-версия Dollchan получается путем компиляции �
 
 1. Установите расширение [Violentmonkey](https://addons.opera.com/ru/extensions/details/violent-monkey/).
 
-2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+2. Установите [скрипт](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js). Используйте версии Dollchan, выпущенные до 2026 года. В новых версиях поддержка Оперы 12 прекращена.
 
-**Способ 3 &mdash; только Opera 12**:
+**Способ 3 &mdash; только Opera 12** (используйте версии Dollchan, выпущенные до 2026 года):
 
 1. Сохраните файл скрипта на жесткий диск.
 
