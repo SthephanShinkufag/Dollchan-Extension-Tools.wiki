@@ -95,9 +95,9 @@ It is expected that the ESNext version will work a little faster in new browsers
 
 1. Install the [Violentmonkey](https://addons.opera.com/en/extensions/details/violent-monkey/) extension.
 
-2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js).
+2. Install the [script](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js). For Opera 12 use Dollchan script versions released before 2026. Opera 12 support has been discontinued in newer versions.
 
-**Method 3 &mdash; Opera 12 only**:
+**Method 3 &mdash; Opera 12 only** (use Dollchan versions before 2026):
 
 1. Save the script file to your hard disk.
 
