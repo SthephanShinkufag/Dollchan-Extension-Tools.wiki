@@ -3,6 +3,8 @@
 [Developed ESNext version](https://github.com/SthephanShinkufag/Dollchan-Extension-Tools/raw/master/src/Dollchan_Extension_Tools.es6.user.js): Firefox 77+, Chrome 85+, Opera 71+.<br>
 [Developed ES5 version](https://raw.github.com/SthephanShinkufag/Dollchan-Extension-Tools/master/Dollchan_Extension_Tools.user.js) : for old browsers (Firefox 23-76, Chrome <85, Opera 12-70).
 
+* Support for YouTube Short links.
+* Fixed imageboards with in-page Dollchan script. It's now blocked.
 * The links "[Create thread]", "[Reply]", "[Get new posts]" have been converted to buttons.
 * `2ch`: added new domains, fix for images-spoilers, fix for stickers, fix "Stretch posts to page width" option.
 * Fixes for boards running the vichan engine, including fixes for `8kun.top`, `rf.dobrochan.net`, `nichan.net`, `deada.ch`, and `lainchan.org`. A bug with sending posts in Greasemonkey/Extension (referrer error) remains unresolved.
